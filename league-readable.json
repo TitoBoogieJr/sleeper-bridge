@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-11-29T01:08:08.238837+00:00",
+  "snapshot_generated_at": "2026-11-29T09:16:32.865802+00:00",
   "current_week": 12,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -1514,16 +1514,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "11625",
-          "name": "Adonai Mitchell",
+          "player_id": "11628",
+          "name": "Marvin Harrison Jr.",
           "position": "WR",
-          "team": "NYJ",
+          "team": "HOU",
           "status": "Active",
           "injury_status": null,
           "age": 24,
           "years_exp": 2,
-          "search_rank": 162,
-          "depth_chart_position": "RWR"
+          "search_rank": 73,
+          "depth_chart_position": "LWR"
         },
         {
           "player_id": "12185",
@@ -1552,16 +1552,16 @@
       ],
       "bench": [
         {
-          "player_id": "11628",
-          "name": "Marvin Harrison Jr.",
+          "player_id": "11625",
+          "name": "Adonai Mitchell",
           "position": "WR",
-          "team": "HOU",
+          "team": "NYJ",
           "status": "Active",
           "injury_status": null,
           "age": 24,
           "years_exp": 2,
-          "search_rank": 73,
-          "depth_chart_position": "LWR"
+          "search_rank": 162,
+          "depth_chart_position": "RWR"
         },
         {
           "player_id": "13330",
