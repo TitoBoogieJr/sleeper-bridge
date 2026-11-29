@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-11-29T09:16:32.865802+00:00",
+  "snapshot_generated_at": "2026-11-29T18:08:28.504627+00:00",
   "keeper_rules": {
     "minimum_draft_round": 3,
     "undrafted_cost_round": 14,
@@ -762,7 +762,7 @@
           "name": "Parker Washington",
           "position": "WR",
           "nfl_team": "JAX",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -808,7 +808,7 @@
           "name": "Chris Godwin Jr.",
           "position": "WR",
           "nfl_team": "TB",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -3195,7 +3195,7 @@
           "name": "Tee Higgins",
           "position": "WR",
           "nfl_team": "CIN",
-          "location": "starter",
+          "location": "reserve",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -3241,7 +3241,7 @@
           "name": "Bhayshul Tuten",
           "position": "RB",
           "nfl_team": "JAX",
-          "location": "starter",
+          "location": "reserve",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -3264,7 +3264,7 @@
           "name": "Jacory Croskey-Merritt",
           "position": "RB",
           "nfl_team": "WAS",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -3280,29 +3280,6 @@
             "eligible_next_season": true,
             "cost_round": 7,
             "reason": "Drafted in Round 7"
-          }
-        },
-        {
-          "player_id": "6819",
-          "name": "Michael Pittman Jr.",
-          "position": "WR",
-          "nfl_team": "PIT",
-          "location": "reserve",
-          "draft": {
-            "draft_id": "1313649397531148288",
-            "season": "2026",
-            "round": 8,
-            "pick_no": 106,
-            "original_roster_id": 5,
-            "original_owner_user_id": "1263686542304485376",
-            "original_username": "WestManBruce",
-            "original_team_name": "WestManBruce",
-            "is_keeper": false
-          },
-          "keeper": {
-            "eligible_next_season": true,
-            "cost_round": 8,
-            "reason": "Drafted in Round 8"
           }
         },
         {
@@ -3356,7 +3333,7 @@
           "name": "Malik Washington",
           "position": "WR",
           "nfl_team": "MIA",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
