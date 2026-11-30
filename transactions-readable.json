@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-11-29T18:08:28.504627+00:00",
+  "snapshot_generated_at": "2026-11-30T00:39:14.802086+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -323,7 +323,7 @@
             "team": "BAL",
             "status": "Active",
             "injury_status": null,
-            "age": 26,
+            "age": 27,
             "years_exp": 5,
             "search_rank": 203,
             "depth_chart_position": "LWR"
@@ -503,7 +503,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 3,
-            "search_rank": 417,
+            "search_rank": 418,
             "depth_chart_position": "TE"
           },
           "destination": {
@@ -592,7 +592,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 0,
-            "search_rank": 162,
+            "search_rank": 161,
             "depth_chart_position": "RB"
           },
           "destination": {
@@ -648,7 +648,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 0,
-            "search_rank": 162,
+            "search_rank": 161,
             "depth_chart_position": "RB"
           },
           "source": {
@@ -1420,7 +1420,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 3,
-            "search_rank": 417,
+            "search_rank": 418,
             "depth_chart_position": "TE"
           },
           "source": {
@@ -1823,7 +1823,7 @@
             "injury_status": null,
             "age": 23,
             "years_exp": 0,
-            "search_rank": 179,
+            "search_rank": 181,
             "depth_chart_position": "SWR"
           },
           "source": {
@@ -2145,7 +2145,7 @@
             "injury_status": null,
             "age": 23,
             "years_exp": 0,
-            "search_rank": 197,
+            "search_rank": 199,
             "depth_chart_position": "RWR"
           },
           "source": {
@@ -3014,7 +3014,7 @@
             "injury_status": "IR",
             "age": 23,
             "years_exp": 1,
-            "search_rank": 44,
+            "search_rank": 43,
             "depth_chart_position": "QB"
           },
           "source": {
@@ -3450,7 +3450,7 @@
             "injury_status": null,
             "age": 26,
             "years_exp": 0,
-            "search_rank": 626,
+            "search_rank": 622,
             "depth_chart_position": "SWR"
           },
           "destination": {
@@ -3704,7 +3704,7 @@
             "injury_status": null,
             "age": 31,
             "years_exp": 8,
-            "search_rank": 395,
+            "search_rank": 396,
             "depth_chart_position": "TE"
           },
           "destination": {
@@ -3772,7 +3772,7 @@
             "injury_status": null,
             "age": 31,
             "years_exp": 8,
-            "search_rank": 395,
+            "search_rank": 396,
             "depth_chart_position": "TE"
           },
           "destination": {
@@ -3874,7 +3874,7 @@
             "injury_status": null,
             "age": 31,
             "years_exp": 8,
-            "search_rank": 395,
+            "search_rank": 396,
             "depth_chart_position": "TE"
           },
           "destination": {
@@ -4561,8 +4561,8 @@
             "name": "Raheim Sanders",
             "position": "RB",
             "team": "CLE",
-            "status": "Inactive",
-            "injury_status": "IR",
+            "status": "Active",
+            "injury_status": null,
             "age": 24,
             "years_exp": 1,
             "search_rank": 690,
@@ -5087,7 +5087,7 @@
             "injury_status": null,
             "age": 26,
             "years_exp": 0,
-            "search_rank": 626,
+            "search_rank": 622,
             "depth_chart_position": "SWR"
           },
           "source": {
@@ -5229,7 +5229,7 @@
             "team": "BAL",
             "status": "Active",
             "injury_status": null,
-            "age": 26,
+            "age": 27,
             "years_exp": 5,
             "search_rank": 203,
             "depth_chart_position": "LWR"
@@ -5265,7 +5265,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 0,
-            "search_rank": 162,
+            "search_rank": 161,
             "depth_chart_position": "RB"
           },
           "source": {
@@ -5586,7 +5586,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 3,
-            "search_rank": 417,
+            "search_rank": 418,
             "depth_chart_position": "TE"
           },
           "destination": {
@@ -6086,7 +6086,7 @@
             "injury_status": null,
             "age": 27,
             "years_exp": 5,
-            "search_rank": 155,
+            "search_rank": 153,
             "depth_chart_position": "K"
           },
           "destination": {
@@ -6155,7 +6155,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 2,
-            "search_rank": 22,
+            "search_rank": 20,
             "depth_chart_position": "QB"
           },
           "source": {
@@ -6345,7 +6345,7 @@
             "injury_status": null,
             "age": 27,
             "years_exp": 5,
-            "search_rank": 155,
+            "search_rank": 153,
             "depth_chart_position": "K"
           },
           "destination": {
@@ -6422,7 +6422,7 @@
             "injury_status": null,
             "age": 31,
             "years_exp": 8,
-            "search_rank": 77,
+            "search_rank": 76,
             "depth_chart_position": "QB"
           },
           "source": {
@@ -6735,7 +6735,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 0,
-            "search_rank": 162,
+            "search_rank": 161,
             "depth_chart_position": "RB"
           },
           "destination": {
@@ -6880,7 +6880,7 @@
             "injury_status": null,
             "age": 27,
             "years_exp": 5,
-            "search_rank": 155,
+            "search_rank": 153,
             "depth_chart_position": "K"
           },
           "source": {
@@ -7374,13 +7374,13 @@
             "player_id": "11439",
             "name": "Jaleel McLaughlin",
             "position": "RB",
-            "team": "CLE",
+            "team": null,
             "status": "Active",
             "injury_status": null,
             "age": 26,
             "years_exp": 3,
             "search_rank": 698,
-            "depth_chart_position": "RB"
+            "depth_chart_position": null
           },
           "destination": {
             "roster_id": 8,
@@ -7434,7 +7434,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 2,
-            "search_rank": 22,
+            "search_rank": 20,
             "depth_chart_position": "QB"
           },
           "destination": {
@@ -7612,7 +7612,7 @@
             "injury_status": null,
             "age": 23,
             "years_exp": 0,
-            "search_rank": 197,
+            "search_rank": 199,
             "depth_chart_position": "RWR"
           },
           "destination": {
@@ -7845,7 +7845,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 2,
-            "search_rank": 22,
+            "search_rank": 20,
             "depth_chart_position": "QB"
           },
           "destination": {
@@ -8447,7 +8447,7 @@
             "injury_status": null,
             "age": 31,
             "years_exp": 9,
-            "search_rank": 290,
+            "search_rank": 291,
             "depth_chart_position": "QB"
           },
           "destination": {
@@ -8689,13 +8689,13 @@
             "player_id": "11439",
             "name": "Jaleel McLaughlin",
             "position": "RB",
-            "team": "CLE",
+            "team": null,
             "status": "Active",
             "injury_status": null,
             "age": 26,
             "years_exp": 3,
             "search_rank": 698,
-            "depth_chart_position": "RB"
+            "depth_chart_position": null
           },
           "source": {
             "roster_id": 8,
@@ -9270,7 +9270,7 @@
             "injury_status": "Out",
             "age": 28,
             "years_exp": 6,
-            "search_rank": 34,
+            "search_rank": 33,
             "depth_chart_position": "QB"
           },
           "source": {
@@ -9762,7 +9762,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 0,
-            "search_rank": 162,
+            "search_rank": 161,
             "depth_chart_position": "RB"
           },
           "source": {
@@ -10008,7 +10008,7 @@
             "injury_status": null,
             "age": 31,
             "years_exp": 8,
-            "search_rank": 395,
+            "search_rank": 396,
             "depth_chart_position": "TE"
           },
           "source": {
@@ -11080,7 +11080,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 3,
-            "search_rank": 417,
+            "search_rank": 418,
             "depth_chart_position": "TE"
           },
           "destination": {
@@ -11355,7 +11355,7 @@
             "injury_status": null,
             "age": 31,
             "years_exp": 8,
-            "search_rank": 395,
+            "search_rank": 396,
             "depth_chart_position": "TE"
           },
           "destination": {
@@ -11848,7 +11848,7 @@
             "injury_status": null,
             "age": 31,
             "years_exp": 9,
-            "search_rank": 290,
+            "search_rank": 291,
             "depth_chart_position": "QB"
           },
           "source": {
@@ -11936,7 +11936,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 0,
-            "search_rank": 162,
+            "search_rank": 161,
             "depth_chart_position": "RB"
           },
           "destination": {
@@ -12068,7 +12068,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 3,
-            "search_rank": 417,
+            "search_rank": 418,
             "depth_chart_position": "TE"
           },
           "source": {
@@ -12970,7 +12970,7 @@
             "injury_status": "Out",
             "age": 28,
             "years_exp": 6,
-            "search_rank": 34,
+            "search_rank": 33,
             "depth_chart_position": "QB"
           },
           "destination": {
@@ -13640,7 +13640,7 @@
             "injury_status": null,
             "age": 31,
             "years_exp": 9,
-            "search_rank": 290,
+            "search_rank": 291,
             "depth_chart_position": "QB"
           },
           "destination": {
@@ -13730,7 +13730,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 3,
-            "search_rank": 417,
+            "search_rank": 418,
             "depth_chart_position": "TE"
           },
           "source": {

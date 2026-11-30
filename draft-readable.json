@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-11-29T18:08:28.504627+00:00",
+  "snapshot_generated_at": "2026-11-30T00:39:14.802086+00:00",
   "drafts": [
     {
       "created": 1767560932099,
@@ -341,7 +341,7 @@
         "injury_status": null,
         "age": 24,
         "years_exp": 3,
-        "search_rank": 5,
+        "search_rank": 6,
         "depth_chart_position": "LWR"
       },
       "round": 1,
@@ -391,7 +391,7 @@
         "injury_status": "Out",
         "age": 26,
         "years_exp": 4,
-        "search_rank": 17,
+        "search_rank": 19,
         "depth_chart_position": "RB"
       },
       "round": 1,
@@ -537,8 +537,8 @@
         "name": "A.J. Brown",
         "position": "WR",
         "team": "NE",
-        "status": "Active",
-        "injury_status": "Out",
+        "status": "Inactive",
+        "injury_status": "IR",
         "age": 29,
         "years_exp": 7,
         "search_rank": 17,
@@ -566,7 +566,7 @@
         "injury_status": null,
         "age": 27,
         "years_exp": 6,
-        "search_rank": 11,
+        "search_rank": 12,
         "depth_chart_position": "LWR"
       },
       "round": 2,
@@ -666,7 +666,7 @@
         "injury_status": null,
         "age": 24,
         "years_exp": 1,
-        "search_rank": 36,
+        "search_rank": 37,
         "depth_chart_position": "RB"
       },
       "round": 2,
@@ -1216,7 +1216,7 @@
         "injury_status": null,
         "age": 24,
         "years_exp": 1,
-        "search_rank": 48,
+        "search_rank": 49,
         "depth_chart_position": "TE"
       },
       "round": 4,
@@ -1313,7 +1313,7 @@
         "position": "WR",
         "team": "CIN",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "age": 27,
         "years_exp": 6,
         "search_rank": 36,
@@ -1641,7 +1641,7 @@
         "injury_status": "IR",
         "age": 28,
         "years_exp": 6,
-        "search_rank": 28,
+        "search_rank": 27,
         "depth_chart_position": "QB"
       },
       "round": 5,
@@ -1816,7 +1816,7 @@
         "injury_status": "Out",
         "age": 28,
         "years_exp": 6,
-        "search_rank": 34,
+        "search_rank": 33,
         "depth_chart_position": "QB"
       },
       "round": 5,
@@ -1991,7 +1991,7 @@
         "injury_status": null,
         "age": 25,
         "years_exp": 2,
-        "search_rank": 22,
+        "search_rank": 20,
         "depth_chart_position": "QB"
       },
       "round": 6,
@@ -2041,7 +2041,7 @@
         "injury_status": null,
         "age": 33,
         "years_exp": 10,
-        "search_rank": 38,
+        "search_rank": 37,
         "depth_chart_position": "QB"
       },
       "round": 6,
@@ -2266,7 +2266,7 @@
         "injury_status": null,
         "age": 31,
         "years_exp": 3,
-        "search_rank": 89,
+        "search_rank": 91,
         "depth_chart_position": "K"
       },
       "round": 7,
@@ -2316,7 +2316,7 @@
         "injury_status": null,
         "age": 22,
         "years_exp": 0,
-        "search_rank": 89,
+        "search_rank": 91,
         "depth_chart_position": "SWR"
       },
       "round": 7,
@@ -2641,7 +2641,7 @@
         "injury_status": "Out",
         "age": 24,
         "years_exp": 2,
-        "search_rank": 10,
+        "search_rank": 11,
         "depth_chart_position": "QB"
       },
       "round": 8,
@@ -2664,7 +2664,7 @@
         "team": "WAS",
         "status": "Active",
         "injury_status": null,
-        "age": 32,
+        "age": 33,
         "years_exp": 11,
         "search_rank": 105,
         "depth_chart_position": "SWR"
@@ -3191,7 +3191,7 @@
         "injury_status": null,
         "age": 25,
         "years_exp": 0,
-        "search_rank": 162,
+        "search_rank": 161,
         "depth_chart_position": "RB"
       },
       "round": 9,
@@ -3316,7 +3316,7 @@
         "injury_status": "IR",
         "age": 23,
         "years_exp": 1,
-        "search_rank": 44,
+        "search_rank": 43,
         "depth_chart_position": "QB"
       },
       "round": 10,
@@ -3441,7 +3441,7 @@
         "injury_status": null,
         "age": 38,
         "years_exp": 17,
-        "search_rank": 65,
+        "search_rank": 66,
         "depth_chart_position": "QB"
       },
       "round": 10,
@@ -3666,7 +3666,7 @@
         "injury_status": null,
         "age": 26,
         "years_exp": 2,
-        "search_rank": 46,
+        "search_rank": 45,
         "depth_chart_position": "QB"
       },
       "round": 11,
@@ -3966,7 +3966,7 @@
         "injury_status": null,
         "age": 23,
         "years_exp": 0,
-        "search_rank": 197,
+        "search_rank": 199,
         "depth_chart_position": "RWR"
       },
       "round": 12,
@@ -3991,7 +3991,7 @@
         "injury_status": "Out",
         "age": 22,
         "years_exp": 1,
-        "search_rank": 36,
+        "search_rank": 37,
         "depth_chart_position": "TE"
       },
       "round": 12,
@@ -4141,7 +4141,7 @@
         "injury_status": null,
         "age": 27,
         "years_exp": 5,
-        "search_rank": 155,
+        "search_rank": 153,
         "depth_chart_position": "K"
       },
       "round": 12,
@@ -4341,7 +4341,7 @@
         "injury_status": null,
         "age": 31,
         "years_exp": 8,
-        "search_rank": 77,
+        "search_rank": 76,
         "depth_chart_position": "QB"
       },
       "round": 13,
@@ -4741,7 +4741,7 @@
         "injury_status": null,
         "age": 23,
         "years_exp": 0,
-        "search_rank": 179,
+        "search_rank": 181,
         "depth_chart_position": "SWR"
       },
       "round": 14,
