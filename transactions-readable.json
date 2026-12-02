@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-01T12:04:34.379283+00:00",
+  "snapshot_generated_at": "2026-12-02T11:10:47.204698+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -151,8 +151,8 @@
             "name": "Tyler Shough",
             "position": "QB",
             "team": "NO",
-            "status": "Active",
-            "injury_status": "Questionable",
+            "status": "Inactive",
+            "injury_status": "Out",
             "age": 27,
             "years_exp": 1,
             "search_rank": 88,
@@ -219,8 +219,8 @@
             "name": "Tyler Shough",
             "position": "QB",
             "team": "NO",
-            "status": "Active",
-            "injury_status": "Questionable",
+            "status": "Inactive",
+            "injury_status": "Out",
             "age": 27,
             "years_exp": 1,
             "search_rank": 88,
@@ -592,7 +592,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 0,
-            "search_rank": 162,
+            "search_rank": 161,
             "depth_chart_position": "RB"
           },
           "destination": {
@@ -648,7 +648,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 0,
-            "search_rank": 162,
+            "search_rank": 161,
             "depth_chart_position": "RB"
           },
           "source": {
@@ -736,7 +736,7 @@
             "injury_status": null,
             "age": 29,
             "years_exp": 7,
-            "search_rank": 87,
+            "search_rank": 89,
             "depth_chart_position": "QB"
           },
           "destination": {
@@ -809,8 +809,8 @@
             "name": "Tyler Shough",
             "position": "QB",
             "team": "NO",
-            "status": "Active",
-            "injury_status": "Questionable",
+            "status": "Inactive",
+            "injury_status": "Out",
             "age": 27,
             "years_exp": 1,
             "search_rank": 88,
@@ -923,7 +923,7 @@
             "injury_status": null,
             "age": 29,
             "years_exp": 7,
-            "search_rank": 87,
+            "search_rank": 89,
             "depth_chart_position": "QB"
           },
           "source": {
@@ -990,7 +990,7 @@
             "injury_status": null,
             "age": 23,
             "years_exp": 0,
-            "search_rank": 199,
+            "search_rank": 201,
             "depth_chart_position": "RWR"
           },
           "destination": {
@@ -1190,8 +1190,8 @@
             "name": "Drew Lock",
             "position": "QB",
             "team": "SEA",
-            "status": "Active",
-            "injury_status": null,
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 30,
             "years_exp": 7,
             "search_rank": 691,
@@ -1292,8 +1292,8 @@
             "name": "Drew Lock",
             "position": "QB",
             "team": "SEA",
-            "status": "Active",
-            "injury_status": null,
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 30,
             "years_exp": 7,
             "search_rank": 691,
@@ -1734,7 +1734,7 @@
             "injury_status": null,
             "age": 29,
             "years_exp": 7,
-            "search_rank": 87,
+            "search_rank": 89,
             "depth_chart_position": "QB"
           },
           "source": {
@@ -2123,7 +2123,7 @@
             "injury_status": "Questionable",
             "age": 22,
             "years_exp": 1,
-            "search_rank": 383,
+            "search_rank": 385,
             "depth_chart_position": "RB"
           },
           "destination": {
@@ -2212,7 +2212,7 @@
             "injury_status": "Questionable",
             "age": 22,
             "years_exp": 1,
-            "search_rank": 383,
+            "search_rank": 385,
             "depth_chart_position": "RB"
           },
           "destination": {
@@ -2301,7 +2301,7 @@
             "injury_status": "Questionable",
             "age": 22,
             "years_exp": 1,
-            "search_rank": 383,
+            "search_rank": 385,
             "depth_chart_position": "RB"
           },
           "destination": {
@@ -2458,7 +2458,7 @@
             "injury_status": "Questionable",
             "age": 22,
             "years_exp": 1,
-            "search_rank": 383,
+            "search_rank": 385,
             "depth_chart_position": "RB"
           },
           "destination": {
@@ -2521,13 +2521,13 @@
             "player_id": "6828",
             "name": "AJ Dillon",
             "position": "RB",
-            "team": "CAR",
+            "team": null,
             "status": "Active",
             "injury_status": null,
             "age": 28,
             "years_exp": 6,
             "search_rank": 688,
-            "depth_chart_position": "RB"
+            "depth_chart_position": null
           },
           "destination": {
             "roster_id": 4,
@@ -2654,8 +2654,8 @@
             "name": "Drew Lock",
             "position": "QB",
             "team": "SEA",
-            "status": "Active",
-            "injury_status": null,
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 30,
             "years_exp": 7,
             "search_rank": 691,
@@ -3115,7 +3115,7 @@
             "injury_status": null,
             "age": 29,
             "years_exp": 7,
-            "search_rank": 87,
+            "search_rank": 89,
             "depth_chart_position": "QB"
           },
           "destination": {
@@ -3450,7 +3450,7 @@
             "injury_status": null,
             "age": 26,
             "years_exp": 0,
-            "search_rank": 624,
+            "search_rank": 622,
             "depth_chart_position": "SWR"
           },
           "destination": {
@@ -4191,13 +4191,13 @@
             "player_id": "7049",
             "name": "Jauan Jennings",
             "position": "WR",
-            "team": "MIN",
+            "team": null,
             "status": "Active",
             "injury_status": null,
             "age": 29,
             "years_exp": 6,
             "search_rank": 123,
-            "depth_chart_position": "SWR"
+            "depth_chart_position": null
           },
           "destination": {
             "roster_id": 6,
@@ -4383,13 +4383,13 @@
             "player_id": "6828",
             "name": "AJ Dillon",
             "position": "RB",
-            "team": "CAR",
+            "team": null,
             "status": "Active",
             "injury_status": null,
             "age": 28,
             "years_exp": 6,
             "search_rank": 688,
-            "depth_chart_position": "RB"
+            "depth_chart_position": null
           },
           "source": {
             "roster_id": 4,
@@ -4673,7 +4673,7 @@
             "team": "PIT",
             "status": "Active",
             "injury_status": null,
-            "age": 22,
+            "age": 23,
             "years_exp": 0,
             "search_rank": 194,
             "depth_chart_position": "RWR"
@@ -4741,7 +4741,7 @@
             "team": "PIT",
             "status": "Active",
             "injury_status": null,
-            "age": 22,
+            "age": 23,
             "years_exp": 0,
             "search_rank": 194,
             "depth_chart_position": "RWR"
@@ -5087,7 +5087,7 @@
             "injury_status": null,
             "age": 26,
             "years_exp": 0,
-            "search_rank": 624,
+            "search_rank": 622,
             "depth_chart_position": "SWR"
           },
           "source": {
@@ -5265,7 +5265,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 0,
-            "search_rank": 162,
+            "search_rank": 161,
             "depth_chart_position": "RB"
           },
           "source": {
@@ -5853,7 +5853,7 @@
             "injury_status": null,
             "age": 29,
             "years_exp": 7,
-            "search_rank": 87,
+            "search_rank": 89,
             "depth_chart_position": "QB"
           },
           "destination": {
@@ -6052,7 +6052,7 @@
             "injury_status": null,
             "age": 29,
             "years_exp": 7,
-            "search_rank": 87,
+            "search_rank": 89,
             "depth_chart_position": "QB"
           },
           "destination": {
@@ -6086,7 +6086,7 @@
             "injury_status": null,
             "age": 27,
             "years_exp": 5,
-            "search_rank": 155,
+            "search_rank": 153,
             "depth_chart_position": "K"
           },
           "destination": {
@@ -6155,7 +6155,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 2,
-            "search_rank": 22,
+            "search_rank": 20,
             "depth_chart_position": "QB"
           },
           "source": {
@@ -6345,7 +6345,7 @@
             "injury_status": null,
             "age": 27,
             "years_exp": 5,
-            "search_rank": 155,
+            "search_rank": 153,
             "depth_chart_position": "K"
           },
           "destination": {
@@ -6668,7 +6668,7 @@
             "injury_status": null,
             "age": 27,
             "years_exp": 3,
-            "search_rank": 127,
+            "search_rank": 125,
             "depth_chart_position": "RB"
           },
           "source": {
@@ -6735,7 +6735,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 0,
-            "search_rank": 162,
+            "search_rank": 161,
             "depth_chart_position": "RB"
           },
           "destination": {
@@ -6880,7 +6880,7 @@
             "injury_status": null,
             "age": 27,
             "years_exp": 5,
-            "search_rank": 155,
+            "search_rank": 153,
             "depth_chart_position": "K"
           },
           "source": {
@@ -7257,7 +7257,7 @@
             "injury_status": null,
             "age": 29,
             "years_exp": 7,
-            "search_rank": 87,
+            "search_rank": 89,
             "depth_chart_position": "QB"
           },
           "source": {
@@ -7380,7 +7380,7 @@
             "age": 26,
             "years_exp": 3,
             "search_rank": 698,
-            "depth_chart_position": null
+            "depth_chart_position": "RB"
           },
           "destination": {
             "roster_id": 8,
@@ -7434,7 +7434,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 2,
-            "search_rank": 22,
+            "search_rank": 20,
             "depth_chart_position": "QB"
           },
           "destination": {
@@ -7845,7 +7845,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 2,
-            "search_rank": 22,
+            "search_rank": 20,
             "depth_chart_position": "QB"
           },
           "destination": {
@@ -8087,13 +8087,13 @@
             "player_id": "7049",
             "name": "Jauan Jennings",
             "position": "WR",
-            "team": "MIN",
+            "team": null,
             "status": "Active",
             "injury_status": null,
             "age": 29,
             "years_exp": 6,
             "search_rank": 123,
-            "depth_chart_position": "SWR"
+            "depth_chart_position": null
           },
           "source": {
             "roster_id": 6,
@@ -8409,12 +8409,12 @@
             "name": "Malik Washington",
             "position": "WR",
             "team": "MIA",
-            "status": "Active",
-            "injury_status": "Out",
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 25,
             "years_exp": 2,
-            "search_rank": 176,
-            "depth_chart_position": "SWR"
+            "search_rank": 177,
+            "depth_chart_position": null
           },
           "destination": {
             "roster_id": 5,
@@ -8443,8 +8443,8 @@
             "name": "Deshaun Watson",
             "position": "QB",
             "team": "CLE",
-            "status": "Active",
-            "injury_status": "Out",
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 31,
             "years_exp": 9,
             "search_rank": 291,
@@ -8465,12 +8465,12 @@
             "name": "Malik Washington",
             "position": "WR",
             "team": "MIA",
-            "status": "Active",
-            "injury_status": "Out",
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 25,
             "years_exp": 2,
-            "search_rank": 176,
-            "depth_chart_position": "SWR"
+            "search_rank": 177,
+            "depth_chart_position": null
           },
           "source": {
             "roster_id": 11,
@@ -8695,7 +8695,7 @@
             "age": 26,
             "years_exp": 3,
             "search_rank": 698,
-            "depth_chart_position": null
+            "depth_chart_position": "RB"
           },
           "source": {
             "roster_id": 8,
@@ -9214,7 +9214,7 @@
             "injury_status": null,
             "age": 29,
             "years_exp": 7,
-            "search_rank": 87,
+            "search_rank": 89,
             "depth_chart_position": "QB"
           },
           "destination": {
@@ -9503,7 +9503,7 @@
             "injury_status": null,
             "age": 29,
             "years_exp": 7,
-            "search_rank": 87,
+            "search_rank": 89,
             "depth_chart_position": "QB"
           },
           "source": {
@@ -9762,7 +9762,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 0,
-            "search_rank": 162,
+            "search_rank": 161,
             "depth_chart_position": "RB"
           },
           "source": {
@@ -9846,8 +9846,8 @@
             "name": "Drew Lock",
             "position": "QB",
             "team": "SEA",
-            "status": "Active",
-            "injury_status": null,
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 30,
             "years_exp": 7,
             "search_rank": 691,
@@ -9952,7 +9952,7 @@
             "injury_status": null,
             "age": 27,
             "years_exp": 3,
-            "search_rank": 127,
+            "search_rank": 125,
             "depth_chart_position": "RB"
           },
           "destination": {
@@ -10212,7 +10212,7 @@
             "injury_status": null,
             "age": 29,
             "years_exp": 7,
-            "search_rank": 87,
+            "search_rank": 89,
             "depth_chart_position": "QB"
           },
           "source": {
@@ -11210,7 +11210,7 @@
             "team": "PIT",
             "status": "Active",
             "injury_status": null,
-            "age": 22,
+            "age": 23,
             "years_exp": 0,
             "search_rank": 194,
             "depth_chart_position": "RWR"
@@ -11813,7 +11813,7 @@
             "injury_status": null,
             "age": 27,
             "years_exp": 3,
-            "search_rank": 127,
+            "search_rank": 125,
             "depth_chart_position": "RB"
           },
           "destination": {
@@ -11844,8 +11844,8 @@
             "name": "Deshaun Watson",
             "position": "QB",
             "team": "CLE",
-            "status": "Active",
-            "injury_status": "Out",
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 31,
             "years_exp": 9,
             "search_rank": 291,
@@ -11936,7 +11936,7 @@
             "injury_status": null,
             "age": 25,
             "years_exp": 0,
-            "search_rank": 162,
+            "search_rank": 161,
             "depth_chart_position": "RB"
           },
           "destination": {
@@ -12500,8 +12500,8 @@
             "name": "Drew Lock",
             "position": "QB",
             "team": "SEA",
-            "status": "Active",
-            "injury_status": null,
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 30,
             "years_exp": 7,
             "search_rank": 691,
@@ -12988,8 +12988,8 @@
             "name": "Drew Lock",
             "position": "QB",
             "team": "SEA",
-            "status": "Active",
-            "injury_status": null,
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 30,
             "years_exp": 7,
             "search_rank": 691,
@@ -13589,6 +13589,362 @@
       ]
     },
     {
+      "transaction_id": "1433742661730193408",
+      "week": 12,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1796193397508,
+      "faab": 25,
+      "adds": [
+        {
+          "player": {
+            "player_id": "4663",
+            "name": "Austin Ekeler",
+            "position": "RB",
+            "team": "WAS",
+            "status": "Active",
+            "injury_status": null,
+            "age": 31,
+            "years_exp": 9,
+            "search_rank": 632,
+            "depth_chart_position": "RB"
+          },
+          "destination": {
+            "roster_id": 6,
+            "owner_user_id": "1263688729139097600",
+            "username": "KHurrie",
+            "team_name": "LaPorta Pottie"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "11630",
+            "name": "Roman Wilson",
+            "position": "WR",
+            "team": "PIT",
+            "status": "Active",
+            "injury_status": null,
+            "age": 25,
+            "years_exp": 2,
+            "search_rank": 688,
+            "depth_chart_position": "SWR"
+          },
+          "source": {
+            "roster_id": 6,
+            "owner_user_id": "1263688729139097600",
+            "username": "KHurrie",
+            "team_name": "LaPorta Pottie"
+          }
+        }
+      ],
+      "roster_ids": [
+        6
+      ]
+    },
+    {
+      "transaction_id": "1433650065922076672",
+      "week": 12,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1796171320947,
+      "faab": 1,
+      "adds": [
+        {
+          "player": {
+            "player_id": "13394",
+            "name": "Josh Cameron",
+            "position": "WR",
+            "team": "JAX",
+            "status": "Active",
+            "injury_status": null,
+            "age": 23,
+            "years_exp": 0,
+            "search_rank": 656,
+            "depth_chart_position": "SWR"
+          },
+          "destination": {
+            "roster_id": 4,
+            "owner_user_id": "979940216863608832",
+            "username": "Naz514",
+            "team_name": "Maye-B not so lucky"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "10218",
+            "name": "Xavier Hutchinson",
+            "position": "WR",
+            "team": "HOU",
+            "status": "Active",
+            "injury_status": null,
+            "age": 26,
+            "years_exp": 3,
+            "search_rank": 679,
+            "depth_chart_position": "SWR"
+          },
+          "source": {
+            "roster_id": 4,
+            "owner_user_id": "979940216863608832",
+            "username": "Naz514",
+            "team_name": "Maye-B not so lucky"
+          }
+        }
+      ],
+      "roster_ids": [
+        4
+      ]
+    },
+    {
+      "transaction_id": "1433600672023990272",
+      "week": 12,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796159544524,
+      "faab": null,
+      "adds": [],
+      "drops": [
+        {
+          "player": {
+            "player_id": "4227",
+            "name": "Harrison Butker",
+            "position": "K",
+            "team": "KC",
+            "status": "Active",
+            "injury_status": null,
+            "age": 31,
+            "years_exp": 9,
+            "search_rank": 155,
+            "depth_chart_position": "K"
+          },
+          "source": {
+            "roster_id": 7,
+            "owner_user_id": "713449654771056640",
+            "username": "Tonay",
+            "team_name": "Bech Don\u2019t Kill My Vibe"
+          }
+        }
+      ],
+      "roster_ids": [
+        7
+      ]
+    },
+    {
+      "transaction_id": "1433577774483767296",
+      "week": 12,
+      "type": "waiver",
+      "status": "failed",
+      "created": 1796154085326,
+      "faab": 1,
+      "adds": [
+        {
+          "player": {
+            "player_id": "11557",
+            "name": "Joe Milton",
+            "position": "QB",
+            "team": "PHI",
+            "status": "Active",
+            "injury_status": null,
+            "age": 26,
+            "years_exp": 2,
+            "search_rank": 503,
+            "depth_chart_position": "QB"
+          },
+          "destination": {
+            "roster_id": 10,
+            "owner_user_id": "1263230668070977536",
+            "username": "lionelesteban",
+            "team_name": "Kittle El Cero Miedo"
+          }
+        }
+      ],
+      "drops": [],
+      "roster_ids": [
+        10
+      ]
+    },
+    {
+      "transaction_id": "1433577742317674496",
+      "week": 12,
+      "type": "waiver",
+      "status": "failed",
+      "created": 1796154077657,
+      "faab": 3,
+      "adds": [
+        {
+          "player": {
+            "player_id": "4892",
+            "name": "Baker Mayfield",
+            "position": "QB",
+            "team": "TB",
+            "status": "Active",
+            "injury_status": null,
+            "age": 31,
+            "years_exp": 8,
+            "search_rank": 77,
+            "depth_chart_position": "QB"
+          },
+          "destination": {
+            "roster_id": 10,
+            "owner_user_id": "1263230668070977536",
+            "username": "lionelesteban",
+            "team_name": "Kittle El Cero Miedo"
+          }
+        }
+      ],
+      "drops": [],
+      "roster_ids": [
+        10
+      ]
+    },
+    {
+      "transaction_id": "1433566896547966976",
+      "week": 12,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1796151491824,
+      "faab": 3,
+      "adds": [
+        {
+          "player": {
+            "player_id": "11557",
+            "name": "Joe Milton",
+            "position": "QB",
+            "team": "PHI",
+            "status": "Active",
+            "injury_status": null,
+            "age": 26,
+            "years_exp": 2,
+            "search_rank": 503,
+            "depth_chart_position": "QB"
+          },
+          "destination": {
+            "roster_id": 10,
+            "owner_user_id": "1263230668070977536",
+            "username": "lionelesteban",
+            "team_name": "Kittle El Cero Miedo"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "4017",
+            "name": "Deshaun Watson",
+            "position": "QB",
+            "team": "CLE",
+            "status": "Inactive",
+            "injury_status": "IR",
+            "age": 31,
+            "years_exp": 9,
+            "search_rank": 291,
+            "depth_chart_position": "QB"
+          },
+          "source": {
+            "roster_id": 10,
+            "owner_user_id": "1263230668070977536",
+            "username": "lionelesteban",
+            "team_name": "Kittle El Cero Miedo"
+          }
+        }
+      ],
+      "roster_ids": [
+        10
+      ]
+    },
+    {
+      "transaction_id": "1433538923354677248",
+      "week": 12,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1796144822495,
+      "faab": 2,
+      "adds": [
+        {
+          "player": {
+            "player_id": "BUF",
+            "name": "Buffalo Bills",
+            "position": "DEF",
+            "team": "BUF",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "destination": {
+            "roster_id": 9,
+            "owner_user_id": "1263686208978944001",
+            "username": "kevkazoo",
+            "team_name": "Nacua Matata"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "CLE",
+            "name": "Cleveland Browns",
+            "position": "DEF",
+            "team": "CLE",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "source": {
+            "roster_id": 9,
+            "owner_user_id": "1263686208978944001",
+            "username": "kevkazoo",
+            "team_name": "Nacua Matata"
+          }
+        }
+      ],
+      "roster_ids": [
+        9
+      ]
+    },
+    {
+      "transaction_id": "1433525950347243520",
+      "week": 12,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796141729488,
+      "faab": null,
+      "adds": [],
+      "drops": [
+        {
+          "player": {
+            "player_id": "12472",
+            "name": "Raheim Sanders",
+            "position": "RB",
+            "team": "CLE",
+            "status": "Active",
+            "injury_status": null,
+            "age": 24,
+            "years_exp": 1,
+            "search_rank": 690,
+            "depth_chart_position": "RB"
+          },
+          "source": {
+            "roster_id": 6,
+            "owner_user_id": "1263688729139097600",
+            "username": "KHurrie",
+            "team_name": "LaPorta Pottie"
+          }
+        }
+      ],
+      "roster_ids": [
+        6
+      ]
+    },
+    {
       "transaction_id": "1432823098238840832",
       "week": 12,
       "type": "free_agent",
@@ -13636,8 +13992,8 @@
             "name": "Deshaun Watson",
             "position": "QB",
             "team": "CLE",
-            "status": "Active",
-            "injury_status": "Out",
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 31,
             "years_exp": 9,
             "search_rank": 291,
@@ -14116,8 +14472,8 @@
             "name": "Drew Lock",
             "position": "QB",
             "team": "SEA",
-            "status": "Active",
-            "injury_status": null,
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 30,
             "years_exp": 7,
             "search_rank": 691,

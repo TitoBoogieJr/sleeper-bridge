@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-01T12:04:34.379283+00:00",
+  "snapshot_generated_at": "2026-12-02T11:10:47.204698+00:00",
   "drafts": [
     {
       "created": 1767560932099,
@@ -489,7 +489,7 @@
         "team": "LV",
         "status": "Active",
         "injury_status": null,
-        "age": 22,
+        "age": 23,
         "years_exp": 1,
         "search_rank": 12,
         "depth_chart_position": "RB"
@@ -513,7 +513,7 @@
         "position": "RB",
         "team": "LAR",
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "age": 26,
         "years_exp": 4,
         "search_rank": 13,
@@ -1216,7 +1216,7 @@
         "injury_status": null,
         "age": 24,
         "years_exp": 1,
-        "search_rank": 48,
+        "search_rank": 49,
         "depth_chart_position": "TE"
       },
       "round": 4,
@@ -1616,7 +1616,7 @@
         "injury_status": null,
         "age": 24,
         "years_exp": 2,
-        "search_rank": 63,
+        "search_rank": 65,
         "depth_chart_position": "LWR"
       },
       "round": 5,
@@ -1641,7 +1641,7 @@
         "injury_status": "IR",
         "age": 28,
         "years_exp": 6,
-        "search_rank": 29,
+        "search_rank": 27,
         "depth_chart_position": "QB"
       },
       "round": 5,
@@ -1716,7 +1716,7 @@
         "injury_status": null,
         "age": 26,
         "years_exp": 3,
-        "search_rank": 63,
+        "search_rank": 65,
         "depth_chart_position": "TE"
       },
       "round": 5,
@@ -1991,7 +1991,7 @@
         "injury_status": null,
         "age": 25,
         "years_exp": 2,
-        "search_rank": 22,
+        "search_rank": 20,
         "depth_chart_position": "QB"
       },
       "round": 6,
@@ -2113,7 +2113,7 @@
         "position": "RB",
         "team": "TB",
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "age": 27,
         "years_exp": 5,
         "search_rank": 86,
@@ -2164,7 +2164,7 @@
         "team": "MIN",
         "status": "Active",
         "injury_status": null,
-        "age": 31,
+        "age": 32,
         "years_exp": 9,
         "search_rank": 85,
         "depth_chart_position": "RB"
@@ -2666,7 +2666,7 @@
         "injury_status": null,
         "age": 33,
         "years_exp": 11,
-        "search_rank": 104,
+        "search_rank": 105,
         "depth_chart_position": "SWR"
       },
       "round": 8,
@@ -2766,7 +2766,7 @@
         "injury_status": null,
         "age": 27,
         "years_exp": 3,
-        "search_rank": 127,
+        "search_rank": 125,
         "depth_chart_position": "RB"
       },
       "round": 8,
@@ -3191,7 +3191,7 @@
         "injury_status": null,
         "age": 25,
         "years_exp": 0,
-        "search_rank": 162,
+        "search_rank": 161,
         "depth_chart_position": "RB"
       },
       "round": 9,
@@ -4066,7 +4066,7 @@
         "injury_status": null,
         "age": 29,
         "years_exp": 7,
-        "search_rank": 87,
+        "search_rank": 89,
         "depth_chart_position": "QB"
       },
       "round": 12,
@@ -4141,7 +4141,7 @@
         "injury_status": null,
         "age": 27,
         "years_exp": 5,
-        "search_rank": 155,
+        "search_rank": 153,
         "depth_chart_position": "K"
       },
       "round": 12,
@@ -4212,12 +4212,12 @@
         "name": "Malik Washington",
         "position": "WR",
         "team": "MIA",
-        "status": "Active",
-        "injury_status": "Out",
+        "status": "Inactive",
+        "injury_status": "IR",
         "age": 25,
         "years_exp": 2,
-        "search_rank": 176,
-        "depth_chart_position": "SWR"
+        "search_rank": 177,
+        "depth_chart_position": null
       },
       "round": 12,
       "pick_no": 166,
@@ -4812,8 +4812,8 @@
         "name": "Tyler Shough",
         "position": "QB",
         "team": "NO",
-        "status": "Active",
-        "injury_status": "Questionable",
+        "status": "Inactive",
+        "injury_status": "Out",
         "age": 27,
         "years_exp": 1,
         "search_rank": 88,

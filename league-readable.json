@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-01T12:04:34.379283+00:00",
+  "snapshot_generated_at": "2026-12-02T11:10:47.204698+00:00",
   "current_week": 13,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -21,27 +21,27 @@
       },
       "starters": [
         {
-          "player_id": "1373",
-          "name": "Geno Smith",
+          "player_id": "6797",
+          "name": "Justin Herbert",
           "position": "QB",
-          "team": "NYJ",
+          "team": "LAC",
           "status": "Active",
-          "injury_status": null,
-          "age": 36,
-          "years_exp": 13,
-          "search_rank": 210,
+          "injury_status": "Out",
+          "age": 28,
+          "years_exp": 6,
+          "search_rank": 33,
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "3198",
-          "name": "Derrick Henry",
+          "player_id": "7021",
+          "name": "Rico Dowdle",
           "position": "RB",
-          "team": "BAL",
+          "team": "PIT",
           "status": "Active",
           "injury_status": null,
-          "age": 32,
-          "years_exp": 10,
-          "search_rank": 7,
+          "age": 28,
+          "years_exp": 6,
+          "search_rank": 65,
           "depth_chart_position": "RB"
         },
         {
@@ -57,16 +57,16 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "9997",
-          "name": "Zay Flowers",
+          "player_id": "12514",
+          "name": "Emeka Egbuka",
           "position": "WR",
-          "team": "BAL",
+          "team": "TB",
           "status": "Active",
           "injury_status": null,
-          "age": 26,
-          "years_exp": 3,
-          "search_rank": 40,
-          "depth_chart_position": "SWR"
+          "age": 24,
+          "years_exp": 1,
+          "search_rank": 38,
+          "depth_chart_position": "LWR"
         },
         {
           "player_id": "5872",
@@ -117,10 +117,10 @@
           "depth_chart_position": "K"
         },
         {
-          "player_id": "NYJ",
-          "name": "New York Jets",
+          "player_id": "LAR",
+          "name": "Los Angeles Rams",
           "position": "DEF",
-          "team": "NYJ",
+          "team": "LAR",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -143,29 +143,55 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "12514",
-          "name": "Emeka Egbuka",
-          "position": "WR",
-          "team": "TB",
+          "player_id": "1373",
+          "name": "Geno Smith",
+          "position": "QB",
+          "team": "NYJ",
           "status": "Active",
           "injury_status": null,
-          "age": 24,
-          "years_exp": 1,
-          "search_rank": 38,
-          "depth_chart_position": "LWR"
+          "age": 36,
+          "years_exp": 13,
+          "search_rank": 210,
+          "depth_chart_position": "QB"
         },
         {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
+          "player_id": "3198",
+          "name": "Derrick Henry",
           "position": "RB",
-          "team": "PIT",
+          "team": "BAL",
           "status": "Active",
           "injury_status": null,
-          "age": 28,
-          "years_exp": 6,
-          "search_rank": 65,
+          "age": 32,
+          "years_exp": 10,
+          "search_rank": 7,
           "depth_chart_position": "RB"
         },
+        {
+          "player_id": "9997",
+          "name": "Zay Flowers",
+          "position": "WR",
+          "team": "BAL",
+          "status": "Active",
+          "injury_status": null,
+          "age": 26,
+          "years_exp": 3,
+          "search_rank": 40,
+          "depth_chart_position": "SWR"
+        },
+        {
+          "player_id": "NYJ",
+          "name": "New York Jets",
+          "position": "DEF",
+          "team": "NYJ",
+          "status": null,
+          "injury_status": null,
+          "age": null,
+          "years_exp": null,
+          "search_rank": null,
+          "depth_chart_position": null
+        }
+      ],
+      "reserve": [
         {
           "player_id": "8122",
           "name": "Zonovan Knight",
@@ -177,32 +203,6 @@
           "years_exp": 4,
           "search_rank": 669,
           "depth_chart_position": "RB"
-        },
-        {
-          "player_id": "LAR",
-          "name": "Los Angeles Rams",
-          "position": "DEF",
-          "team": "LAR",
-          "status": null,
-          "injury_status": null,
-          "age": null,
-          "years_exp": null,
-          "search_rank": null,
-          "depth_chart_position": null
-        }
-      ],
-      "reserve": [
-        {
-          "player_id": "6797",
-          "name": "Justin Herbert",
-          "position": "QB",
-          "team": "LAC",
-          "status": "Active",
-          "injury_status": "Out",
-          "age": 28,
-          "years_exp": 6,
-          "search_rank": 33,
-          "depth_chart_position": "QB"
         }
       ]
     },
@@ -441,16 +441,16 @@
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "12527",
-          "name": "Ashton Jeanty",
-          "position": "RB",
-          "team": "LV",
-          "status": "Active",
+          "player_id": "0",
+          "name": "Unknown (0)",
+          "position": null,
+          "team": null,
+          "status": null,
           "injury_status": null,
-          "age": 22,
-          "years_exp": 1,
-          "search_rank": 12,
-          "depth_chart_position": "RB"
+          "age": null,
+          "years_exp": null,
+          "search_rank": null,
+          "depth_chart_position": null
         },
         {
           "player_id": "9224",
@@ -521,7 +521,7 @@
           "injury_status": null,
           "age": 27,
           "years_exp": 5,
-          "search_rank": 155,
+          "search_rank": 153,
           "depth_chart_position": "K"
         },
         {
@@ -563,6 +563,18 @@
           "depth_chart_position": "QB"
         },
         {
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "team": "LV",
+          "status": "Active",
+          "injury_status": null,
+          "age": 23,
+          "years_exp": 1,
+          "search_rank": 12,
+          "depth_chart_position": "RB"
+        },
+        {
           "player_id": "12540",
           "name": "Chimere Dike",
           "position": "WR",
@@ -595,7 +607,7 @@
           "injury_status": null,
           "age": 23,
           "years_exp": 0,
-          "search_rank": 199,
+          "search_rank": 201,
           "depth_chart_position": "RWR"
         }
       ],
@@ -610,7 +622,7 @@
         "wins": 7,
         "losses": 17,
         "ties": 0,
-        "faab_used": 98
+        "faab_used": 99
       },
       "starters": [
         {
@@ -618,8 +630,8 @@
           "name": "Tyler Shough",
           "position": "QB",
           "team": "NO",
-          "status": "Active",
-          "injury_status": "Questionable",
+          "status": "Inactive",
+          "injury_status": "Out",
           "age": 27,
           "years_exp": 1,
           "search_rank": 88,
@@ -650,15 +662,15 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "10218",
-          "name": "Xavier Hutchinson",
+          "player_id": "13394",
+          "name": "Josh Cameron",
           "position": "WR",
-          "team": "HOU",
+          "team": "JAX",
           "status": "Active",
           "injury_status": null,
-          "age": 26,
-          "years_exp": 3,
-          "search_rank": 679,
+          "age": 23,
+          "years_exp": 0,
+          "search_rank": 656,
           "depth_chart_position": "SWR"
         },
         {
@@ -710,10 +722,10 @@
           "depth_chart_position": "K"
         },
         {
-          "player_id": "NE",
-          "name": "New England Patriots",
+          "player_id": "CHI",
+          "name": "Chicago Bears",
           "position": "DEF",
-          "team": "NE",
+          "team": "CHI",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -744,7 +756,7 @@
           "injury_status": null,
           "age": 25,
           "years_exp": 0,
-          "search_rank": 162,
+          "search_rank": 161,
           "depth_chart_position": "RB"
         },
         {
@@ -768,14 +780,14 @@
           "injury_status": null,
           "age": 26,
           "years_exp": 3,
-          "search_rank": 63,
+          "search_rank": 65,
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "CHI",
-          "name": "Chicago Bears",
+          "player_id": "NE",
+          "name": "New England Patriots",
           "position": "DEF",
-          "team": "CHI",
+          "team": "NE",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -888,12 +900,12 @@
           "name": "Malik Washington",
           "position": "WR",
           "team": "MIA",
-          "status": "Active",
-          "injury_status": "Out",
+          "status": "Inactive",
+          "injury_status": "IR",
           "age": 25,
           "years_exp": 2,
-          "search_rank": 176,
-          "depth_chart_position": "SWR"
+          "search_rank": 177,
+          "depth_chart_position": null
         },
         {
           "player_id": "8130",
@@ -1016,7 +1028,7 @@
           "injury_status": "IR",
           "age": 28,
           "years_exp": 6,
-          "search_rank": 29,
+          "search_rank": 27,
           "depth_chart_position": "QB"
         }
       ]
@@ -1030,7 +1042,7 @@
         "wins": 9,
         "losses": 14,
         "ties": 1,
-        "faab_used": 45
+        "faab_used": 70
       },
       "starters": [
         {
@@ -1046,15 +1058,15 @@
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "6813",
-          "name": "Jonathan Taylor",
+          "player_id": "11647",
+          "name": "Kimani Vidal",
           "position": "RB",
-          "team": "IND",
+          "team": "LAC",
           "status": "Active",
-          "injury_status": null,
-          "age": 27,
-          "years_exp": 6,
-          "search_rank": 4,
+          "injury_status": "Questionable",
+          "age": 25,
+          "years_exp": 2,
+          "search_rank": 141,
           "depth_chart_position": "RB"
         },
         {
@@ -1156,27 +1168,15 @@
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "11630",
-          "name": "Roman Wilson",
-          "position": "WR",
-          "team": "PIT",
+          "player_id": "4663",
+          "name": "Austin Ekeler",
+          "position": "RB",
+          "team": "WAS",
           "status": "Active",
           "injury_status": null,
-          "age": 25,
-          "years_exp": 2,
-          "search_rank": 688,
-          "depth_chart_position": "SWR"
-        },
-        {
-          "player_id": "11647",
-          "name": "Kimani Vidal",
-          "position": "RB",
-          "team": "LAC",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "age": 25,
-          "years_exp": 2,
-          "search_rank": 141,
+          "age": 31,
+          "years_exp": 9,
+          "search_rank": 632,
           "depth_chart_position": "RB"
         },
         {
@@ -1192,6 +1192,18 @@
           "depth_chart_position": "LWR"
         },
         {
+          "player_id": "6813",
+          "name": "Jonathan Taylor",
+          "position": "RB",
+          "team": "IND",
+          "status": "Active",
+          "injury_status": null,
+          "age": 27,
+          "years_exp": 6,
+          "search_rank": 4,
+          "depth_chart_position": "RB"
+        },
+        {
           "player_id": "JAX",
           "name": "Jacksonville Jaguars",
           "position": "DEF",
@@ -1204,20 +1216,7 @@
           "depth_chart_position": null
         }
       ],
-      "reserve": [
-        {
-          "player_id": "12472",
-          "name": "Raheim Sanders",
-          "position": "RB",
-          "team": "CLE",
-          "status": "Active",
-          "injury_status": null,
-          "age": 24,
-          "years_exp": 1,
-          "search_rank": 690,
-          "depth_chart_position": "RB"
-        }
-      ]
+      "reserve": []
     },
     {
       "roster_id": 7,
@@ -1316,22 +1315,22 @@
           "depth_chart_position": "LWR"
         },
         {
-          "player_id": "4227",
-          "name": "Harrison Butker",
-          "position": "K",
-          "team": "KC",
-          "status": "Active",
+          "player_id": "0",
+          "name": "Unknown (0)",
+          "position": null,
+          "team": null,
+          "status": null,
           "injury_status": null,
-          "age": 31,
-          "years_exp": 9,
-          "search_rank": 155,
-          "depth_chart_position": "K"
+          "age": null,
+          "years_exp": null,
+          "search_rank": null,
+          "depth_chart_position": null
         },
         {
-          "player_id": "BAL",
-          "name": "Baltimore Ravens",
-          "position": "DEF",
-          "team": "BAL",
+          "player_id": "0",
+          "name": "Unknown (0)",
+          "position": null,
+          "team": null,
           "status": null,
           "injury_status": null,
           "age": null,
@@ -1374,7 +1373,7 @@
           "injury_status": null,
           "age": 33,
           "years_exp": 11,
-          "search_rank": 104,
+          "search_rank": 105,
           "depth_chart_position": "SWR"
         },
         {
@@ -1400,6 +1399,18 @@
           "years_exp": 3,
           "search_rank": 130,
           "depth_chart_position": "QB"
+        },
+        {
+          "player_id": "BAL",
+          "name": "Baltimore Ravens",
+          "position": "DEF",
+          "team": "BAL",
+          "status": null,
+          "injury_status": null,
+          "age": null,
+          "years_exp": null,
+          "search_rank": null,
+          "depth_chart_position": null
         }
       ],
       "reserve": [
@@ -1450,7 +1461,7 @@
           "injury_status": "Questionable",
           "age": 22,
           "years_exp": 1,
-          "search_rank": 383,
+          "search_rank": 385,
           "depth_chart_position": "RB"
         },
         {
@@ -1624,7 +1635,7 @@
         "wins": 14,
         "losses": 10,
         "ties": 0,
-        "faab_used": 27
+        "faab_used": 29
       },
       "starters": [
         {
@@ -1684,7 +1695,7 @@
           "injury_status": null,
           "age": 24,
           "years_exp": 2,
-          "search_rank": 63,
+          "search_rank": 65,
           "depth_chart_position": "LWR"
         },
         {
@@ -1700,15 +1711,15 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
           "position": "RB",
-          "team": "JAX",
+          "team": "ARI",
           "status": "Active",
           "injury_status": null,
-          "age": 27,
-          "years_exp": 3,
-          "search_rank": 127,
+          "age": 26,
+          "years_exp": 4,
+          "search_rank": 89,
           "depth_chart_position": "RB"
         },
         {
@@ -1724,10 +1735,10 @@
           "depth_chart_position": "K"
         },
         {
-          "player_id": "CLE",
-          "name": "Cleveland Browns",
-          "position": "DEF",
-          "team": "CLE",
+          "player_id": "0",
+          "name": "Unknown (0)",
+          "position": null,
+          "team": null,
           "status": null,
           "injury_status": null,
           "age": null,
@@ -1737,6 +1748,18 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "team": "JAX",
+          "status": "Active",
+          "injury_status": null,
+          "age": 27,
+          "years_exp": 3,
+          "search_rank": 125,
+          "depth_chart_position": "RB"
+        },
         {
           "player_id": "11783",
           "name": "Ryan Flournoy",
@@ -1786,16 +1809,16 @@
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
-          "position": "RB",
-          "team": "ARI",
-          "status": "Active",
+          "player_id": "BUF",
+          "name": "Buffalo Bills",
+          "position": "DEF",
+          "team": "BUF",
+          "status": null,
           "injury_status": null,
-          "age": 26,
-          "years_exp": 4,
-          "search_rank": 89,
-          "depth_chart_position": "RB"
+          "age": null,
+          "years_exp": null,
+          "search_rank": null,
+          "depth_chart_position": null
         }
       ],
       "reserve": [
@@ -1822,20 +1845,20 @@
         "wins": 17,
         "losses": 7,
         "ties": 0,
-        "faab_used": 95
+        "faab_used": 98
       },
       "starters": [
         {
-          "player_id": "4017",
-          "name": "Deshaun Watson",
-          "position": "QB",
-          "team": "CLE",
-          "status": "Active",
-          "injury_status": "Out",
-          "age": 31,
-          "years_exp": 9,
-          "search_rank": 291,
-          "depth_chart_position": "QB"
+          "player_id": "0",
+          "name": "Unknown (0)",
+          "position": null,
+          "team": null,
+          "status": null,
+          "injury_status": null,
+          "age": null,
+          "years_exp": null,
+          "search_rank": null,
+          "depth_chart_position": null
         },
         {
           "player_id": "9509",
@@ -1850,15 +1873,15 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "13337",
-          "name": "Emmett Johnson",
+          "player_id": "7594",
+          "name": "Chuba Hubbard",
           "position": "RB",
-          "team": "KC",
+          "team": "CAR",
           "status": "Active",
           "injury_status": null,
-          "age": 23,
-          "years_exp": 0,
-          "search_rank": 113,
+          "age": 27,
+          "years_exp": 5,
+          "search_rank": 66,
           "depth_chart_position": "RB"
         },
         {
@@ -1898,16 +1921,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "7594",
-          "name": "Chuba Hubbard",
-          "position": "RB",
-          "team": "CAR",
+          "player_id": "5844",
+          "name": "T.J. Hockenson",
+          "position": "TE",
+          "team": "MIN",
           "status": "Active",
           "injury_status": null,
-          "age": 27,
-          "years_exp": 5,
-          "search_rank": 66,
-          "depth_chart_position": "RB"
+          "age": 29,
+          "years_exp": 7,
+          "search_rank": 128,
+          "depth_chart_position": "TE"
         },
         {
           "player_id": "13833",
@@ -1922,10 +1945,10 @@
           "depth_chart_position": "K"
         },
         {
-          "player_id": "CIN",
-          "name": "Cincinnati Bengals",
+          "player_id": "TB",
+          "name": "Tampa Bay Buccaneers",
           "position": "DEF",
-          "team": "CIN",
+          "team": "TB",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -1935,6 +1958,18 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "11557",
+          "name": "Joe Milton",
+          "position": "QB",
+          "team": "PHI",
+          "status": "Active",
+          "injury_status": null,
+          "age": 26,
+          "years_exp": 2,
+          "search_rank": 503,
+          "depth_chart_position": "QB"
+        },
         {
           "player_id": "12492",
           "name": "Pat Bryant",
@@ -1960,16 +1995,16 @@
           "depth_chart_position": "RWR"
         },
         {
-          "player_id": "5844",
-          "name": "T.J. Hockenson",
-          "position": "TE",
-          "team": "MIN",
+          "player_id": "13337",
+          "name": "Emmett Johnson",
+          "position": "RB",
+          "team": "KC",
           "status": "Active",
           "injury_status": null,
-          "age": 29,
-          "years_exp": 7,
-          "search_rank": 128,
-          "depth_chart_position": "TE"
+          "age": 23,
+          "years_exp": 0,
+          "search_rank": 113,
+          "depth_chart_position": "RB"
         },
         {
           "player_id": "8155",
@@ -1984,10 +2019,10 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "TB",
-          "name": "Tampa Bay Buccaneers",
+          "player_id": "CIN",
+          "name": "Cincinnati Bengals",
           "position": "DEF",
-          "team": "TB",
+          "team": "CIN",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -2187,7 +2222,7 @@
           "position": "RB",
           "team": "TB",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 27,
           "years_exp": 5,
           "search_rank": 86,
@@ -2474,7 +2509,7 @@
           "team": "MIN",
           "status": "Active",
           "injury_status": null,
-          "age": 31,
+          "age": 32,
           "years_exp": 9,
           "search_rank": 85,
           "depth_chart_position": "RB"
@@ -2686,7 +2721,7 @@
           "injury_status": null,
           "age": 25,
           "years_exp": 2,
-          "search_rank": 22,
+          "search_rank": 20,
           "depth_chart_position": "QB"
         },
         {
@@ -2746,7 +2781,7 @@
           "injury_status": null,
           "age": 24,
           "years_exp": 1,
-          "search_rank": 48,
+          "search_rank": 49,
           "depth_chart_position": "TE"
         },
         {
@@ -2829,7 +2864,7 @@
           "position": "RB",
           "team": "LAR",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 26,
           "years_exp": 4,
           "search_rank": 13,
