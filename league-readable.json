@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-03T13:44:14.211583+00:00",
+  "snapshot_generated_at": "2026-12-04T08:29:32.685629+00:00",
   "current_week": 13,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -872,15 +872,15 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "4866",
-          "name": "Saquon Barkley",
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
           "position": "RB",
-          "team": "PHI",
+          "team": "JAX",
           "status": "Active",
           "injury_status": "Questionable",
-          "age": 29,
-          "years_exp": 8,
-          "search_rank": 10,
+          "age": 23,
+          "years_exp": 1,
+          "search_rank": 44,
           "depth_chart_position": "RB"
         },
         {
@@ -970,18 +970,6 @@
           "depth_chart_position": null
         },
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "team": "JAX",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "age": 23,
-          "years_exp": 1,
-          "search_rank": 44,
-          "depth_chart_position": "RB"
-        },
-        {
           "player_id": "13305",
           "name": "Mike Washington Jr.",
           "position": "RB",
@@ -1015,6 +1003,18 @@
           "age": 31,
           "years_exp": 9,
           "search_rank": 119,
+          "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "4866",
+          "name": "Saquon Barkley",
+          "position": "RB",
+          "team": "PHI",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "age": 29,
+          "years_exp": 8,
+          "search_rank": 10,
           "depth_chart_position": "RB"
         }
       ],
@@ -1204,16 +1204,16 @@
           "depth_chart_position": "SWR"
         },
         {
-          "player_id": "JAX",
-          "name": "Jacksonville Jaguars",
-          "position": "DEF",
-          "team": "JAX",
-          "status": null,
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB",
+          "status": "Active",
           "injury_status": null,
-          "age": null,
-          "years_exp": null,
-          "search_rank": null,
-          "depth_chart_position": null
+          "age": 25,
+          "years_exp": 3,
+          "search_rank": 155,
+          "depth_chart_position": "RB"
         }
       ],
       "reserve": []
@@ -1441,27 +1441,27 @@
       },
       "starters": [
         {
-          "player_id": "7523",
-          "name": "Trevor Lawrence",
+          "player_id": "6804",
+          "name": "Jordan Love",
           "position": "QB",
-          "team": "JAX",
+          "team": "GB",
           "status": "Active",
           "injury_status": null,
-          "age": 27,
-          "years_exp": 5,
-          "search_rank": 42,
+          "age": 28,
+          "years_exp": 6,
+          "search_rank": 66,
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
+          "player_id": "8151",
+          "name": "Kenneth Walker III",
           "position": "RB",
-          "team": "MIA",
+          "team": "KC",
           "status": "Active",
-          "injury_status": "Questionable",
-          "age": 22,
-          "years_exp": 1,
-          "search_rank": 385,
+          "injury_status": null,
+          "age": 26,
+          "years_exp": 4,
+          "search_rank": 19,
           "depth_chart_position": "RB"
         },
         {
@@ -1489,15 +1489,15 @@
           "depth_chart_position": "RWR"
         },
         {
-          "player_id": "8146",
-          "name": "Garrett Wilson",
+          "player_id": "11628",
+          "name": "Marvin Harrison Jr.",
           "position": "WR",
-          "team": "NYJ",
+          "team": "HOU",
           "status": "Active",
-          "injury_status": null,
-          "age": 26,
-          "years_exp": 4,
-          "search_rank": 38,
+          "injury_status": "Questionable",
+          "age": 24,
+          "years_exp": 2,
+          "search_rank": 73,
           "depth_chart_position": "LWR"
         },
         {
@@ -1513,16 +1513,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "11628",
-          "name": "Marvin Harrison Jr.",
-          "position": "WR",
-          "team": "HOU",
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "team": "MIA",
           "status": "Active",
           "injury_status": "Questionable",
-          "age": 24,
-          "years_exp": 2,
-          "search_rank": 73,
-          "depth_chart_position": "LWR"
+          "age": 22,
+          "years_exp": 1,
+          "search_rank": 385,
+          "depth_chart_position": "RB"
         },
         {
           "player_id": "12185",
@@ -1563,15 +1563,15 @@
           "depth_chart_position": "RWR"
         },
         {
-          "player_id": "13330",
-          "name": "Kenyon Sadiq",
+          "player_id": "13322",
+          "name": "Sam Roush",
           "position": "TE",
-          "team": "NYJ",
+          "team": "CHI",
           "status": "Active",
           "injury_status": null,
-          "age": 21,
+          "age": 23,
           "years_exp": 0,
-          "search_rank": 109,
+          "search_rank": 630,
           "depth_chart_position": "TE"
         },
         {
@@ -1587,28 +1587,28 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "6804",
-          "name": "Jordan Love",
+          "player_id": "7523",
+          "name": "Trevor Lawrence",
           "position": "QB",
-          "team": "GB",
+          "team": "JAX",
           "status": "Active",
           "injury_status": null,
-          "age": 28,
-          "years_exp": 6,
-          "search_rank": 66,
+          "age": 27,
+          "years_exp": 5,
+          "search_rank": 42,
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "8151",
-          "name": "Kenneth Walker III",
-          "position": "RB",
-          "team": "KC",
+          "player_id": "8146",
+          "name": "Garrett Wilson",
+          "position": "WR",
+          "team": "NYJ",
           "status": "Active",
           "injury_status": null,
           "age": 26,
           "years_exp": 4,
-          "search_rank": 19,
-          "depth_chart_position": "RB"
+          "search_rank": 38,
+          "depth_chart_position": "LWR"
         }
       ],
       "reserve": [
@@ -2205,18 +2205,6 @@
           "depth_chart_position": "LWR"
         },
         {
-          "player_id": "7567",
-          "name": "Kenny Gainwell",
-          "position": "RB",
-          "team": "TB",
-          "status": "Inactive",
-          "injury_status": "IR",
-          "age": 27,
-          "years_exp": 5,
-          "search_rank": 86,
-          "depth_chart_position": "RB"
-        },
-        {
           "player_id": "9500",
           "name": "Josh Downs",
           "position": "WR",
@@ -2227,6 +2215,18 @@
           "years_exp": 3,
           "search_rank": 111,
           "depth_chart_position": "LWR"
+        },
+        {
+          "player_id": "PHI",
+          "name": "Philadelphia Eagles",
+          "position": "DEF",
+          "team": "PHI",
+          "status": null,
+          "injury_status": null,
+          "age": null,
+          "years_exp": null,
+          "search_rank": null,
+          "depth_chart_position": null
         }
       ],
       "reserve": [
@@ -2240,6 +2240,18 @@
           "age": 21,
           "years_exp": 0,
           "search_rank": 15,
+          "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "7567",
+          "name": "Kenny Gainwell",
+          "position": "RB",
+          "team": "TB",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "age": 27,
+          "years_exp": 5,
+          "search_rank": 86,
           "depth_chart_position": "RB"
         }
       ]

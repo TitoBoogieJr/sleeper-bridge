@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-03T13:44:14.211583+00:00",
+  "snapshot_generated_at": "2026-12-04T08:29:32.685629+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -14599,6 +14599,150 @@
       ],
       "roster_ids": [
         9
+      ]
+    },
+    {
+      "transaction_id": "1434368920218791936",
+      "week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796342709167,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "13322",
+            "name": "Sam Roush",
+            "position": "TE",
+            "team": "CHI",
+            "status": "Active",
+            "injury_status": null,
+            "age": 23,
+            "years_exp": 0,
+            "search_rank": 630,
+            "depth_chart_position": "TE"
+          },
+          "destination": {
+            "roster_id": 8,
+            "owner_user_id": "995178101929816064",
+            "username": "ChaseyChase73",
+            "team_name": "ChaseyChase73"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "13330",
+            "name": "Kenyon Sadiq",
+            "position": "TE",
+            "team": "NYJ",
+            "status": "Active",
+            "injury_status": null,
+            "age": 21,
+            "years_exp": 0,
+            "search_rank": 109,
+            "depth_chart_position": "TE"
+          },
+          "source": {
+            "roster_id": 8,
+            "owner_user_id": "995178101929816064",
+            "username": "ChaseyChase73",
+            "team_name": "ChaseyChase73"
+          }
+        }
+      ],
+      "roster_ids": [
+        8
+      ]
+    },
+    {
+      "transaction_id": "1434287051213127680",
+      "week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796323190075,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "PHI",
+            "name": "Philadelphia Eagles",
+            "position": "DEF",
+            "team": "PHI",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "destination": {
+            "roster_id": 11,
+            "owner_user_id": "1263707560905543680",
+            "username": "Ryan3041",
+            "team_name": "Ryan3041"
+          }
+        }
+      ],
+      "drops": [],
+      "roster_ids": [
+        11
+      ]
+    },
+    {
+      "transaction_id": "1434233750148882432",
+      "week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796310482111,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "9506",
+            "name": "Sean Tucker",
+            "position": "RB",
+            "team": "TB",
+            "status": "Active",
+            "injury_status": null,
+            "age": 25,
+            "years_exp": 3,
+            "search_rank": 155,
+            "depth_chart_position": "RB"
+          },
+          "destination": {
+            "roster_id": 6,
+            "owner_user_id": "1263688729139097600",
+            "username": "KHurrie",
+            "team_name": "LaPorta Pottie"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "JAX",
+            "name": "Jacksonville Jaguars",
+            "position": "DEF",
+            "team": "JAX",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "source": {
+            "roster_id": 6,
+            "owner_user_id": "1263688729139097600",
+            "username": "KHurrie",
+            "team_name": "LaPorta Pottie"
+          }
+        }
+      ],
+      "roster_ids": [
+        6
       ]
     },
     {
