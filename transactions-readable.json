@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-04T17:21:57.502621+00:00",
+  "snapshot_generated_at": "2026-12-05T00:05:17.355416+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -151,7 +151,7 @@
             "name": "Tyler Shough",
             "position": "QB",
             "team": "NO",
-            "status": "Inactive",
+            "status": "Active",
             "injury_status": "Out",
             "age": 27,
             "years_exp": 1,
@@ -219,7 +219,7 @@
             "name": "Tyler Shough",
             "position": "QB",
             "team": "NO",
-            "status": "Inactive",
+            "status": "Active",
             "injury_status": "Out",
             "age": 27,
             "years_exp": 1,
@@ -809,7 +809,7 @@
             "name": "Tyler Shough",
             "position": "QB",
             "team": "NO",
-            "status": "Inactive",
+            "status": "Active",
             "injury_status": "Out",
             "age": 27,
             "years_exp": 1,
@@ -2120,7 +2120,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -2209,7 +2209,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -2298,7 +2298,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -2455,7 +2455,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -2519,7 +2519,7 @@
         {
           "player": {
             "player_id": "6828",
-            "name": "AJ Dillon",
+            "name": "A.J. Dillon",
             "position": "RB",
             "team": "PHI",
             "status": "Active",
@@ -2832,7 +2832,7 @@
             "position": "TE",
             "team": "CAR",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 34,
             "years_exp": 11,
             "search_rank": 355,
@@ -3078,7 +3078,7 @@
             "position": "TE",
             "team": "PIT",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 28,
             "years_exp": 5,
             "search_rank": 230,
@@ -4381,7 +4381,7 @@
         {
           "player": {
             "player_id": "6828",
-            "name": "AJ Dillon",
+            "name": "A.J. Dillon",
             "position": "RB",
             "team": "PHI",
             "status": "Active",
@@ -4440,7 +4440,7 @@
             "position": "TE",
             "team": "PIT",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 28,
             "years_exp": 5,
             "search_rank": 230,
@@ -4885,7 +4885,7 @@
             "position": "TE",
             "team": "CAR",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 34,
             "years_exp": 11,
             "search_rank": 355,
@@ -4918,7 +4918,7 @@
             "position": "TE",
             "team": "PIT",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 28,
             "years_exp": 5,
             "search_rank": 230,
@@ -5028,7 +5028,7 @@
             "position": "QB",
             "team": "ATL",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 26,
             "years_exp": 2,
             "search_rank": 228,
@@ -5406,7 +5406,7 @@
             "position": "K",
             "team": "KC",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Out",
             "age": 31,
             "years_exp": 9,
             "search_rank": 155,
@@ -8156,7 +8156,7 @@
             "position": "RB",
             "team": "ARI",
             "status": "Active",
-            "injury_status": "Doubtful",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 4,
             "search_rank": 669,
@@ -9355,7 +9355,7 @@
             "position": "RB",
             "team": "ARI",
             "status": "Active",
-            "injury_status": "Doubtful",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 4,
             "search_rank": 669,
@@ -9568,7 +9568,7 @@
             "position": "RB",
             "team": "ARI",
             "status": "Active",
-            "injury_status": "Doubtful",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 4,
             "search_rank": 669,
@@ -10630,7 +10630,7 @@
             "player_id": "6806",
             "name": "J.K. Dobbins",
             "position": "RB",
-            "team": "DEN",
+            "team": null,
             "status": "Active",
             "injury_status": null,
             "age": 27,
@@ -10865,7 +10865,7 @@
             "position": "K",
             "team": "KC",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Out",
             "age": 31,
             "years_exp": 9,
             "search_rank": 155,
@@ -11008,7 +11008,7 @@
             "player_id": "6806",
             "name": "J.K. Dobbins",
             "position": "RB",
-            "team": "DEN",
+            "team": null,
             "status": "Active",
             "injury_status": null,
             "age": 27,
@@ -12098,7 +12098,7 @@
             "position": "TE",
             "team": "CAR",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 34,
             "years_exp": 11,
             "search_rank": 355,
@@ -12624,7 +12624,7 @@
             "position": "TE",
             "team": "CAR",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 34,
             "years_exp": 11,
             "search_rank": 355,
@@ -12768,7 +12768,7 @@
             "position": "WR",
             "team": "TEN",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 24,
             "years_exp": 1,
             "search_rank": 175,
@@ -12790,7 +12790,7 @@
             "position": "TE",
             "team": "CAR",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 34,
             "years_exp": 11,
             "search_rank": 355,
@@ -12845,7 +12845,7 @@
             "position": "QB",
             "team": "ATL",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 26,
             "years_exp": 2,
             "search_rank": 228,
@@ -13714,7 +13714,7 @@
             "position": "K",
             "team": "KC",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Out",
             "age": 31,
             "years_exp": 9,
             "search_rank": 155,
@@ -13960,7 +13960,7 @@
             "position": "WR",
             "team": "PIT",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 29,
             "years_exp": 6,
             "search_rank": 107,
@@ -14602,6 +14602,184 @@
       ]
     },
     {
+      "transaction_id": "1434718226985537536",
+      "week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796425990391,
+      "faab": null,
+      "adds": [],
+      "drops": [
+        {
+          "player": {
+            "player_id": "13317",
+            "name": "Ted Hurst III",
+            "position": "WR",
+            "team": "TB",
+            "status": "Active",
+            "injury_status": null,
+            "age": 22,
+            "years_exp": 0,
+            "search_rank": 196,
+            "depth_chart_position": "RWR"
+          },
+          "source": {
+            "roster_id": 10,
+            "owner_user_id": "1263230668070977536",
+            "username": "lionelesteban",
+            "team_name": "Kittle El Cero Miedo"
+          }
+        }
+      ],
+      "roster_ids": [
+        10
+      ]
+    },
+    {
+      "transaction_id": "1434700756480446464",
+      "week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796421825097,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "CLE",
+            "name": "Cleveland Browns",
+            "position": "DEF",
+            "team": "CLE",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "destination": {
+            "roster_id": 8,
+            "owner_user_id": "995178101929816064",
+            "username": "ChaseyChase73",
+            "team_name": "ChaseyChase73"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "NYG",
+            "name": "New York Giants",
+            "position": "DEF",
+            "team": "NYG",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "source": {
+            "roster_id": 8,
+            "owner_user_id": "995178101929816064",
+            "username": "ChaseyChase73",
+            "team_name": "ChaseyChase73"
+          }
+        }
+      ],
+      "roster_ids": [
+        8
+      ]
+    },
+    {
+      "transaction_id": "1434700096573812736",
+      "week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796421667763,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "6130",
+            "name": "Devin Singletary",
+            "position": "RB",
+            "team": "NYG",
+            "status": "Active",
+            "injury_status": null,
+            "age": 29,
+            "years_exp": 7,
+            "search_rank": 660,
+            "depth_chart_position": "RB"
+          },
+          "destination": {
+            "roster_id": 8,
+            "owner_user_id": "995178101929816064",
+            "username": "ChaseyChase73",
+            "team_name": "ChaseyChase73"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "6039",
+            "name": "Ty Johnson",
+            "position": "RB",
+            "team": "BUF",
+            "status": "Active",
+            "injury_status": null,
+            "age": 29,
+            "years_exp": 7,
+            "search_rank": 534,
+            "depth_chart_position": "RB"
+          },
+          "source": {
+            "roster_id": 8,
+            "owner_user_id": "995178101929816064",
+            "username": "ChaseyChase73",
+            "team_name": "ChaseyChase73"
+          }
+        }
+      ],
+      "roster_ids": [
+        8
+      ]
+    },
+    {
+      "transaction_id": "1434640541319962624",
+      "week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796407468685,
+      "faab": null,
+      "adds": [],
+      "drops": [
+        {
+          "player": {
+            "player_id": "6806",
+            "name": "J.K. Dobbins",
+            "position": "RB",
+            "team": null,
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 6,
+            "search_rank": 68,
+            "depth_chart_position": null
+          },
+          "source": {
+            "roster_id": 12,
+            "owner_user_id": "1263696795716825088",
+            "username": "halfpint83",
+            "team_name": "Little Miss Touchdown"
+          }
+        }
+      ],
+      "roster_ids": [
+        12
+      ]
+    },
+    {
       "transaction_id": "1434368920218791936",
       "week": 13,
       "type": "free_agent",
@@ -14760,7 +14938,7 @@
             "position": "WR",
             "team": "SEA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 33,
             "years_exp": 9,
             "search_rank": 196,
@@ -14925,7 +15103,7 @@
             "name": "Tyler Shough",
             "position": "QB",
             "team": "NO",
-            "status": "Inactive",
+            "status": "Active",
             "injury_status": "Out",
             "age": 27,
             "years_exp": 1,
@@ -15069,7 +15247,7 @@
             "position": "QB",
             "team": "ATL",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 26,
             "years_exp": 2,
             "search_rank": 228,

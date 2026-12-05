@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-04T17:21:57.502621+00:00",
+  "snapshot_generated_at": "2026-12-05T00:05:17.355416+00:00",
   "keeper_rules": {
     "minimum_draft_round": 3,
     "undrafted_cost_round": 14,
@@ -133,7 +133,7 @@
           "name": "Brock Purdy",
           "position": "QB",
           "nfl_team": "SF",
-          "location": "reserve",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -238,19 +238,6 @@
           "name": "Pat Bryant",
           "position": "WR",
           "nfl_team": "DEN",
-          "location": "bench",
-          "draft": null,
-          "keeper": {
-            "eligible_next_season": true,
-            "cost_round": 14,
-            "reason": "Undrafted player; keeper cost is Round 14"
-          }
-        },
-        {
-          "player_id": "13317",
-          "name": "Ted Hurst III",
-          "position": "WR",
-          "nfl_team": "TB",
           "location": "bench",
           "draft": null,
           "keeper": {
@@ -2891,29 +2878,6 @@
           }
         },
         {
-          "player_id": "6806",
-          "name": "J.K. Dobbins",
-          "position": "RB",
-          "nfl_team": "DEN",
-          "location": "bench",
-          "draft": {
-            "draft_id": "1313649397531148288",
-            "season": "2026",
-            "round": 6,
-            "pick_no": 73,
-            "original_roster_id": 3,
-            "original_owner_user_id": "735686232146886656",
-            "original_username": "ONeal24",
-            "original_team_name": "Ashy Larry strikes again",
-            "is_keeper": false
-          },
-          "keeper": {
-            "eligible_next_season": true,
-            "cost_round": 6,
-            "reason": "Drafted in Round 6"
-          }
-        },
-        {
           "player_id": "4943",
           "name": "Sam Darnold",
           "position": "QB",
@@ -4029,7 +3993,7 @@
           "name": "Brock Bowers",
           "position": "TE",
           "nfl_team": "LV",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -4225,23 +4189,23 @@
           }
         },
         {
-          "player_id": "6039",
-          "name": "Ty Johnson",
-          "position": "RB",
-          "nfl_team": "BUF",
-          "location": "bench",
-          "draft": null,
-          "keeper": {
-            "eligible_next_season": true,
-            "cost_round": 14,
-            "reason": "Undrafted player; keeper cost is Round 14"
-          }
-        },
-        {
           "player_id": "13322",
           "name": "Sam Roush",
           "position": "TE",
           "nfl_team": "CHI",
+          "location": "starter",
+          "draft": null,
+          "keeper": {
+            "eligible_next_season": true,
+            "cost_round": 14,
+            "reason": "Undrafted player; keeper cost is Round 14"
+          }
+        },
+        {
+          "player_id": "6130",
+          "name": "Devin Singletary",
+          "position": "RB",
+          "nfl_team": "NYG",
           "location": "bench",
           "draft": null,
           "keeper": {
@@ -4251,10 +4215,10 @@
           }
         },
         {
-          "player_id": "NYG",
-          "name": "New York Giants",
+          "player_id": "CLE",
+          "name": "Cleveland Browns",
           "position": "DEF",
-          "nfl_team": "NYG",
+          "nfl_team": "CLE",
           "location": "starter",
           "draft": null,
           "keeper": {
