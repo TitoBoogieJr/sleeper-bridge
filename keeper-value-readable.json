@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-06T13:51:29.092906+00:00",
+  "snapshot_generated_at": "2026-12-06T21:43:05.850005+00:00",
   "keeper_rules": {
     "minimum_draft_round": 3,
     "undrafted_cost_round": 14,
@@ -680,7 +680,7 @@
           "name": "Cam Skattebo",
           "position": "RB",
           "nfl_team": "NYG",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -703,7 +703,7 @@
           "name": "RJ Harvey",
           "position": "RB",
           "nfl_team": "DEN",
-          "location": "reserve",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -818,7 +818,7 @@
           "name": "Jordan Addison",
           "position": "WR",
           "nfl_team": "MIN",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -1897,7 +1897,7 @@
           "name": "Josh Jacobs",
           "position": "RB",
           "nfl_team": "GB",
-          "location": "reserve",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2067,19 +2067,6 @@
           }
         },
         {
-          "player_id": "12483",
-          "name": "Jack Bech",
-          "position": "WR",
-          "nfl_team": "LV",
-          "location": "bench",
-          "draft": null,
-          "keeper": {
-            "eligible_next_season": true,
-            "cost_round": 14,
-            "reason": "Undrafted player; keeper cost is Round 14"
-          }
-        },
-        {
           "player_id": "5995",
           "name": "Justice Hill",
           "position": "RB",
@@ -2093,26 +2080,26 @@
           }
         },
         {
-          "player_id": "BAL",
-          "name": "Baltimore Ravens",
+          "player_id": "JAX",
+          "name": "Jacksonville Jaguars",
           "position": "DEF",
-          "nfl_team": "BAL",
-          "location": "bench",
+          "nfl_team": "JAX",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
-            "round": 11,
-            "pick_no": 151,
-            "original_roster_id": 14,
-            "original_owner_user_id": "1263695631499665408",
-            "original_username": "jeredoliver",
-            "original_team_name": "JSN Bourne",
+            "round": 13,
+            "pick_no": 169,
+            "original_roster_id": 13,
+            "original_owner_user_id": "1263686571970793472",
+            "original_username": "billyfusco",
+            "original_team_name": "Darkmeat Duck",
             "is_keeper": false
           },
           "keeper": {
             "eligible_next_season": true,
-            "cost_round": 11,
-            "reason": "Drafted in Round 11"
+            "cost_round": 13,
+            "reason": "Drafted in Round 13"
           }
         }
       ]
@@ -2477,7 +2464,7 @@
           "name": "Justin Herbert",
           "position": "QB",
           "nfl_team": "LAC",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2661,7 +2648,7 @@
           "name": "Cam Ward",
           "position": "QB",
           "nfl_team": "TEN",
-          "location": "bench",
+          "location": "starter",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -3103,7 +3090,7 @@
           "name": "Saquon Barkley",
           "position": "RB",
           "nfl_team": "PHI",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -3172,7 +3159,7 @@
           "name": "Tee Higgins",
           "position": "WR",
           "nfl_team": "CIN",
-          "location": "starter",
+          "location": "reserve",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -3218,7 +3205,7 @@
           "name": "Bhayshul Tuten",
           "position": "RB",
           "nfl_team": "JAX",
-          "location": "starter",
+          "location": "reserve",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -3333,7 +3320,7 @@
           "name": "Keenan Allen",
           "position": "WR",
           "nfl_team": "SF",
-          "location": "bench",
+          "location": "starter",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -3482,7 +3469,7 @@
           "name": "Tucker Kraft",
           "position": "TE",
           "nfl_team": "GB",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -3610,7 +3597,7 @@
           "name": "Chig Okonkwo",
           "position": "TE",
           "nfl_team": "WAS",
-          "location": "starter",
+          "location": "bench",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
