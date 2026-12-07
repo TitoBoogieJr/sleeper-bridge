@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-07T03:12:58.973713+00:00",
+  "snapshot_generated_at": "2026-12-07T14:03:37.968583+00:00",
   "players": [
     {
       "player_id": "9509",
@@ -5892,12 +5892,12 @@
       "years_exp": 3,
       "search_rank": 155,
       "depth_chart_position": "RB",
-      "rostered": true,
-      "roster_id": 6,
-      "owner_user_id": "1263688729139097600",
-      "username": "KHurrie",
-      "team_name": "LaPorta Pottie",
-      "location": "bench",
+      "rostered": false,
+      "roster_id": null,
+      "owner_user_id": null,
+      "username": null,
+      "team_name": null,
+      "location": "free_agent",
       "draft": null,
       "keeper": {
         "eligible_next_season": true,

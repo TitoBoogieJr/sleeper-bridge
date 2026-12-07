@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-07T03:12:58.973713+00:00",
+  "snapshot_generated_at": "2026-12-07T14:03:37.968583+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -14599,6 +14599,61 @@
       ],
       "roster_ids": [
         9
+      ]
+    },
+    {
+      "transaction_id": "1435537058406883328",
+      "week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796621215014,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "6083",
+            "name": "Matt Gay",
+            "position": "K",
+            "team": "LV",
+            "status": "Active",
+            "injury_status": null,
+            "age": 32,
+            "years_exp": 7,
+            "search_rank": 239,
+            "depth_chart_position": "K"
+          },
+          "destination": {
+            "roster_id": 6,
+            "owner_user_id": "1263688729139097600",
+            "username": "KHurrie",
+            "team_name": "LaPorta Pottie"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "9506",
+            "name": "Sean Tucker",
+            "position": "RB",
+            "team": "TB",
+            "status": "Active",
+            "injury_status": null,
+            "age": 25,
+            "years_exp": 3,
+            "search_rank": 155,
+            "depth_chart_position": "RB"
+          },
+          "source": {
+            "roster_id": 6,
+            "owner_user_id": "1263688729139097600",
+            "username": "KHurrie",
+            "team_name": "LaPorta Pottie"
+          }
+        }
+      ],
+      "roster_ids": [
+        6
       ]
     },
     {
