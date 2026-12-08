@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-08T03:43:25.084569+00:00",
+  "snapshot_generated_at": "2026-12-08T15:20:16.515709+00:00",
   "keeper_rules": {
     "minimum_draft_round": 3,
     "undrafted_cost_round": 14,
@@ -2777,7 +2777,7 @@
           "name": "Javonte Williams",
           "position": "RB",
           "nfl_team": "DAL",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2928,7 +2928,7 @@
           "name": "Romeo Doubs",
           "position": "WR",
           "nfl_team": "NE",
-          "location": "reserve",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2951,7 +2951,7 @@
           "name": "Braelon Allen",
           "position": "RB",
           "nfl_team": "NYJ",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2974,7 +2974,7 @@
           "name": "Tre Tucker",
           "position": "WR",
           "nfl_team": "LV",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2997,7 +2997,7 @@
           "name": "Cooper Kupp",
           "position": "WR",
           "nfl_team": "SEA",
-          "location": "starter",
+          "location": "bench",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -3690,7 +3690,7 @@
           "name": "Ashton Jeanty",
           "position": "RB",
           "nfl_team": "LV",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -3910,7 +3910,7 @@
           "name": "Emanuel Wilson",
           "position": "RB",
           "nfl_team": "SEA",
-          "location": "starter",
+          "location": "bench",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,

@@ -1,6 +1,6 @@
 {
-  "snapshot_generated_at": "2026-12-08T03:43:25.084569+00:00",
-  "current_week": 13,
+  "snapshot_generated_at": "2026-12-08T15:20:16.515709+00:00",
+  "current_week": 14,
   "league": {
     "name": "North Winnipeg Fantasy Football",
     "season": "2026",
@@ -14,7 +14,7 @@
       "username": "nathan697",
       "team_name": "Egbuka, I hardly know ya",
       "record": {
-        "wins": 9,
+        "wins": 11,
         "losses": 15,
         "ties": 0,
         "faab_used": 89
@@ -237,7 +237,7 @@
       "team_name": "Magic Skol Bus",
       "record": {
         "wins": 7,
-        "losses": 17,
+        "losses": 19,
         "ties": 0,
         "faab_used": 1
       },
@@ -422,7 +422,7 @@
       "username": "ONeal24",
       "team_name": "Ashy Larry strikes again",
       "record": {
-        "wins": 15,
+        "wins": 17,
         "losses": 9,
         "ties": 0,
         "faab_used": 14
@@ -453,15 +453,15 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
           "position": "RB",
-          "team": "SEA",
+          "team": "LV",
           "status": "Active",
           "injury_status": null,
-          "age": 27,
-          "years_exp": 3,
-          "search_rank": 161,
+          "age": 23,
+          "years_exp": 1,
+          "search_rank": 12,
           "depth_chart_position": "RB"
         },
         {
@@ -539,6 +539,18 @@
       ],
       "bench": [
         {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": null,
+          "age": 27,
+          "years_exp": 3,
+          "search_rank": 161,
+          "depth_chart_position": "RB"
+        },
+        {
           "player_id": "12517",
           "name": "Colston Loveland",
           "position": "TE",
@@ -549,18 +561,6 @@
           "years_exp": 1,
           "search_rank": 37,
           "depth_chart_position": "TE"
-        },
-        {
-          "player_id": "12527",
-          "name": "Ashton Jeanty",
-          "position": "RB",
-          "team": "LV",
-          "status": "Active",
-          "injury_status": null,
-          "age": 23,
-          "years_exp": 1,
-          "search_rank": 12,
-          "depth_chart_position": "RB"
         },
         {
           "player_id": "13281",
@@ -621,7 +621,7 @@
       "team_name": "Maye-B not so lucky",
       "record": {
         "wins": 7,
-        "losses": 17,
+        "losses": 19,
         "ties": 0,
         "faab_used": 99
       },
@@ -842,7 +842,7 @@
       "username": "WestManBruce",
       "team_name": "WestManBruce",
       "record": {
-        "wins": 14,
+        "wins": 16,
         "losses": 10,
         "ties": 0,
         "faab_used": 6
@@ -1040,8 +1040,8 @@
       "username": "KHurrie",
       "team_name": "LaPorta Pottie",
       "record": {
-        "wins": 9,
-        "losses": 14,
+        "wins": 10,
+        "losses": 15,
         "ties": 1,
         "faab_used": 70
       },
@@ -1225,7 +1225,7 @@
       "username": "Tonay",
       "team_name": "Bech Don\u2019t Kill My Vibe",
       "record": {
-        "wins": 15,
+        "wins": 17,
         "losses": 9,
         "ties": 0,
         "faab_used": 80
@@ -1411,7 +1411,7 @@
       "team_name": "ChaseyChase73",
       "record": {
         "wins": 11,
-        "losses": 13,
+        "losses": 15,
         "ties": 0,
         "faab_used": 84
       },
@@ -1609,7 +1609,7 @@
       "team_name": "Nacua Matata",
       "record": {
         "wins": 14,
-        "losses": 10,
+        "losses": 12,
         "ties": 0,
         "faab_used": 29
       },
@@ -1806,8 +1806,8 @@
       "username": "lionelesteban",
       "team_name": "Kittle El Cero Miedo",
       "record": {
-        "wins": 17,
-        "losses": 7,
+        "wins": 18,
+        "losses": 8,
         "ties": 0,
         "faab_used": 98
       },
@@ -2004,7 +2004,7 @@
       "username": "Ryan3041",
       "team_name": "Ryan3041",
       "record": {
-        "wins": 8,
+        "wins": 10,
         "losses": 16,
         "ties": 0,
         "faab_used": 4
@@ -2215,7 +2215,7 @@
       "team_name": "Little Miss Touchdown",
       "record": {
         "wins": 17,
-        "losses": 7,
+        "losses": 9,
         "ties": 0,
         "faab_used": 0
       },
@@ -2233,15 +2233,15 @@
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "7588",
-          "name": "Javonte Williams",
+          "player_id": "11576",
+          "name": "Braelon Allen",
           "position": "RB",
-          "team": "DAL",
+          "team": "NYJ",
           "status": "Active",
           "injury_status": null,
-          "age": 26,
-          "years_exp": 5,
-          "search_rank": 30,
+          "age": 22,
+          "years_exp": 2,
+          "search_rank": 135,
           "depth_chart_position": "RB"
         },
         {
@@ -2257,16 +2257,16 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "4039",
-          "name": "Cooper Kupp",
+          "player_id": "10213",
+          "name": "Tre Tucker",
           "position": "WR",
-          "team": "SEA",
+          "team": "LV",
           "status": "Active",
           "injury_status": null,
-          "age": 33,
-          "years_exp": 9,
-          "search_rank": 196,
-          "depth_chart_position": "SWR"
+          "age": 25,
+          "years_exp": 3,
+          "search_rank": 184,
+          "depth_chart_position": "RWR"
         },
         {
           "player_id": "7547",
@@ -2331,30 +2331,6 @@
       ],
       "bench": [
         {
-          "player_id": "10213",
-          "name": "Tre Tucker",
-          "position": "WR",
-          "team": "LV",
-          "status": "Active",
-          "injury_status": null,
-          "age": 25,
-          "years_exp": 3,
-          "search_rank": 184,
-          "depth_chart_position": "RWR"
-        },
-        {
-          "player_id": "11576",
-          "name": "Braelon Allen",
-          "position": "RB",
-          "team": "NYJ",
-          "status": "Active",
-          "injury_status": null,
-          "age": 22,
-          "years_exp": 2,
-          "search_rank": 135,
-          "depth_chart_position": "RB"
-        },
-        {
           "player_id": "2505",
           "name": "Darren Waller",
           "position": "TE",
@@ -2367,6 +2343,18 @@
           "depth_chart_position": "TE"
         },
         {
+          "player_id": "4039",
+          "name": "Cooper Kupp",
+          "position": "WR",
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": null,
+          "age": 33,
+          "years_exp": 9,
+          "search_rank": 196,
+          "depth_chart_position": "SWR"
+        },
+        {
           "player_id": "4943",
           "name": "Sam Darnold",
           "position": "QB",
@@ -2377,6 +2365,30 @@
           "years_exp": 8,
           "search_rank": 92,
           "depth_chart_position": "QB"
+        },
+        {
+          "player_id": "7588",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "team": "DAL",
+          "status": "Active",
+          "injury_status": null,
+          "age": 26,
+          "years_exp": 5,
+          "search_rank": 30,
+          "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "8121",
+          "name": "Romeo Doubs",
+          "position": "WR",
+          "team": "NE",
+          "status": "Active",
+          "injury_status": null,
+          "age": 26,
+          "years_exp": 4,
+          "search_rank": 117,
+          "depth_chart_position": "RWR"
         }
       ],
       "reserve": [
@@ -2391,18 +2403,6 @@
           "years_exp": 3,
           "search_rank": 99,
           "depth_chart_position": null
-        },
-        {
-          "player_id": "8121",
-          "name": "Romeo Doubs",
-          "position": "WR",
-          "team": "NE",
-          "status": "Active",
-          "injury_status": null,
-          "age": 26,
-          "years_exp": 4,
-          "search_rank": 117,
-          "depth_chart_position": "RWR"
         }
       ]
     },
@@ -2412,7 +2412,7 @@
       "username": "billyfusco",
       "team_name": "Darkmeat Duck",
       "record": {
-        "wins": 10,
+        "wins": 12,
         "losses": 14,
         "ties": 0,
         "faab_used": 24
@@ -2635,7 +2635,7 @@
       "team_name": "JSN Bourne",
       "record": {
         "wins": 14,
-        "losses": 9,
+        "losses": 11,
         "ties": 1,
         "faab_used": 79
       },
