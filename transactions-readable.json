@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-07T14:03:37.968583+00:00",
+  "snapshot_generated_at": "2026-12-08T03:43:25.084569+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -258,7 +258,7 @@
             "age": 24,
             "years_exp": 3,
             "search_rank": 180,
-            "depth_chart_position": null
+            "depth_chart_position": "RB"
           },
           "destination": {
             "roster_id": 14,
@@ -2120,7 +2120,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -2209,7 +2209,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -2298,7 +2298,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -2332,7 +2332,7 @@
             "position": "WR",
             "team": "SF",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 34,
             "years_exp": 13,
             "search_rank": 180,
@@ -2455,7 +2455,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -2527,7 +2527,7 @@
             "age": 28,
             "years_exp": 6,
             "search_rank": 688,
-            "depth_chart_position": "RB"
+            "depth_chart_position": null
           },
           "destination": {
             "roster_id": 4,
@@ -3078,7 +3078,7 @@
             "position": "TE",
             "team": "PIT",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 28,
             "years_exp": 5,
             "search_rank": 230,
@@ -3308,7 +3308,7 @@
             "age": 24,
             "years_exp": 3,
             "search_rank": 180,
-            "depth_chart_position": null
+            "depth_chart_position": "RB"
           },
           "source": {
             "roster_id": 14,
@@ -3502,7 +3502,7 @@
             "position": "WR",
             "team": "BUF",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Out",
             "age": 23,
             "years_exp": 2,
             "search_rank": 206,
@@ -3595,7 +3595,7 @@
             "age": 24,
             "years_exp": 3,
             "search_rank": 180,
-            "depth_chart_position": null
+            "depth_chart_position": "RB"
           },
           "destination": {
             "roster_id": 10,
@@ -3613,7 +3613,7 @@
             "position": "WR",
             "team": "SF",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 34,
             "years_exp": 13,
             "search_rank": 180,
@@ -3735,7 +3735,7 @@
             "position": "WR",
             "team": "BUF",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Out",
             "age": 23,
             "years_exp": 2,
             "search_rank": 206,
@@ -4389,7 +4389,7 @@
             "age": 28,
             "years_exp": 6,
             "search_rank": 688,
-            "depth_chart_position": "RB"
+            "depth_chart_position": null
           },
           "source": {
             "roster_id": 4,
@@ -4440,7 +4440,7 @@
             "position": "TE",
             "team": "PIT",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 28,
             "years_exp": 5,
             "search_rank": 230,
@@ -4918,7 +4918,7 @@
             "position": "TE",
             "team": "PIT",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 28,
             "years_exp": 5,
             "search_rank": 230,
@@ -5028,7 +5028,7 @@
             "position": "QB",
             "team": "ATL",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 26,
             "years_exp": 2,
             "search_rank": 228,
@@ -5295,7 +5295,7 @@
             "position": "WR",
             "team": "SF",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 34,
             "years_exp": 13,
             "search_rank": 180,
@@ -6152,7 +6152,7 @@
             "position": "QB",
             "team": "WAS",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 2,
             "search_rank": 20,
@@ -7431,7 +7431,7 @@
             "position": "QB",
             "team": "WAS",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 2,
             "search_rank": 20,
@@ -7842,7 +7842,7 @@
             "position": "QB",
             "team": "WAS",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 2,
             "search_rank": 20,
@@ -9674,7 +9674,7 @@
             "age": 24,
             "years_exp": 3,
             "search_rank": 180,
-            "depth_chart_position": null
+            "depth_chart_position": "RB"
           },
           "source": {
             "roster_id": 10,
@@ -10630,13 +10630,13 @@
             "player_id": "6806",
             "name": "J.K. Dobbins",
             "position": "RB",
-            "team": null,
+            "team": "JAX",
             "status": "Active",
             "injury_status": null,
             "age": 27,
             "years_exp": 6,
             "search_rank": 68,
-            "depth_chart_position": null
+            "depth_chart_position": "RB"
           },
           "destination": {
             "roster_id": 12,
@@ -10670,7 +10670,7 @@
             "age": 24,
             "years_exp": 3,
             "search_rank": 180,
-            "depth_chart_position": null
+            "depth_chart_position": "RB"
           },
           "destination": {
             "roster_id": 11,
@@ -11008,13 +11008,13 @@
             "player_id": "6806",
             "name": "J.K. Dobbins",
             "position": "RB",
-            "team": null,
+            "team": "JAX",
             "status": "Active",
             "injury_status": null,
             "age": 27,
             "years_exp": 6,
             "search_rank": 68,
-            "depth_chart_position": null
+            "depth_chart_position": "RB"
           },
           "source": {
             "roster_id": 3,
@@ -11297,7 +11297,7 @@
             "position": "WR",
             "team": "BUF",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Out",
             "age": 23,
             "years_exp": 2,
             "search_rank": 206,
@@ -11497,7 +11497,7 @@
             "position": "WR",
             "team": "TB",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 30,
             "years_exp": 9,
             "search_rank": 88,
@@ -11586,7 +11586,7 @@
             "position": "WR",
             "team": "BUF",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Out",
             "age": 23,
             "years_exp": 2,
             "search_rank": 206,
@@ -12679,7 +12679,7 @@
             "position": "WR",
             "team": "TB",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 30,
             "years_exp": 9,
             "search_rank": 88,
@@ -12845,7 +12845,7 @@
             "position": "QB",
             "team": "ATL",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 26,
             "years_exp": 2,
             "search_rank": 228,
@@ -13226,7 +13226,7 @@
             "age": 24,
             "years_exp": 3,
             "search_rank": 180,
-            "depth_chart_position": null
+            "depth_chart_position": "RB"
           },
           "source": {
             "roster_id": 11,
@@ -13960,7 +13960,7 @@
             "position": "WR",
             "team": "PIT",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 29,
             "years_exp": 6,
             "search_rank": 107,
@@ -14138,7 +14138,7 @@
             "position": "WR",
             "team": "BUF",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Out",
             "age": 23,
             "years_exp": 2,
             "search_rank": 206,
@@ -14994,7 +14994,7 @@
             "position": "QB",
             "team": "ATL",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 26,
             "years_exp": 2,
             "search_rank": 228,
@@ -15170,13 +15170,13 @@
             "player_id": "6806",
             "name": "J.K. Dobbins",
             "position": "RB",
-            "team": null,
+            "team": "JAX",
             "status": "Active",
             "injury_status": null,
             "age": 27,
             "years_exp": 6,
             "search_rank": 68,
-            "depth_chart_position": null
+            "depth_chart_position": "RB"
           },
           "source": {
             "roster_id": 12,
@@ -15658,7 +15658,7 @@
             "position": "QB",
             "team": "ATL",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 26,
             "years_exp": 2,
             "search_rank": 228,
