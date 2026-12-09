@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-09T01:25:21.939752+00:00",
+  "snapshot_generated_at": "2026-12-09T13:29:08.593259+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -14588,6 +14588,226 @@
             "years_exp": null,
             "search_rank": null,
             "depth_chart_position": null
+          },
+          "source": {
+            "roster_id": 9,
+            "owner_user_id": "1263686208978944001",
+            "username": "kevkazoo",
+            "team_name": "Nacua Matata"
+          }
+        }
+      ],
+      "roster_ids": [
+        9
+      ]
+    },
+    {
+      "transaction_id": "1436204082074226688",
+      "week": 13,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1796780245850,
+      "faab": 5,
+      "adds": [
+        {
+          "player": {
+            "player_id": "9229",
+            "name": "Anthony Richardson Sr.",
+            "position": "QB",
+            "team": "IND",
+            "status": "Active",
+            "injury_status": null,
+            "age": 24,
+            "years_exp": 3,
+            "search_rank": 473,
+            "depth_chart_position": "QB"
+          },
+          "destination": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "3271",
+            "name": "Tyler Higbee",
+            "position": "TE",
+            "team": "LAR",
+            "status": "Active",
+            "injury_status": null,
+            "age": 33,
+            "years_exp": 10,
+            "search_rank": 652,
+            "depth_chart_position": "TE"
+          },
+          "source": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "roster_ids": [
+        14
+      ]
+    },
+    {
+      "transaction_id": "1436203868743565312",
+      "week": 13,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1796780194988,
+      "faab": 1,
+      "adds": [
+        {
+          "player": {
+            "player_id": "1373",
+            "name": "Geno Smith",
+            "position": "QB",
+            "team": "NYJ",
+            "status": "Active",
+            "injury_status": null,
+            "age": 36,
+            "years_exp": 13,
+            "search_rank": 210,
+            "depth_chart_position": "QB"
+          },
+          "destination": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "11583",
+            "name": "Jonathon Brooks",
+            "position": "RB",
+            "team": "CAR",
+            "status": "Active",
+            "injury_status": null,
+            "age": 23,
+            "years_exp": 2,
+            "search_rank": 88,
+            "depth_chart_position": "RB"
+          },
+          "source": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "roster_ids": [
+        14
+      ]
+    },
+    {
+      "transaction_id": "1436188447344717824",
+      "week": 13,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1796776518240,
+      "faab": 12,
+      "adds": [
+        {
+          "player": {
+            "player_id": "11729",
+            "name": "Sione Vaki",
+            "position": "RB",
+            "team": "DET",
+            "status": "Active",
+            "injury_status": null,
+            "age": 25,
+            "years_exp": 2,
+            "search_rank": 527,
+            "depth_chart_position": "RB"
+          },
+          "destination": {
+            "roster_id": 9,
+            "owner_user_id": "1263686208978944001",
+            "username": "kevkazoo",
+            "team_name": "Nacua Matata"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "11783",
+            "name": "Ryan Flournoy",
+            "position": "WR",
+            "team": "DAL",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 2,
+            "search_rank": 199,
+            "depth_chart_position": "SWR"
+          },
+          "source": {
+            "roster_id": 9,
+            "owner_user_id": "1263686208978944001",
+            "username": "kevkazoo",
+            "team_name": "Nacua Matata"
+          }
+        }
+      ],
+      "roster_ids": [
+        9
+      ]
+    },
+    {
+      "transaction_id": "1436177197818716160",
+      "week": 13,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1796773836144,
+      "faab": 5,
+      "adds": [
+        {
+          "player": {
+            "player_id": "12524",
+            "name": "Shedeur Sanders",
+            "position": "QB",
+            "team": "CLE",
+            "status": "Active",
+            "injury_status": null,
+            "age": 24,
+            "years_exp": 1,
+            "search_rank": 227,
+            "depth_chart_position": "QB"
+          },
+          "destination": {
+            "roster_id": 9,
+            "owner_user_id": "1263686208978944001",
+            "username": "kevkazoo",
+            "team_name": "Nacua Matata"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "421",
+            "name": "Matthew Stafford",
+            "position": "QB",
+            "team": "LAR",
+            "status": "Active",
+            "injury_status": "Questionable",
+            "age": 38,
+            "years_exp": 17,
+            "search_rank": 65,
+            "depth_chart_position": "QB"
           },
           "source": {
             "roster_id": 9,
