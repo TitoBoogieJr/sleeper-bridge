@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-08T15:20:16.515709+00:00",
+  "snapshot_generated_at": "2026-12-09T01:25:21.939752+00:00",
   "keeper_rules": {
     "minimum_draft_round": 3,
     "undrafted_cost_round": 14,
@@ -1151,7 +1151,7 @@
           "name": "Chris Rodriguez Jr.",
           "position": "RB",
           "nfl_team": "JAX",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -1187,7 +1187,7 @@
           "name": "Konata Mumpfield",
           "position": "WR",
           "nfl_team": "LAR",
-          "location": "bench",
+          "location": "starter",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -2428,7 +2428,7 @@
           "name": "Derrick Henry",
           "position": "RB",
           "nfl_team": "BAL",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2543,7 +2543,7 @@
           "name": "Rico Dowdle",
           "position": "RB",
           "nfl_team": "PIT",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",

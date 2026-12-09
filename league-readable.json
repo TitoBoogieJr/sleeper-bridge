@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-08T15:20:16.515709+00:00",
+  "snapshot_generated_at": "2026-12-09T01:25:21.939752+00:00",
   "current_week": 14,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -33,15 +33,15 @@
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
+          "player_id": "3198",
+          "name": "Derrick Henry",
           "position": "RB",
-          "team": "PIT",
+          "team": "BAL",
           "status": "Active",
-          "injury_status": "Out",
-          "age": 28,
-          "years_exp": 6,
-          "search_rank": 65,
+          "injury_status": null,
+          "age": 32,
+          "years_exp": 10,
+          "search_rank": 7,
           "depth_chart_position": "RB"
         },
         {
@@ -131,18 +131,6 @@
       ],
       "bench": [
         {
-          "player_id": "3198",
-          "name": "Derrick Henry",
-          "position": "RB",
-          "team": "BAL",
-          "status": "Active",
-          "injury_status": null,
-          "age": 32,
-          "years_exp": 10,
-          "search_rank": 7,
-          "depth_chart_position": "RB"
-        },
-        {
           "player_id": "6797",
           "name": "Justin Herbert",
           "position": "QB",
@@ -153,6 +141,18 @@
           "years_exp": 6,
           "search_rank": 33,
           "depth_chart_position": "QB"
+        },
+        {
+          "player_id": "7021",
+          "name": "Rico Dowdle",
+          "position": "RB",
+          "team": "PIT",
+          "status": "Active",
+          "injury_status": "Out",
+          "age": 28,
+          "years_exp": 6,
+          "search_rank": 65,
+          "depth_chart_position": "RB"
         },
         {
           "player_id": "7600",
@@ -1687,16 +1687,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "position": "RB",
-          "team": "JAX",
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "team": "LAR",
           "status": "Active",
           "injury_status": null,
-          "age": 27,
-          "years_exp": 3,
-          "search_rank": 125,
-          "depth_chart_position": "RB"
+          "age": 24,
+          "years_exp": 1,
+          "search_rank": 678,
+          "depth_chart_position": "SWR"
         },
         {
           "player_id": "1945",
@@ -1725,6 +1725,18 @@
       ],
       "bench": [
         {
+          "player_id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "team": "JAX",
+          "status": "Active",
+          "injury_status": null,
+          "age": 27,
+          "years_exp": 3,
+          "search_rank": 125,
+          "depth_chart_position": "RB"
+        },
+        {
           "player_id": "11783",
           "name": "Ryan Flournoy",
           "position": "WR",
@@ -1734,18 +1746,6 @@
           "age": 27,
           "years_exp": 2,
           "search_rank": 199,
-          "depth_chart_position": "SWR"
-        },
-        {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "team": "LAR",
-          "status": "Active",
-          "injury_status": null,
-          "age": 24,
-          "years_exp": 1,
-          "search_rank": 678,
           "depth_chart_position": "SWR"
         },
         {
@@ -2558,8 +2558,8 @@
           "position": "WR",
           "team": "NE",
           "status": "Active",
-          "injury_status": null,
-          "age": 25,
+          "injury_status": "Questionable",
+          "age": 26,
           "years_exp": 3,
           "search_rank": 484,
           "depth_chart_position": "SWR"

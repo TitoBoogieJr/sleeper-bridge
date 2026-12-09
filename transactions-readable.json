@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-08T15:20:16.515709+00:00",
+  "snapshot_generated_at": "2026-12-09T01:25:21.939752+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -258,7 +258,7 @@
             "age": 24,
             "years_exp": 3,
             "search_rank": 180,
-            "depth_chart_position": "RB"
+            "depth_chart_position": null
           },
           "destination": {
             "roster_id": 14,
@@ -3308,7 +3308,7 @@
             "age": 24,
             "years_exp": 3,
             "search_rank": 180,
-            "depth_chart_position": "RB"
+            "depth_chart_position": null
           },
           "source": {
             "roster_id": 14,
@@ -3595,7 +3595,7 @@
             "age": 24,
             "years_exp": 3,
             "search_rank": 180,
-            "depth_chart_position": "RB"
+            "depth_chart_position": null
           },
           "destination": {
             "roster_id": 10,
@@ -4070,7 +4070,7 @@
             "position": "RB",
             "team": null,
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 30,
             "years_exp": 9,
             "search_rank": 164,
@@ -7999,8 +7999,8 @@
             "position": "WR",
             "team": "NE",
             "status": "Active",
-            "injury_status": null,
-            "age": 25,
+            "injury_status": "Questionable",
+            "age": 26,
             "years_exp": 3,
             "search_rank": 484,
             "depth_chart_position": "SWR"
@@ -9674,7 +9674,7 @@
             "age": 24,
             "years_exp": 3,
             "search_rank": 180,
-            "depth_chart_position": "RB"
+            "depth_chart_position": null
           },
           "source": {
             "roster_id": 10,
@@ -10670,7 +10670,7 @@
             "age": 24,
             "years_exp": 3,
             "search_rank": 180,
-            "depth_chart_position": "RB"
+            "depth_chart_position": null
           },
           "destination": {
             "roster_id": 11,
@@ -13226,7 +13226,7 @@
             "age": 24,
             "years_exp": 3,
             "search_rank": 180,
-            "depth_chart_position": "RB"
+            "depth_chart_position": null
           },
           "source": {
             "roster_id": 11,
