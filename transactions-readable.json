@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-10T04:30:04.146983+00:00",
+  "snapshot_generated_at": "2026-12-10T20:06:14.261558+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -16049,6 +16049,294 @@
             "years_exp": null,
             "search_rank": null,
             "depth_chart_position": null
+          },
+          "source": {
+            "roster_id": 1,
+            "owner_user_id": "1263601129552355328",
+            "username": "nathan697",
+            "team_name": "Egbuka, I hardly know ya"
+          }
+        }
+      ],
+      "roster_ids": [
+        1
+      ]
+    },
+    {
+      "transaction_id": "1436824307597578240",
+      "week": 14,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796928119137,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "3271",
+            "name": "Tyler Higbee",
+            "position": "TE",
+            "team": "LAR",
+            "status": "Active",
+            "injury_status": null,
+            "age": 33,
+            "years_exp": 10,
+            "search_rank": 652,
+            "depth_chart_position": "TE"
+          },
+          "destination": {
+            "roster_id": 5,
+            "owner_user_id": "1263686542304485376",
+            "username": "WestManBruce",
+            "team_name": "WestManBruce"
+          }
+        }
+      ],
+      "drops": [],
+      "roster_ids": [
+        5
+      ]
+    },
+    {
+      "transaction_id": "1436790691551248384",
+      "week": 14,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796920104448,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "12520",
+            "name": "Xavier Restrepo",
+            "position": "WR",
+            "team": "TEN",
+            "status": "Active",
+            "injury_status": null,
+            "age": 24,
+            "years_exp": 1,
+            "search_rank": 633,
+            "depth_chart_position": "SWR"
+          },
+          "destination": {
+            "roster_id": 3,
+            "owner_user_id": "735686232146886656",
+            "username": "ONeal24",
+            "team_name": "Ashy Larry strikes again"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "11435",
+            "name": "Emanuel Wilson",
+            "position": "RB",
+            "team": "SEA",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 3,
+            "search_rank": 161,
+            "depth_chart_position": "RB"
+          },
+          "source": {
+            "roster_id": 3,
+            "owner_user_id": "735686232146886656",
+            "username": "ONeal24",
+            "team_name": "Ashy Larry strikes again"
+          }
+        }
+      ],
+      "roster_ids": [
+        3
+      ]
+    },
+    {
+      "transaction_id": "1436790472440819712",
+      "week": 14,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796920052208,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "8205",
+            "name": "Isiah Pacheco",
+            "position": "RB",
+            "team": "DET",
+            "status": "Inactive",
+            "injury_status": "IR",
+            "age": 27,
+            "years_exp": 4,
+            "search_rank": 151,
+            "depth_chart_position": "RB"
+          },
+          "destination": {
+            "roster_id": 8,
+            "owner_user_id": "995178101929816064",
+            "username": "ChaseyChase73",
+            "team_name": "ChaseyChase73"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "13322",
+            "name": "Sam Roush",
+            "position": "TE",
+            "team": "CHI",
+            "status": "Active",
+            "injury_status": null,
+            "age": 23,
+            "years_exp": 0,
+            "search_rank": 630,
+            "depth_chart_position": "TE"
+          },
+          "source": {
+            "roster_id": 8,
+            "owner_user_id": "995178101929816064",
+            "username": "ChaseyChase73",
+            "team_name": "ChaseyChase73"
+          }
+        }
+      ],
+      "roster_ids": [
+        8
+      ]
+    },
+    {
+      "transaction_id": "1436789956071682048",
+      "week": 14,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796919929095,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "13421",
+            "name": "Eli Raridon",
+            "position": "TE",
+            "team": "NE",
+            "status": "Active",
+            "injury_status": null,
+            "age": 22,
+            "years_exp": 0,
+            "search_rank": 363,
+            "depth_chart_position": "TE"
+          },
+          "destination": {
+            "roster_id": 8,
+            "owner_user_id": "995178101929816064",
+            "username": "ChaseyChase73",
+            "team_name": "ChaseyChase73"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "13286",
+            "name": "Jadarian Price",
+            "position": "RB",
+            "team": "SEA",
+            "status": "Inactive",
+            "injury_status": "IR",
+            "age": 23,
+            "years_exp": 0,
+            "search_rank": 52,
+            "depth_chart_position": "RB"
+          },
+          "source": {
+            "roster_id": 8,
+            "owner_user_id": "995178101929816064",
+            "username": "ChaseyChase73",
+            "team_name": "ChaseyChase73"
+          }
+        }
+      ],
+      "roster_ids": [
+        8
+      ]
+    },
+    {
+      "transaction_id": "1436778393633824768",
+      "week": 14,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796917172395,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "BAL",
+            "name": "Baltimore Ravens",
+            "position": "DEF",
+            "team": "BAL",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "destination": {
+            "roster_id": 1,
+            "owner_user_id": "1263601129552355328",
+            "username": "nathan697",
+            "team_name": "Egbuka, I hardly know ya"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "LAR",
+            "name": "Los Angeles Rams",
+            "position": "DEF",
+            "team": "LAR",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "source": {
+            "roster_id": 1,
+            "owner_user_id": "1263601129552355328",
+            "username": "nathan697",
+            "team_name": "Egbuka, I hardly know ya"
+          }
+        }
+      ],
+      "roster_ids": [
+        1
+      ]
+    },
+    {
+      "transaction_id": "1436776263401345024",
+      "week": 14,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796916664508,
+      "faab": null,
+      "adds": [],
+      "drops": [
+        {
+          "player": {
+            "player_id": "6797",
+            "name": "Justin Herbert",
+            "position": "QB",
+            "team": "LAC",
+            "status": "Active",
+            "injury_status": null,
+            "age": 28,
+            "years_exp": 6,
+            "search_rank": 33,
+            "depth_chart_position": "QB"
           },
           "source": {
             "roster_id": 1,

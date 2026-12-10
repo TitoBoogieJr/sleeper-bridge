@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-10T04:30:04.146983+00:00",
+  "snapshot_generated_at": "2026-12-10T20:06:14.261558+00:00",
   "current_week": 14,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -57,16 +57,16 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "12514",
-          "name": "Emeka Egbuka",
+          "player_id": "9997",
+          "name": "Zay Flowers",
           "position": "WR",
-          "team": "TB",
+          "team": "BAL",
           "status": "Active",
           "injury_status": null,
-          "age": 24,
-          "years_exp": 1,
-          "search_rank": 38,
-          "depth_chart_position": "LWR"
+          "age": 26,
+          "years_exp": 3,
+          "search_rank": 40,
+          "depth_chart_position": "SWR"
         },
         {
           "player_id": "2216",
@@ -93,16 +93,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "8135",
-          "name": "Treylon Burks",
+          "player_id": "12514",
+          "name": "Emeka Egbuka",
           "position": "WR",
-          "team": "WAS",
+          "team": "TB",
           "status": "Active",
           "injury_status": null,
-          "age": 26,
-          "years_exp": 4,
-          "search_rank": 679,
-          "depth_chart_position": "RWR"
+          "age": 24,
+          "years_exp": 1,
+          "search_rank": 38,
+          "depth_chart_position": "LWR"
         },
         {
           "player_id": "13545",
@@ -131,16 +131,16 @@
       ],
       "bench": [
         {
-          "player_id": "6797",
-          "name": "Justin Herbert",
-          "position": "QB",
-          "team": "LAC",
+          "player_id": "5872",
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "team": "SF",
           "status": "Active",
-          "injury_status": null,
-          "age": 28,
-          "years_exp": 6,
-          "search_rank": 33,
-          "depth_chart_position": "QB"
+          "injury_status": "Questionable",
+          "age": 30,
+          "years_exp": 7,
+          "search_rank": 130,
+          "depth_chart_position": "SWR"
         },
         {
           "player_id": "7021",
@@ -167,22 +167,22 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "9997",
-          "name": "Zay Flowers",
+          "player_id": "8135",
+          "name": "Treylon Burks",
           "position": "WR",
-          "team": "BAL",
+          "team": "WAS",
           "status": "Active",
           "injury_status": null,
           "age": 26,
-          "years_exp": 3,
-          "search_rank": 40,
-          "depth_chart_position": "SWR"
+          "years_exp": 4,
+          "search_rank": 679,
+          "depth_chart_position": "RWR"
         },
         {
-          "player_id": "LAR",
-          "name": "Los Angeles Rams",
+          "player_id": "BAL",
+          "name": "Baltimore Ravens",
           "position": "DEF",
-          "team": "LAR",
+          "team": "BAL",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -203,18 +203,6 @@
           "years_exp": 2,
           "search_rank": 110,
           "depth_chart_position": "RB"
-        },
-        {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
-          "position": "WR",
-          "team": "SF",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "age": 30,
-          "years_exp": 7,
-          "search_rank": 130,
-          "depth_chart_position": "SWR"
         },
         {
           "player_id": "8122",
@@ -291,15 +279,15 @@
           "depth_chart_position": "LWR"
         },
         {
-          "player_id": "4037",
-          "name": "Chris Godwin Jr.",
+          "player_id": "9487",
+          "name": "Parker Washington",
           "position": "WR",
-          "team": "TB",
+          "team": "JAX",
           "status": "Active",
           "injury_status": "Questionable",
-          "age": 30,
-          "years_exp": 9,
-          "search_rank": 88,
+          "age": 24,
+          "years_exp": 3,
+          "search_rank": 68,
           "depth_chart_position": "SWR"
         },
         {
@@ -377,6 +365,18 @@
           "depth_chart_position": "RB"
         },
         {
+          "player_id": "4037",
+          "name": "Chris Godwin Jr.",
+          "position": "WR",
+          "team": "TB",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "age": 30,
+          "years_exp": 9,
+          "search_rank": 88,
+          "depth_chart_position": "SWR"
+        },
+        {
           "player_id": "7002",
           "name": "Juwan Johnson",
           "position": "TE",
@@ -387,18 +387,6 @@
           "years_exp": 6,
           "search_rank": 103,
           "depth_chart_position": "TE"
-        },
-        {
-          "player_id": "9487",
-          "name": "Parker Washington",
-          "position": "WR",
-          "team": "JAX",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "age": 24,
-          "years_exp": 3,
-          "search_rank": 68,
-          "depth_chart_position": "SWR"
         }
       ],
       "reserve": [
@@ -539,18 +527,6 @@
       ],
       "bench": [
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null,
-          "age": 27,
-          "years_exp": 3,
-          "search_rank": 161,
-          "depth_chart_position": "RB"
-        },
-        {
           "player_id": "12517",
           "name": "Colston Loveland",
           "position": "TE",
@@ -561,6 +537,18 @@
           "years_exp": 1,
           "search_rank": 37,
           "depth_chart_position": "TE"
+        },
+        {
+          "player_id": "12520",
+          "name": "Xavier Restrepo",
+          "position": "WR",
+          "team": "TEN",
+          "status": "Active",
+          "injury_status": null,
+          "age": 24,
+          "years_exp": 1,
+          "search_rank": 633,
+          "depth_chart_position": "SWR"
         },
         {
           "player_id": "13281",
@@ -885,40 +873,16 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "6786",
-          "name": "CeeDee Lamb",
+          "player_id": "6801",
+          "name": "Tee Higgins",
           "position": "WR",
-          "team": "DAL",
+          "team": "CIN",
           "status": "Active",
           "injury_status": "Questionable",
           "age": 27,
           "years_exp": 6,
-          "search_rank": 10,
-          "depth_chart_position": "LWR"
-        },
-        {
-          "player_id": "1479",
-          "name": "Keenan Allen",
-          "position": "WR",
-          "team": "SF",
-          "status": "Active",
-          "injury_status": null,
-          "age": 34,
-          "years_exp": 13,
-          "search_rank": 180,
+          "search_rank": 36,
           "depth_chart_position": "RWR"
-        },
-        {
-          "player_id": "8130",
-          "name": "Trey McBride",
-          "position": "TE",
-          "team": "ARI",
-          "status": "Active",
-          "injury_status": null,
-          "age": 27,
-          "years_exp": 4,
-          "search_rank": 22,
-          "depth_chart_position": "TE"
         },
         {
           "player_id": "7526",
@@ -931,6 +895,30 @@
           "years_exp": 5,
           "search_rank": 42,
           "depth_chart_position": "RWR"
+        },
+        {
+          "player_id": "3271",
+          "name": "Tyler Higbee",
+          "position": "TE",
+          "team": "LAR",
+          "status": "Active",
+          "injury_status": null,
+          "age": 33,
+          "years_exp": 10,
+          "search_rank": 652,
+          "depth_chart_position": "TE"
+        },
+        {
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "team": "JAX",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "age": 23,
+          "years_exp": 1,
+          "search_rank": 44,
+          "depth_chart_position": "RB"
         },
         {
           "player_id": "7042",
@@ -959,18 +947,6 @@
       ],
       "bench": [
         {
-          "player_id": "11610",
-          "name": "Malik Washington",
-          "position": "WR",
-          "team": "MIA",
-          "status": "Inactive",
-          "injury_status": "IR",
-          "age": 25,
-          "years_exp": 2,
-          "search_rank": 177,
-          "depth_chart_position": null
-        },
-        {
           "player_id": "13305",
           "name": "Mike Washington Jr.",
           "position": "RB",
@@ -983,6 +959,18 @@
           "depth_chart_position": "RB"
         },
         {
+          "player_id": "1479",
+          "name": "Keenan Allen",
+          "position": "WR",
+          "team": "SF",
+          "status": "Active",
+          "injury_status": null,
+          "age": 34,
+          "years_exp": 13,
+          "search_rank": 180,
+          "depth_chart_position": "RWR"
+        },
+        {
           "player_id": "4035",
           "name": "Alvin Kamara",
           "position": "RB",
@@ -993,32 +981,44 @@
           "years_exp": 9,
           "search_rank": 119,
           "depth_chart_position": "RB"
-        }
-      ],
-      "reserve": [
-        {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "team": "JAX",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "age": 23,
-          "years_exp": 1,
-          "search_rank": 44,
-          "depth_chart_position": "RB"
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "6786",
+          "name": "CeeDee Lamb",
           "position": "WR",
-          "team": "CIN",
+          "team": "DAL",
           "status": "Active",
           "injury_status": "Questionable",
           "age": 27,
           "years_exp": 6,
-          "search_rank": 36,
-          "depth_chart_position": "RWR"
+          "search_rank": 10,
+          "depth_chart_position": "LWR"
+        },
+        {
+          "player_id": "8130",
+          "name": "Trey McBride",
+          "position": "TE",
+          "team": "ARI",
+          "status": "Active",
+          "injury_status": null,
+          "age": 27,
+          "years_exp": 4,
+          "search_rank": 22,
+          "depth_chart_position": "TE"
+        }
+      ],
+      "reserve": [
+        {
+          "player_id": "11610",
+          "name": "Malik Washington",
+          "position": "WR",
+          "team": "MIA",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "age": 25,
+          "years_exp": 2,
+          "search_rank": 177,
+          "depth_chart_position": null
         },
         {
           "player_id": "6904",
@@ -1453,16 +1453,16 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "8137",
-          "name": "George Pickens",
+          "player_id": "8146",
+          "name": "Garrett Wilson",
           "position": "WR",
-          "team": "DAL",
+          "team": "NYJ",
           "status": "Active",
           "injury_status": null,
-          "age": 25,
+          "age": 26,
           "years_exp": 4,
-          "search_rank": 23,
-          "depth_chart_position": "RWR"
+          "search_rank": 38,
+          "depth_chart_position": "LWR"
         },
         {
           "player_id": "11628",
@@ -1477,28 +1477,28 @@
           "depth_chart_position": "LWR"
         },
         {
-          "player_id": "13322",
-          "name": "Sam Roush",
+          "player_id": "11604",
+          "name": "Brock Bowers",
           "position": "TE",
-          "team": "CHI",
+          "team": "LV",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 23,
-          "years_exp": 0,
-          "search_rank": 630,
+          "years_exp": 2,
+          "search_rank": 19,
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "13286",
-          "name": "Jadarian Price",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Inactive",
-          "injury_status": "IR",
-          "age": 23,
-          "years_exp": 0,
-          "search_rank": 52,
-          "depth_chart_position": "RB"
+          "player_id": "11625",
+          "name": "Adonai Mitchell",
+          "position": "WR",
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null,
+          "age": 24,
+          "years_exp": 2,
+          "search_rank": 162,
+          "depth_chart_position": "RWR"
         },
         {
           "player_id": "4195",
@@ -1527,28 +1527,16 @@
       ],
       "bench": [
         {
-          "player_id": "11604",
-          "name": "Brock Bowers",
+          "player_id": "13421",
+          "name": "Eli Raridon",
           "position": "TE",
-          "team": "LV",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "age": 23,
-          "years_exp": 2,
-          "search_rank": 19,
-          "depth_chart_position": "TE"
-        },
-        {
-          "player_id": "11625",
-          "name": "Adonai Mitchell",
-          "position": "WR",
-          "team": "NYJ",
+          "team": "NE",
           "status": "Active",
           "injury_status": null,
-          "age": 24,
-          "years_exp": 2,
-          "search_rank": 162,
-          "depth_chart_position": "RWR"
+          "age": 22,
+          "years_exp": 0,
+          "search_rank": 363,
+          "depth_chart_position": "TE"
         },
         {
           "player_id": "6130",
@@ -1575,16 +1563,28 @@
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "8146",
-          "name": "Garrett Wilson",
+          "player_id": "8137",
+          "name": "George Pickens",
           "position": "WR",
-          "team": "NYJ",
+          "team": "DAL",
           "status": "Active",
           "injury_status": null,
-          "age": 26,
+          "age": 25,
           "years_exp": 4,
-          "search_rank": 38,
-          "depth_chart_position": "LWR"
+          "search_rank": 23,
+          "depth_chart_position": "RWR"
+        },
+        {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "age": 27,
+          "years_exp": 4,
+          "search_rank": 151,
+          "depth_chart_position": "RB"
         }
       ],
       "reserve": [
@@ -2083,16 +2083,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "5947",
-          "name": "Jakobi Meyers",
+          "player_id": "9500",
+          "name": "Josh Downs",
           "position": "WR",
-          "team": "JAX",
+          "team": "KC",
           "status": "Active",
           "injury_status": null,
-          "age": 30,
-          "years_exp": 7,
-          "search_rank": 77,
-          "depth_chart_position": "RWR"
+          "age": 25,
+          "years_exp": 3,
+          "search_rank": 111,
+          "depth_chart_position": "LWR"
         },
         {
           "player_id": "13968",
@@ -2157,16 +2157,16 @@
           "depth_chart_position": "LWR"
         },
         {
-          "player_id": "9500",
-          "name": "Josh Downs",
+          "player_id": "5947",
+          "name": "Jakobi Meyers",
           "position": "WR",
-          "team": "KC",
+          "team": "JAX",
           "status": "Active",
           "injury_status": null,
-          "age": 25,
-          "years_exp": 3,
-          "search_rank": 111,
-          "depth_chart_position": "LWR"
+          "age": 30,
+          "years_exp": 7,
+          "search_rank": 77,
+          "depth_chart_position": "RWR"
         },
         {
           "player_id": "PHI",
