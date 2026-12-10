@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-09T13:29:08.593259+00:00",
+  "snapshot_generated_at": "2026-12-10T04:30:04.146983+00:00",
   "keeper_rules": {
     "minimum_draft_round": 3,
     "undrafted_cost_round": 14,
@@ -600,7 +600,7 @@
           "name": "Washington Commanders",
           "position": "DEF",
           "nfl_team": "WAS",
-          "location": "starter",
+          "location": "bench",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -613,7 +613,7 @@
           "name": "Carolina Panthers",
           "position": "DEF",
           "nfl_team": "CAR",
-          "location": "bench",
+          "location": "starter",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -967,7 +967,7 @@
           "name": "Dak Prescott",
           "position": "QB",
           "nfl_team": "DAL",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -1151,7 +1151,7 @@
           "name": "Shedeur Sanders",
           "position": "QB",
           "nfl_team": "CLE",
-          "location": "bench",
+          "location": "starter",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -2780,7 +2780,7 @@
           "name": "David Montgomery",
           "position": "RB",
           "nfl_team": "HOU",
-          "location": "starter",
+          "location": "reserve",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2970,6 +2970,19 @@
             "eligible_next_season": true,
             "cost_round": 14,
             "reason": "Drafted in Round 14"
+          }
+        },
+        {
+          "player_id": "11579",
+          "name": "Audric Estime",
+          "position": "RB",
+          "nfl_team": "NO",
+          "location": "starter",
+          "draft": null,
+          "keeper": {
+            "eligible_next_season": true,
+            "cost_round": 14,
+            "reason": "Undrafted player; keeper cost is Round 14"
           }
         },
         {
