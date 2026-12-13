@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-12T19:59:02.482131+00:00",
+  "snapshot_generated_at": "2026-12-13T08:29:16.031432+00:00",
   "drafts": [
     {
       "created": 1767560932099,
@@ -464,7 +464,7 @@
         "team": "LV",
         "status": "Active",
         "injury_status": "Questionable",
-        "age": 23,
+        "age": 24,
         "years_exp": 2,
         "search_rank": 19,
         "depth_chart_position": "TE"
@@ -2188,7 +2188,7 @@
         "position": "WR",
         "team": "JAX",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "age": 30,
         "years_exp": 7,
         "search_rank": 77,
@@ -2787,8 +2787,8 @@
         "name": "Tyrone Tracy Jr.",
         "position": "RB",
         "team": "NYG",
-        "status": "Inactive",
-        "injury_status": "IR",
+        "status": "Active",
+        "injury_status": "Questionable",
         "age": 27,
         "years_exp": 2,
         "search_rank": 110,
@@ -3137,8 +3137,8 @@
         "name": "Tank Bigsby",
         "position": "RB",
         "team": "PHI",
-        "status": "Inactive",
-        "injury_status": "IR",
+        "status": "Active",
+        "injury_status": "Questionable",
         "age": 24,
         "years_exp": 3,
         "search_rank": 147,
@@ -4617,7 +4617,7 @@
         "age": 29,
         "years_exp": 7,
         "search_rank": 132,
-        "depth_chart_position": null
+        "depth_chart_position": "QB"
       },
       "round": 13,
       "pick_no": 182,
@@ -4863,7 +4863,7 @@
         "position": "WR",
         "team": "JAX",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "age": 24,
         "years_exp": 3,
         "search_rank": 68,

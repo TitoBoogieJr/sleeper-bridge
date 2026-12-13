@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-12T19:59:02.482131+00:00",
+  "snapshot_generated_at": "2026-12-13T08:29:16.031432+00:00",
   "current_week": 14,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -197,8 +197,8 @@
           "name": "Tyrone Tracy Jr.",
           "position": "RB",
           "team": "NYG",
-          "status": "Inactive",
-          "injury_status": "IR",
+          "status": "Active",
+          "injury_status": "Questionable",
           "age": 27,
           "years_exp": 2,
           "search_rank": 110,
@@ -284,7 +284,7 @@
           "position": "WR",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 24,
           "years_exp": 3,
           "search_rank": 68,
@@ -615,15 +615,15 @@
       },
       "starters": [
         {
-          "player_id": "4892",
-          "name": "Baker Mayfield",
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
           "position": "QB",
-          "team": "TB",
+          "team": "LV",
           "status": "Active",
           "injury_status": null,
-          "age": 31,
-          "years_exp": 8,
-          "search_rank": 77,
+          "age": 23,
+          "years_exp": 0,
+          "search_rank": 108,
           "depth_chart_position": "QB"
         },
         {
@@ -725,18 +725,6 @@
       ],
       "bench": [
         {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
-          "position": "QB",
-          "team": "LV",
-          "status": "Active",
-          "injury_status": null,
-          "age": 23,
-          "years_exp": 0,
-          "search_rank": 108,
-          "depth_chart_position": "QB"
-        },
-        {
           "player_id": "13414",
           "name": "Kaelon Black",
           "position": "RB",
@@ -747,6 +735,18 @@
           "years_exp": 0,
           "search_rank": 161,
           "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "4892",
+          "name": "Baker Mayfield",
+          "position": "QB",
+          "team": "TB",
+          "status": "Active",
+          "injury_status": null,
+          "age": 31,
+          "years_exp": 8,
+          "search_rank": 77,
+          "depth_chart_position": "QB"
         },
         {
           "player_id": "8210",
@@ -804,7 +804,7 @@
           "position": "RB",
           "team": "IND",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 25,
           "years_exp": 0,
           "search_rank": 375,
@@ -1059,15 +1059,15 @@
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "4663",
-          "name": "Austin Ekeler",
+          "player_id": "6813",
+          "name": "Jonathan Taylor",
           "position": "RB",
-          "team": "WAS",
+          "team": "IND",
           "status": "Active",
           "injury_status": null,
-          "age": 31,
-          "years_exp": 9,
-          "search_rank": 632,
+          "age": 27,
+          "years_exp": 6,
+          "search_rank": 4,
           "depth_chart_position": "RB"
         },
         {
@@ -1119,27 +1119,27 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "3214",
-          "name": "Hunter Henry",
-          "position": "TE",
-          "team": "NE",
+          "player_id": "8134",
+          "name": "Khalil Shakir",
+          "position": "WR",
+          "team": "BUF",
+          "status": "Active",
+          "injury_status": null,
+          "age": 26,
+          "years_exp": 4,
+          "search_rank": 120,
+          "depth_chart_position": "SWR"
+        },
+        {
+          "player_id": "6083",
+          "name": "Matt Gay",
+          "position": "K",
+          "team": "LV",
           "status": "Active",
           "injury_status": null,
           "age": 32,
-          "years_exp": 10,
-          "search_rank": 92,
-          "depth_chart_position": "TE"
-        },
-        {
-          "player_id": "11533",
-          "name": "Brandon Aubrey",
-          "position": "K",
-          "team": "DAL",
-          "status": "Active",
-          "injury_status": null,
-          "age": 31,
-          "years_exp": 3,
-          "search_rank": 91,
+          "years_exp": 7,
+          "search_rank": 239,
           "depth_chart_position": "K"
         },
         {
@@ -1157,6 +1157,18 @@
       ],
       "bench": [
         {
+          "player_id": "11533",
+          "name": "Brandon Aubrey",
+          "position": "K",
+          "team": "DAL",
+          "status": "Active",
+          "injury_status": null,
+          "age": 31,
+          "years_exp": 3,
+          "search_rank": 91,
+          "depth_chart_position": "K"
+        },
+        {
           "player_id": "11563",
           "name": "Bo Nix",
           "position": "QB",
@@ -1169,6 +1181,32 @@
           "depth_chart_position": "QB"
         },
         {
+          "player_id": "3214",
+          "name": "Hunter Henry",
+          "position": "TE",
+          "team": "NE",
+          "status": "Active",
+          "injury_status": null,
+          "age": 32,
+          "years_exp": 10,
+          "search_rank": 92,
+          "depth_chart_position": "TE"
+        },
+        {
+          "player_id": "4663",
+          "name": "Austin Ekeler",
+          "position": "RB",
+          "team": "WAS",
+          "status": "Active",
+          "injury_status": null,
+          "age": 31,
+          "years_exp": 9,
+          "search_rank": 632,
+          "depth_chart_position": "RB"
+        }
+      ],
+      "reserve": [
+        {
           "player_id": "11647",
           "name": "Kimani Vidal",
           "position": "RB",
@@ -1179,45 +1217,8 @@
           "years_exp": 2,
           "search_rank": 141,
           "depth_chart_position": "RB"
-        },
-        {
-          "player_id": "6083",
-          "name": "Matt Gay",
-          "position": "K",
-          "team": "LV",
-          "status": "Active",
-          "injury_status": null,
-          "age": 32,
-          "years_exp": 7,
-          "search_rank": 239,
-          "depth_chart_position": "K"
-        },
-        {
-          "player_id": "6813",
-          "name": "Jonathan Taylor",
-          "position": "RB",
-          "team": "IND",
-          "status": "Active",
-          "injury_status": null,
-          "age": 27,
-          "years_exp": 6,
-          "search_rank": 4,
-          "depth_chart_position": "RB"
-        },
-        {
-          "player_id": "8134",
-          "name": "Khalil Shakir",
-          "position": "WR",
-          "team": "BUF",
-          "status": "Active",
-          "injury_status": null,
-          "age": 26,
-          "years_exp": 4,
-          "search_rank": 120,
-          "depth_chart_position": "SWR"
         }
-      ],
-      "reserve": []
+      ]
     },
     {
       "roster_id": 7,
@@ -1483,7 +1484,7 @@
           "team": "LV",
           "status": "Active",
           "injury_status": "Questionable",
-          "age": 23,
+          "age": 24,
           "years_exp": 2,
           "search_rank": 19,
           "depth_chart_position": "TE"
@@ -1579,8 +1580,8 @@
           "name": "Isiah Pacheco",
           "position": "RB",
           "team": "DET",
-          "status": "Inactive",
-          "injury_status": "IR",
+          "status": "Active",
+          "injury_status": "Questionable",
           "age": 27,
           "years_exp": 4,
           "search_rank": 151,
@@ -2162,7 +2163,7 @@
           "position": "WR",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 30,
           "years_exp": 7,
           "search_rank": 77,
@@ -2853,8 +2854,8 @@
           "name": "Tank Bigsby",
           "position": "RB",
           "team": "PHI",
-          "status": "Inactive",
-          "injury_status": "IR",
+          "status": "Active",
+          "injury_status": "Questionable",
           "age": 24,
           "years_exp": 3,
           "search_rank": 147,
