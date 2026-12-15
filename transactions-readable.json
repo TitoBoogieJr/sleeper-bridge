@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-14T14:46:43.403257+00:00",
+  "snapshot_generated_at": "2026-12-15T11:55:52.495850+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -5520,7 +5520,7 @@
             "age": 29,
             "years_exp": 7,
             "search_rank": 132,
-            "depth_chart_position": "QB"
+            "depth_chart_position": null
           },
           "source": {
             "roster_id": 1,
@@ -6665,7 +6665,7 @@
             "position": "RB",
             "team": "JAX",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Out",
             "age": 27,
             "years_exp": 3,
             "search_rank": 125,
@@ -9949,7 +9949,7 @@
             "position": "RB",
             "team": "JAX",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Out",
             "age": 27,
             "years_exp": 3,
             "search_rank": 125,
@@ -11810,7 +11810,7 @@
             "position": "RB",
             "team": "JAX",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Out",
             "age": 27,
             "years_exp": 3,
             "search_rank": 125,
