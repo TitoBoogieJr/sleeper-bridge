@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-15T11:55:52.495850+00:00",
+  "snapshot_generated_at": "2026-12-16T05:50:47.935172+00:00",
   "drafts": [
     {
       "created": 1767560932099,
@@ -3688,7 +3688,7 @@
         "position": "WR",
         "team": "SEA",
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "age": 28,
         "years_exp": 4,
         "search_rank": 150,

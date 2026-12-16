@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-15T11:55:52.495850+00:00",
+  "snapshot_generated_at": "2026-12-16T05:50:47.935172+00:00",
   "current_week": 15,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -2666,28 +2666,16 @@
       },
       "starters": [
         {
-          "player_id": "11566",
-          "name": "Jayden Daniels",
+          "player_id": "9229",
+          "name": "Anthony Richardson Sr.",
           "position": "QB",
-          "team": "WAS",
-          "status": "Active",
-          "injury_status": null,
-          "age": 25,
-          "years_exp": 2,
-          "search_rank": 20,
-          "depth_chart_position": "QB"
-        },
-        {
-          "player_id": "12534",
-          "name": "Kyle Monangai",
-          "position": "RB",
-          "team": "CHI",
+          "team": "IND",
           "status": "Active",
           "injury_status": null,
           "age": 24,
-          "years_exp": 1,
-          "search_rank": 61,
-          "depth_chart_position": "RB"
+          "years_exp": 3,
+          "search_rank": 473,
+          "depth_chart_position": "QB"
         },
         {
           "player_id": "11584",
@@ -2699,6 +2687,18 @@
           "age": 24,
           "years_exp": 2,
           "search_rank": 32,
+          "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "8150",
+          "name": "Kyren Williams",
+          "position": "RB",
+          "team": "LAR",
+          "status": "Active",
+          "injury_status": null,
+          "age": 26,
+          "years_exp": 4,
+          "search_rank": 13,
           "depth_chart_position": "RB"
         },
         {
@@ -2714,16 +2714,16 @@
           "depth_chart_position": "LWR"
         },
         {
-          "player_id": "12519",
-          "name": "Luther Burden III",
+          "player_id": "11635",
+          "name": "Ladd McConkey",
           "position": "WR",
-          "team": "CHI",
+          "team": "LAC",
           "status": "Active",
           "injury_status": null,
-          "age": 23,
-          "years_exp": 1,
-          "search_rank": 40,
-          "depth_chart_position": "RWR"
+          "age": 25,
+          "years_exp": 2,
+          "search_rank": 35,
+          "depth_chart_position": "SWR"
         },
         {
           "player_id": "12518",
@@ -2738,28 +2738,28 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "11635",
-          "name": "Ladd McConkey",
+          "player_id": "12519",
+          "name": "Luther Burden III",
           "position": "WR",
-          "team": "LAC",
-          "status": "Active",
-          "injury_status": null,
-          "age": 25,
-          "years_exp": 2,
-          "search_rank": 35,
-          "depth_chart_position": "SWR"
-        },
-        {
-          "player_id": "2020",
-          "name": "Cairo Santos",
-          "position": "K",
           "team": "CHI",
           "status": "Active",
           "injury_status": null,
-          "age": 35,
-          "years_exp": 12,
-          "search_rank": 190,
-          "depth_chart_position": "K"
+          "age": 23,
+          "years_exp": 1,
+          "search_rank": 40,
+          "depth_chart_position": "RWR"
+        },
+        {
+          "player_id": "0",
+          "name": "Unknown (0)",
+          "position": null,
+          "team": null,
+          "status": null,
+          "injury_status": null,
+          "age": null,
+          "years_exp": null,
+          "search_rank": null,
+          "depth_chart_position": null
         },
         {
           "player_id": "KC",
@@ -2775,6 +2775,18 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "11566",
+          "name": "Jayden Daniels",
+          "position": "QB",
+          "team": "WAS",
+          "status": "Active",
+          "injury_status": null,
+          "age": 25,
+          "years_exp": 2,
+          "search_rank": 20,
+          "depth_chart_position": "QB"
+        },
         {
           "player_id": "12474",
           "name": "Woody Marks",
@@ -2800,43 +2812,17 @@
           "depth_chart_position": "LWR"
         },
         {
-          "player_id": "1373",
-          "name": "Geno Smith",
-          "position": "QB",
-          "team": "NYJ",
-          "status": "Active",
-          "injury_status": null,
-          "age": 36,
-          "years_exp": 13,
-          "search_rank": 210,
-          "depth_chart_position": "QB"
-        },
-        {
-          "player_id": "8150",
-          "name": "Kyren Williams",
+          "player_id": "12534",
+          "name": "Kyle Monangai",
           "position": "RB",
-          "team": "LAR",
-          "status": "Active",
-          "injury_status": null,
-          "age": 26,
-          "years_exp": 4,
-          "search_rank": 13,
-          "depth_chart_position": "RB"
-        },
-        {
-          "player_id": "9229",
-          "name": "Anthony Richardson Sr.",
-          "position": "QB",
-          "team": "IND",
+          "team": "CHI",
           "status": "Active",
           "injury_status": null,
           "age": 24,
-          "years_exp": 3,
-          "search_rank": 473,
-          "depth_chart_position": "QB"
-        }
-      ],
-      "reserve": [
+          "years_exp": 1,
+          "search_rank": 61,
+          "depth_chart_position": "RB"
+        },
         {
           "player_id": "13276",
           "name": "Omar Cooper Jr.",
@@ -2850,6 +2836,20 @@
           "depth_chart_position": "SWR"
         },
         {
+          "player_id": "1373",
+          "name": "Geno Smith",
+          "position": "QB",
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null,
+          "age": 36,
+          "years_exp": 13,
+          "search_rank": 210,
+          "depth_chart_position": "QB"
+        }
+      ],
+      "reserve": [
+        {
           "player_id": "13301",
           "name": "Antonio Williams",
           "position": "WR",
@@ -2860,18 +2860,6 @@
           "years_exp": 0,
           "search_rank": 156,
           "depth_chart_position": "LWR"
-        },
-        {
-          "player_id": "9225",
-          "name": "Tank Bigsby",
-          "position": "RB",
-          "team": "PHI",
-          "status": "Active",
-          "injury_status": null,
-          "age": 24,
-          "years_exp": 3,
-          "search_rank": 147,
-          "depth_chart_position": "RB"
         }
       ]
     }

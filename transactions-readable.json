@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-15T11:55:52.495850+00:00",
+  "snapshot_generated_at": "2026-12-16T05:50:47.935172+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -412,7 +412,7 @@
             "team": "SEA",
             "status": "Inactive",
             "injury_status": "IR",
-            "age": 26,
+            "age": 27,
             "years_exp": 2,
             "search_rank": 454,
             "depth_chart_position": "RB"
@@ -446,7 +446,7 @@
             "team": "SEA",
             "status": "Inactive",
             "injury_status": "IR",
-            "age": 26,
+            "age": 27,
             "years_exp": 2,
             "search_rank": 454,
             "depth_chart_position": "RB"
@@ -5139,7 +5139,7 @@
             "position": "WR",
             "team": "SEA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 28,
             "years_exp": 4,
             "search_rank": 150,
@@ -8067,7 +8067,7 @@
             "position": "WR",
             "team": "PHI",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 25,
             "years_exp": 1,
             "search_rank": 658,
@@ -13044,7 +13044,7 @@
             "position": "WR",
             "team": "PHI",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 25,
             "years_exp": 1,
             "search_rank": 658,
@@ -13079,7 +13079,7 @@
             "team": "SEA",
             "status": "Inactive",
             "injury_status": "IR",
-            "age": 26,
+            "age": 27,
             "years_exp": 2,
             "search_rank": 454,
             "depth_chart_position": "RB"
@@ -16060,6 +16060,74 @@
       ],
       "roster_ids": [
         1
+      ]
+    },
+    {
+      "transaction_id": "1438748251342774272",
+      "week": 14,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797386823071,
+      "faab": null,
+      "adds": [],
+      "drops": [
+        {
+          "player": {
+            "player_id": "2020",
+            "name": "Cairo Santos",
+            "position": "K",
+            "team": "CHI",
+            "status": "Active",
+            "injury_status": null,
+            "age": 35,
+            "years_exp": 12,
+            "search_rank": 190,
+            "depth_chart_position": "K"
+          },
+          "source": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "roster_ids": [
+        14
+      ]
+    },
+    {
+      "transaction_id": "1438748120631508992",
+      "week": 14,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797386791907,
+      "faab": null,
+      "adds": [],
+      "drops": [
+        {
+          "player": {
+            "player_id": "9225",
+            "name": "Tank Bigsby",
+            "position": "RB",
+            "team": "PHI",
+            "status": "Active",
+            "injury_status": null,
+            "age": 24,
+            "years_exp": 3,
+            "search_rank": 147,
+            "depth_chart_position": "RB"
+          },
+          "source": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "roster_ids": [
+        14
       ]
     },
     {
