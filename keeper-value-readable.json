@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-16T16:57:42.298679+00:00",
+  "snapshot_generated_at": "2026-12-16T23:23:37.373198+00:00",
   "keeper_rules": {
     "minimum_draft_round": 3,
     "undrafted_cost_round": 14,
@@ -2174,7 +2174,7 @@
           "name": "Bucky Irving",
           "position": "RB",
           "nfl_team": "TB",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2325,7 +2325,7 @@
           "name": "Sean Tucker",
           "position": "RB",
           "nfl_team": "TB",
-          "location": "bench",
+          "location": "starter",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -2698,7 +2698,7 @@
           "name": "Javonte Williams",
           "position": "RB",
           "nfl_team": "DAL",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2790,7 +2790,7 @@
           "name": "Sam Darnold",
           "position": "QB",
           "nfl_team": "SEA",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2836,7 +2836,7 @@
           "name": "C.J. Stroud",
           "position": "QB",
           "nfl_team": "HOU",
-          "location": "starter",
+          "location": "bench",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -2845,26 +2845,26 @@
           }
         },
         {
-          "player_id": "8121",
-          "name": "Romeo Doubs",
+          "player_id": "9754",
+          "name": "Quentin Johnston",
           "position": "WR",
-          "nfl_team": "NE",
+          "nfl_team": "LAC",
           "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
-            "round": 10,
-            "pick_no": 133,
-            "original_roster_id": 12,
-            "original_owner_user_id": "1263696795716825088",
-            "original_username": "halfpint83",
-            "original_team_name": "Little Miss Touchdown",
+            "round": 7,
+            "pick_no": 86,
+            "original_roster_id": 10,
+            "original_owner_user_id": "1263230668070977536",
+            "original_username": "lionelesteban",
+            "original_team_name": "Kittle El Cero Miedo",
             "is_keeper": false
           },
           "keeper": {
             "eligible_next_season": true,
-            "cost_round": 10,
-            "reason": "Drafted in Round 10"
+            "cost_round": 7,
+            "reason": "Drafted in Round 7"
           }
         },
         {
@@ -2914,23 +2914,10 @@
           }
         },
         {
-          "player_id": "11579",
-          "name": "Audric Estime",
-          "position": "RB",
-          "nfl_team": "NO",
-          "location": "starter",
-          "draft": null,
-          "keeper": {
-            "eligible_next_season": true,
-            "cost_round": 14,
-            "reason": "Undrafted player; keeper cost is Round 14"
-          }
-        },
-        {
-          "player_id": "4039",
-          "name": "Cooper Kupp",
+          "player_id": "11834",
+          "name": "Devaughn Vele",
           "position": "WR",
-          "nfl_team": "SEA",
+          "nfl_team": "NO",
           "location": "bench",
           "draft": null,
           "keeper": {
@@ -2944,6 +2931,19 @@
           "name": "Darren Waller",
           "position": "TE",
           "nfl_team": "CAR",
+          "location": "bench",
+          "draft": null,
+          "keeper": {
+            "eligible_next_season": true,
+            "cost_round": 14,
+            "reason": "Undrafted player; keeper cost is Round 14"
+          }
+        },
+        {
+          "player_id": "11588",
+          "name": "Jawhar Jordan",
+          "position": "RB",
+          "nfl_team": "HOU",
           "location": "bench",
           "draft": null,
           "keeper": {
@@ -3563,11 +3563,24 @@
           }
         },
         {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "nfl_team": "ARI",
+          "location": "starter",
+          "draft": null,
+          "keeper": {
+            "eligible_next_season": true,
+            "cost_round": 14,
+            "reason": "Undrafted player; keeper cost is Round 14"
+          }
+        },
+        {
           "player_id": "13394",
           "name": "Josh Cameron",
           "position": "WR",
           "nfl_team": "JAX",
-          "location": "starter",
+          "location": "bench",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
