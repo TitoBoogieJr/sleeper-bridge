@@ -1,10 +1,10 @@
 {
-  "snapshot_generated_at": "2026-12-16T05:50:47.935172+00:00",
+  "snapshot_generated_at": "2026-12-16T16:57:42.298679+00:00",
   "current_week": 15,
   "league": {
     "name": "North Winnipeg Fantasy Football",
     "season": "2026",
-    "status": "in_season",
+    "status": "post_season",
     "total_rosters": 14
   },
   "rosters": [
@@ -489,15 +489,15 @@
           "depth_chart_position": "RWR"
         },
         {
-          "player_id": "11603",
-          "name": "AJ Barner",
+          "player_id": "8111",
+          "name": "Cade Otton",
           "position": "TE",
-          "team": "SEA",
+          "team": "TB",
           "status": "Active",
           "injury_status": null,
-          "age": 24,
-          "years_exp": 2,
-          "search_rank": 126,
+          "age": 27,
+          "years_exp": 4,
+          "search_rank": 148,
           "depth_chart_position": "TE"
         },
         {
@@ -563,6 +563,18 @@
           "depth_chart_position": "SWR"
         },
         {
+          "player_id": "12787",
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB",
+          "status": "Active",
+          "injury_status": null,
+          "age": 25,
+          "years_exp": 1,
+          "search_rank": 655,
+          "depth_chart_position": "RB"
+        },
+        {
           "player_id": "13281",
           "name": "Jordyn Tyson",
           "position": "WR",
@@ -585,18 +597,6 @@
           "years_exp": 0,
           "search_rank": 201,
           "depth_chart_position": "RWR"
-        },
-        {
-          "player_id": "8136",
-          "name": "Rachaad White",
-          "position": "RB",
-          "team": "WAS",
-          "status": "Active",
-          "injury_status": null,
-          "age": 27,
-          "years_exp": 4,
-          "search_rank": 125,
-          "depth_chart_position": "RB"
         }
       ],
       "reserve": [
@@ -627,15 +627,15 @@
       },
       "starters": [
         {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
+          "player_id": "4892",
+          "name": "Baker Mayfield",
           "position": "QB",
-          "team": "LV",
+          "team": "TB",
           "status": "Active",
           "injury_status": null,
-          "age": 23,
-          "years_exp": 0,
-          "search_rank": 108,
+          "age": 31,
+          "years_exp": 8,
+          "search_rank": 77,
           "depth_chart_position": "QB"
         },
         {
@@ -687,15 +687,15 @@
           "depth_chart_position": "SWR"
         },
         {
-          "player_id": "9484",
-          "name": "Tucker Kraft",
+          "player_id": "8210",
+          "name": "Chig Okonkwo",
           "position": "TE",
-          "team": "GB",
+          "team": "WAS",
           "status": "Active",
-          "injury_status": "Out",
-          "age": 26,
-          "years_exp": 3,
-          "search_rank": 65,
+          "injury_status": null,
+          "age": 27,
+          "years_exp": 4,
+          "search_rank": 137,
           "depth_chart_position": "TE"
         },
         {
@@ -737,6 +737,18 @@
       ],
       "bench": [
         {
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV",
+          "status": "Active",
+          "injury_status": null,
+          "age": 23,
+          "years_exp": 0,
+          "search_rank": 108,
+          "depth_chart_position": "QB"
+        },
+        {
           "player_id": "13414",
           "name": "Kaelon Black",
           "position": "RB",
@@ -747,30 +759,6 @@
           "years_exp": 0,
           "search_rank": 161,
           "depth_chart_position": "RB"
-        },
-        {
-          "player_id": "4892",
-          "name": "Baker Mayfield",
-          "position": "QB",
-          "team": "TB",
-          "status": "Active",
-          "injury_status": null,
-          "age": 31,
-          "years_exp": 8,
-          "search_rank": 77,
-          "depth_chart_position": "QB"
-        },
-        {
-          "player_id": "8210",
-          "name": "Chig Okonkwo",
-          "position": "TE",
-          "team": "WAS",
-          "status": "Active",
-          "injury_status": null,
-          "age": 27,
-          "years_exp": 4,
-          "search_rank": 137,
-          "depth_chart_position": "TE"
         },
         {
           "player_id": "8408",
@@ -811,18 +799,6 @@
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "13424",
-          "name": "Seth McGowan",
-          "position": "RB",
-          "team": "IND",
-          "status": "Active",
-          "injury_status": "Out",
-          "age": 25,
-          "years_exp": 0,
-          "search_rank": 375,
-          "depth_chart_position": "RB"
-        },
-        {
           "player_id": "5859",
           "name": "A.J. Brown",
           "position": "WR",
@@ -833,6 +809,18 @@
           "years_exp": 7,
           "search_rank": 17,
           "depth_chart_position": "LWR"
+        },
+        {
+          "player_id": "9484",
+          "name": "Tucker Kraft",
+          "position": "TE",
+          "team": "GB",
+          "status": "Active",
+          "injury_status": "Out",
+          "age": 26,
+          "years_exp": 3,
+          "search_rank": 65,
+          "depth_chart_position": "TE"
         }
       ]
     },
@@ -897,27 +885,27 @@
           "depth_chart_position": "RWR"
         },
         {
-          "player_id": "7526",
-          "name": "Jaylen Waddle",
+          "player_id": "6786",
+          "name": "CeeDee Lamb",
           "position": "WR",
-          "team": "DEN",
+          "team": "DAL",
           "status": "Active",
-          "injury_status": null,
-          "age": 28,
-          "years_exp": 5,
-          "search_rank": 42,
-          "depth_chart_position": "RWR"
+          "injury_status": "Questionable",
+          "age": 27,
+          "years_exp": 6,
+          "search_rank": 10,
+          "depth_chart_position": "LWR"
         },
         {
-          "player_id": "3271",
-          "name": "Tyler Higbee",
+          "player_id": "8130",
+          "name": "Trey McBride",
           "position": "TE",
-          "team": "LAR",
+          "team": "ARI",
           "status": "Active",
           "injury_status": null,
-          "age": 33,
-          "years_exp": 10,
-          "search_rank": 652,
+          "age": 27,
+          "years_exp": 4,
+          "search_rank": 22,
           "depth_chart_position": "TE"
         },
         {
@@ -983,6 +971,18 @@
           "depth_chart_position": "RWR"
         },
         {
+          "player_id": "3271",
+          "name": "Tyler Higbee",
+          "position": "TE",
+          "team": "LAR",
+          "status": "Active",
+          "injury_status": null,
+          "age": 33,
+          "years_exp": 10,
+          "search_rank": 652,
+          "depth_chart_position": "TE"
+        },
+        {
           "player_id": "4035",
           "name": "Alvin Kamara",
           "position": "RB",
@@ -995,28 +995,16 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "6786",
-          "name": "CeeDee Lamb",
+          "player_id": "7526",
+          "name": "Jaylen Waddle",
           "position": "WR",
-          "team": "DAL",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "age": 27,
-          "years_exp": 6,
-          "search_rank": 10,
-          "depth_chart_position": "LWR"
-        },
-        {
-          "player_id": "8130",
-          "name": "Trey McBride",
-          "position": "TE",
-          "team": "ARI",
+          "team": "DEN",
           "status": "Active",
           "injury_status": null,
-          "age": 27,
-          "years_exp": 4,
-          "search_rank": 22,
-          "depth_chart_position": "TE"
+          "age": 28,
+          "years_exp": 5,
+          "search_rank": 42,
+          "depth_chart_position": "RWR"
         }
       ],
       "reserve": [
@@ -1624,19 +1612,19 @@
         "wins": 14,
         "losses": 14,
         "ties": 0,
-        "faab_used": 46
+        "faab_used": 50
       },
       "starters": [
         {
-          "player_id": "12524",
-          "name": "Shedeur Sanders",
+          "player_id": "3294",
+          "name": "Dak Prescott",
           "position": "QB",
-          "team": "CLE",
+          "team": "DAL",
           "status": "Active",
           "injury_status": null,
-          "age": 24,
-          "years_exp": 1,
-          "search_rank": 227,
+          "age": 33,
+          "years_exp": 10,
+          "search_rank": 37,
           "depth_chart_position": "QB"
         },
         {
@@ -1652,15 +1640,15 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "11729",
-          "name": "Sione Vaki",
+          "player_id": "6790",
+          "name": "D'Andre Swift",
           "position": "RB",
-          "team": "DET",
+          "team": "CHI",
           "status": "Active",
           "injury_status": "Out",
-          "age": 25,
-          "years_exp": 2,
-          "search_rank": 527,
+          "age": 27,
+          "years_exp": 6,
+          "search_rank": 46,
           "depth_chart_position": "RB"
         },
         {
@@ -1700,16 +1688,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "team": "LAR",
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "team": "ARI",
           "status": "Active",
           "injury_status": null,
-          "age": 24,
-          "years_exp": 1,
-          "search_rank": 678,
-          "depth_chart_position": "SWR"
+          "age": 26,
+          "years_exp": 4,
+          "search_rank": 89,
+          "depth_chart_position": "RB"
         },
         {
           "player_id": "12185",
@@ -1724,10 +1712,10 @@
           "depth_chart_position": "K"
         },
         {
-          "player_id": "BUF",
-          "name": "Buffalo Bills",
+          "player_id": "PIT",
+          "name": "Pittsburgh Steelers",
           "position": "DEF",
-          "team": "BUF",
+          "team": "PIT",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -1738,16 +1726,52 @@
       ],
       "bench": [
         {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
           "position": "RB",
-          "team": "JAX",
+          "team": "SEA",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "age": 27,
           "years_exp": 3,
-          "search_rank": 125,
+          "search_rank": 161,
           "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "status": "Active",
+          "injury_status": "Out",
+          "age": 25,
+          "years_exp": 2,
+          "search_rank": 527,
+          "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "12524",
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": null,
+          "age": 24,
+          "years_exp": 1,
+          "search_rank": 227,
+          "depth_chart_position": "QB"
+        },
+        {
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "team": "LAR",
+          "status": "Active",
+          "injury_status": null,
+          "age": 24,
+          "years_exp": 1,
+          "search_rank": 678,
+          "depth_chart_position": "SWR"
         },
         {
           "player_id": "13294",
@@ -1760,42 +1784,6 @@
           "years_exp": 0,
           "search_rank": 91,
           "depth_chart_position": "SWR"
-        },
-        {
-          "player_id": "3294",
-          "name": "Dak Prescott",
-          "position": "QB",
-          "team": "DAL",
-          "status": "Active",
-          "injury_status": null,
-          "age": 33,
-          "years_exp": 10,
-          "search_rank": 37,
-          "depth_chart_position": "QB"
-        },
-        {
-          "player_id": "6790",
-          "name": "D'Andre Swift",
-          "position": "RB",
-          "team": "CHI",
-          "status": "Active",
-          "injury_status": "Out",
-          "age": 27,
-          "years_exp": 6,
-          "search_rank": 46,
-          "depth_chart_position": "RB"
-        },
-        {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
-          "position": "RB",
-          "team": "ARI",
-          "status": "Active",
-          "injury_status": null,
-          "age": 26,
-          "years_exp": 4,
-          "search_rank": 89,
-          "depth_chart_position": "RB"
         }
       ],
       "reserve": [
@@ -1822,7 +1810,7 @@
         "wins": 20,
         "losses": 8,
         "ties": 0,
-        "faab_used": 98
+        "faab_used": 99
       },
       "starters": [
         {
@@ -1898,16 +1886,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "5844",
-          "name": "T.J. Hockenson",
-          "position": "TE",
-          "team": "MIN",
+          "player_id": "12492",
+          "name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN",
           "status": "Active",
           "injury_status": null,
-          "age": 29,
-          "years_exp": 7,
-          "search_rank": 128,
-          "depth_chart_position": "TE"
+          "age": 24,
+          "years_exp": 1,
+          "search_rank": 172,
+          "depth_chart_position": "SWR"
         },
         {
           "player_id": "13833",
@@ -1936,28 +1924,16 @@
       ],
       "bench": [
         {
-          "player_id": "11557",
-          "name": "Joe Milton",
-          "position": "QB",
-          "team": "PHI",
-          "status": "Active",
-          "injury_status": null,
-          "age": 26,
-          "years_exp": 2,
-          "search_rank": 503,
-          "depth_chart_position": "QB"
-        },
-        {
-          "player_id": "12492",
-          "name": "Pat Bryant",
+          "player_id": "13317",
+          "name": "Ted Hurst III",
           "position": "WR",
-          "team": "DEN",
+          "team": "TB",
           "status": "Active",
           "injury_status": null,
-          "age": 24,
-          "years_exp": 1,
-          "search_rank": 172,
-          "depth_chart_position": "SWR"
+          "age": 22,
+          "years_exp": 0,
+          "search_rank": 196,
+          "depth_chart_position": "RWR"
         },
         {
           "player_id": "13337",
@@ -1970,6 +1946,18 @@
           "years_exp": 0,
           "search_rank": 113,
           "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "5844",
+          "name": "T.J. Hockenson",
+          "position": "TE",
+          "team": "MIN",
+          "status": "Active",
+          "injury_status": null,
+          "age": 29,
+          "years_exp": 7,
+          "search_rank": 128,
+          "depth_chart_position": "TE"
         },
         {
           "player_id": "8155",
@@ -2020,7 +2008,7 @@
         "wins": 12,
         "losses": 16,
         "ties": 0,
-        "faab_used": 4
+        "faab_used": 13
       },
       "starters": [
         {
@@ -2120,10 +2108,10 @@
           "depth_chart_position": "K"
         },
         {
-          "player_id": "DET",
-          "name": "Detroit Lions",
+          "player_id": "NYJ",
+          "name": "New York Jets",
           "position": "DEF",
-          "team": "DET",
+          "team": "NYJ",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -2182,10 +2170,10 @@
           "depth_chart_position": "RWR"
         },
         {
-          "player_id": "PHI",
-          "name": "Philadelphia Eagles",
+          "player_id": "DET",
+          "name": "Detroit Lions",
           "position": "DEF",
-          "team": "PHI",
+          "team": "DET",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -2662,7 +2650,7 @@
         "wins": 15,
         "losses": 12,
         "ties": 1,
-        "faab_used": 85
+        "faab_used": 87
       },
       "starters": [
         {
@@ -2750,16 +2738,16 @@
           "depth_chart_position": "RWR"
         },
         {
-          "player_id": "0",
-          "name": "Unknown (0)",
-          "position": null,
-          "team": null,
-          "status": null,
+          "player_id": "5119",
+          "name": "Jason Sanders",
+          "position": "K",
+          "team": "NYJ",
+          "status": "Active",
           "injury_status": null,
-          "age": null,
-          "years_exp": null,
-          "search_rank": null,
-          "depth_chart_position": null
+          "age": 31,
+          "years_exp": 8,
+          "search_rank": 582,
+          "depth_chart_position": "K"
         },
         {
           "player_id": "KC",
@@ -2800,18 +2788,6 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "12499",
-          "name": "Elic Ayomanor",
-          "position": "WR",
-          "team": "TEN",
-          "status": "Active",
-          "injury_status": null,
-          "age": 23,
-          "years_exp": 1,
-          "search_rank": 185,
-          "depth_chart_position": "LWR"
-        },
-        {
           "player_id": "12534",
           "name": "Kyle Monangai",
           "position": "RB",
@@ -2836,32 +2812,19 @@
           "depth_chart_position": "SWR"
         },
         {
-          "player_id": "1373",
-          "name": "Geno Smith",
-          "position": "QB",
-          "team": "NYJ",
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB",
           "status": "Active",
           "injury_status": null,
-          "age": 36,
-          "years_exp": 13,
-          "search_rank": 210,
-          "depth_chart_position": "QB"
+          "age": 25,
+          "years_exp": 3,
+          "search_rank": 155,
+          "depth_chart_position": "RB"
         }
       ],
-      "reserve": [
-        {
-          "player_id": "13301",
-          "name": "Antonio Williams",
-          "position": "WR",
-          "team": "WAS",
-          "status": "Active",
-          "injury_status": "Out",
-          "age": 22,
-          "years_exp": 0,
-          "search_rank": 156,
-          "depth_chart_position": "LWR"
-        }
-      ]
+      "reserve": []
     }
   ]
 }
