@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-17T10:26:44.297670+00:00",
+  "snapshot_generated_at": "2026-12-17T16:52:04.679741+00:00",
   "keeper_rules": {
     "minimum_draft_round": 3,
     "undrafted_cost_round": 14,
@@ -1933,7 +1933,7 @@
           "name": "Patrick Mahomes",
           "position": "QB",
           "nfl_team": "KC",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2025,7 +2025,7 @@
           "name": "Bryce Young",
           "position": "QB",
           "nfl_team": "CAR",
-          "location": "bench",
+          "location": "starter",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
