@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-17T16:52:04.679741+00:00",
+  "snapshot_generated_at": "2026-12-17T21:01:36.943862+00:00",
   "current_week": 15,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -723,10 +723,10 @@
           "depth_chart_position": "K"
         },
         {
-          "player_id": "CHI",
-          "name": "Chicago Bears",
+          "player_id": "NE",
+          "name": "New England Patriots",
           "position": "DEF",
-          "team": "CHI",
+          "team": "NE",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -785,10 +785,10 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "NE",
-          "name": "New England Patriots",
+          "player_id": "CHI",
+          "name": "Chicago Bears",
           "position": "DEF",
-          "team": "NE",
+          "team": "CHI",
           "status": null,
           "injury_status": null,
           "age": null,

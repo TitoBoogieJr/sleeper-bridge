@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-17T16:52:04.679741+00:00",
+  "snapshot_generated_at": "2026-12-17T21:01:36.943862+00:00",
   "players": [
     {
       "player_id": "9509",
@@ -22179,7 +22179,7 @@
       "owner_user_id": "979940216863608832",
       "username": "Naz514",
       "team_name": "Maye-B not so lucky",
-      "location": "bench",
+      "location": "starter",
       "draft": {
         "draft_id": "1313649397531148288",
         "season": "2026",
@@ -22951,7 +22951,7 @@
       "owner_user_id": "979940216863608832",
       "username": "Naz514",
       "team_name": "Maye-B not so lucky",
-      "location": "starter",
+      "location": "bench",
       "draft": null,
       "keeper": {
         "eligible_next_season": true,
