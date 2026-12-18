@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-18T00:55:42.821274+00:00",
+  "snapshot_generated_at": "2026-12-18T06:25:37.169320+00:00",
   "current_week": 15,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -1910,15 +1910,15 @@
           "depth_chart_position": "SWR"
         },
         {
-          "player_id": "13833",
-          "name": "Dominic Zvada",
+          "player_id": "1264",
+          "name": "Justin Tucker",
           "position": "K",
-          "team": "NYG",
+          "team": "KC",
           "status": "Active",
           "injury_status": null,
-          "age": 23,
-          "years_exp": 0,
-          "search_rank": 330,
+          "age": 37,
+          "years_exp": 14,
+          "search_rank": 660,
           "depth_chart_position": "K"
         },
         {
