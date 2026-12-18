@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-18T18:18:54.006588+00:00",
+  "snapshot_generated_at": "2026-12-18T22:20:40.126247+00:00",
   "keeper_rules": {
     "minimum_draft_round": 3,
     "undrafted_cost_round": 14,
@@ -1167,7 +1167,7 @@
           "name": "Sione Vaki",
           "position": "RB",
           "nfl_team": "DET",
-          "location": "bench",
+          "location": "reserve",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -1335,34 +1335,11 @@
           }
         },
         {
-          "player_id": "5045",
-          "name": "Courtland Sutton",
-          "position": "WR",
-          "nfl_team": "DEN",
-          "location": "bench",
-          "draft": {
-            "draft_id": "1313649397531148288",
-            "season": "2026",
-            "round": 7,
-            "pick_no": 87,
-            "original_roster_id": 11,
-            "original_owner_user_id": "1263707560905543680",
-            "original_username": "Ryan3041",
-            "original_team_name": "Ryan3041",
-            "is_keeper": false
-          },
-          "keeper": {
-            "eligible_next_season": true,
-            "cost_round": 7,
-            "reason": "Drafted in Round 7"
-          }
-        },
-        {
           "player_id": "5947",
           "name": "Jakobi Meyers",
           "position": "WR",
           "nfl_team": "JAX",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -1404,29 +1381,6 @@
           }
         },
         {
-          "player_id": "5012",
-          "name": "Mark Andrews",
-          "position": "TE",
-          "nfl_team": "BAL",
-          "location": "bench",
-          "draft": {
-            "draft_id": "1313649397531148288",
-            "season": "2026",
-            "round": 8,
-            "pick_no": 110,
-            "original_roster_id": 11,
-            "original_owner_user_id": "1263707560905543680",
-            "original_username": "Ryan3041",
-            "original_team_name": "Ryan3041",
-            "is_keeper": false
-          },
-          "keeper": {
-            "eligible_next_season": true,
-            "cost_round": 8,
-            "reason": "Drafted in Round 8"
-          }
-        },
-        {
           "player_id": "5001",
           "name": "Dalton Schultz",
           "position": "TE",
@@ -1454,7 +1408,7 @@
           "name": "Josh Downs",
           "position": "WR",
           "nfl_team": "KC",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -1493,6 +1447,32 @@
             "eligible_next_season": true,
             "cost_round": 14,
             "reason": "Drafted in Round 14"
+          }
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "nfl_team": "CAR",
+          "location": "bench",
+          "draft": null,
+          "keeper": {
+            "eligible_next_season": true,
+            "cost_round": 14,
+            "reason": "Undrafted player; keeper cost is Round 14"
+          }
+        },
+        {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "nfl_team": "CLE",
+          "location": "bench",
+          "draft": null,
+          "keeper": {
+            "eligible_next_season": true,
+            "cost_round": 14,
+            "reason": "Undrafted player; keeper cost is Round 14"
           }
         },
         {
@@ -3370,7 +3350,7 @@
           "name": "Rhamondre Stevenson",
           "position": "RB",
           "nfl_team": "NE",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -3439,7 +3419,7 @@
           "name": "Jordan Mason",
           "position": "RB",
           "nfl_team": "MIN",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",

@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-18T18:18:54.006588+00:00",
+  "snapshot_generated_at": "2026-12-18T22:20:40.126247+00:00",
   "current_week": 15,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -699,15 +699,15 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "7611",
-          "name": "Rhamondre Stevenson",
+          "player_id": "8408",
+          "name": "Jordan Mason",
           "position": "RB",
-          "team": "NE",
+          "team": "MIN",
           "status": "Active",
-          "injury_status": "Questionable",
-          "age": 28,
-          "years_exp": 5,
-          "search_rank": 58,
+          "injury_status": null,
+          "age": 27,
+          "years_exp": 4,
+          "search_rank": 91,
           "depth_chart_position": "RB"
         },
         {
@@ -773,15 +773,15 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "8408",
-          "name": "Jordan Mason",
+          "player_id": "7611",
+          "name": "Rhamondre Stevenson",
           "position": "RB",
-          "team": "MIN",
+          "team": "NE",
           "status": "Active",
-          "injury_status": null,
-          "age": 27,
-          "years_exp": 4,
-          "search_rank": 91,
+          "injury_status": "Questionable",
+          "age": 28,
+          "years_exp": 5,
+          "search_rank": 58,
           "depth_chart_position": "RB"
         },
         {
@@ -1750,18 +1750,6 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "11729",
-          "name": "Sione Vaki",
-          "position": "RB",
-          "team": "DET",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "age": 25,
-          "years_exp": 2,
-          "search_rank": 527,
-          "depth_chart_position": "RB"
-        },
-        {
           "player_id": "12524",
           "name": "Shedeur Sanders",
           "position": "QB",
@@ -1799,6 +1787,18 @@
         }
       ],
       "reserve": [
+        {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "age": 25,
+          "years_exp": 2,
+          "search_rank": 527,
+          "depth_chart_position": "RB"
+        },
         {
           "player_id": "9493",
           "name": "Puka Nacua",
@@ -2096,16 +2096,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "5947",
-          "name": "Jakobi Meyers",
+          "player_id": "9500",
+          "name": "Josh Downs",
           "position": "WR",
-          "team": "JAX",
+          "team": "KC",
           "status": "Active",
           "injury_status": null,
-          "age": 30,
-          "years_exp": 7,
-          "search_rank": 77,
-          "depth_chart_position": "RWR"
+          "age": 25,
+          "years_exp": 3,
+          "search_rank": 111,
+          "depth_chart_position": "LWR"
         },
         {
           "player_id": "13968",
@@ -2134,6 +2134,18 @@
       ],
       "bench": [
         {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": null,
+          "age": 24,
+          "years_exp": 1,
+          "search_rank": 690,
+          "depth_chart_position": "RB"
+        },
+        {
           "player_id": "2747",
           "name": "Jason Myers",
           "position": "K",
@@ -2146,40 +2158,28 @@
           "depth_chart_position": "K"
         },
         {
-          "player_id": "5012",
-          "name": "Mark Andrews",
+          "player_id": "5947",
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "team": "JAX",
+          "status": "Active",
+          "injury_status": null,
+          "age": 30,
+          "years_exp": 7,
+          "search_rank": 77,
+          "depth_chart_position": "RWR"
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
           "position": "TE",
-          "team": "BAL",
+          "team": "CAR",
           "status": "Active",
           "injury_status": null,
-          "age": 31,
-          "years_exp": 8,
-          "search_rank": 96,
+          "age": 26,
+          "years_exp": 5,
+          "search_rank": 597,
           "depth_chart_position": "TE"
-        },
-        {
-          "player_id": "5045",
-          "name": "Courtland Sutton",
-          "position": "WR",
-          "team": "DEN",
-          "status": "Active",
-          "injury_status": null,
-          "age": 31,
-          "years_exp": 8,
-          "search_rank": 72,
-          "depth_chart_position": "LWR"
-        },
-        {
-          "player_id": "9500",
-          "name": "Josh Downs",
-          "position": "WR",
-          "team": "KC",
-          "status": "Active",
-          "injury_status": null,
-          "age": 25,
-          "years_exp": 3,
-          "search_rank": 111,
-          "depth_chart_position": "LWR"
         },
         {
           "player_id": "DET",
