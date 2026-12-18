@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-17T21:01:36.943862+00:00",
+  "snapshot_generated_at": "2026-12-18T00:55:42.821274+00:00",
   "current_week": 15,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -231,15 +231,15 @@
       },
       "starters": [
         {
-          "player_id": "6797",
-          "name": "Justin Herbert",
+          "player_id": "1373",
+          "name": "Geno Smith",
           "position": "QB",
-          "team": "LAC",
+          "team": "NYJ",
           "status": "Active",
           "injury_status": null,
-          "age": 28,
-          "years_exp": 6,
-          "search_rank": 33,
+          "age": 36,
+          "years_exp": 13,
+          "search_rank": 210,
           "depth_chart_position": "QB"
         },
         {
@@ -255,15 +255,15 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "4147",
-          "name": "Samaje Perine",
+          "player_id": "12481",
+          "name": "Cam Skattebo",
           "position": "RB",
-          "team": "CIN",
+          "team": "NYG",
           "status": "Active",
           "injury_status": null,
-          "age": 31,
-          "years_exp": 9,
-          "search_rank": 456,
+          "age": 24,
+          "years_exp": 1,
+          "search_rank": 37,
           "depth_chart_position": "RB"
         },
         {
@@ -303,16 +303,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "9756",
-          "name": "Jordan Addison",
-          "position": "WR",
-          "team": "MIN",
+          "player_id": "12489",
+          "name": "RJ Harvey",
+          "position": "RB",
+          "team": "DEN",
           "status": "Active",
           "injury_status": null,
-          "age": 24,
-          "years_exp": 3,
-          "search_rank": 99,
-          "depth_chart_position": "RWR"
+          "age": 25,
+          "years_exp": 1,
+          "search_rank": 56,
+          "depth_chart_position": "RB"
         },
         {
           "player_id": "3451",
@@ -341,30 +341,6 @@
       ],
       "bench": [
         {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
-          "position": "RB",
-          "team": "NYG",
-          "status": "Active",
-          "injury_status": null,
-          "age": 24,
-          "years_exp": 1,
-          "search_rank": 37,
-          "depth_chart_position": "RB"
-        },
-        {
-          "player_id": "12489",
-          "name": "RJ Harvey",
-          "position": "RB",
-          "team": "DEN",
-          "status": "Active",
-          "injury_status": null,
-          "age": 25,
-          "years_exp": 1,
-          "search_rank": 56,
-          "depth_chart_position": "RB"
-        },
-        {
           "player_id": "4037",
           "name": "Chris Godwin Jr.",
           "position": "WR",
@@ -375,6 +351,18 @@
           "years_exp": 9,
           "search_rank": 88,
           "depth_chart_position": "SWR"
+        },
+        {
+          "player_id": "4147",
+          "name": "Samaje Perine",
+          "position": "RB",
+          "team": "CIN",
+          "status": "Active",
+          "injury_status": null,
+          "age": 31,
+          "years_exp": 9,
+          "search_rank": 456,
+          "depth_chart_position": "RB"
         },
         {
           "player_id": "7002",
@@ -399,6 +387,18 @@
           "years_exp": 3,
           "search_rank": 68,
           "depth_chart_position": "SWR"
+        },
+        {
+          "player_id": "9756",
+          "name": "Jordan Addison",
+          "position": "WR",
+          "team": "MIN",
+          "status": "Active",
+          "injury_status": null,
+          "age": 24,
+          "years_exp": 3,
+          "search_rank": 99,
+          "depth_chart_position": "RWR"
         }
       ],
       "reserve": [
