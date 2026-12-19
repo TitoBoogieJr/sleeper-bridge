@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-19T18:15:36.677869+00:00",
+  "snapshot_generated_at": "2026-12-19T21:36:55.646763+00:00",
   "players": [
     {
       "player_id": "9509",
@@ -3043,7 +3043,7 @@
       "owner_user_id": "1263709493192052736",
       "username": "KarolynRose",
       "team_name": "Magic Skol Bus",
-      "location": "bench",
+      "location": "starter",
       "draft": {
         "draft_id": "1313649397531148288",
         "season": "2026",
@@ -6827,7 +6827,7 @@
       "owner_user_id": "1263709493192052736",
       "username": "KarolynRose",
       "team_name": "Magic Skol Bus",
-      "location": "starter",
+      "location": "bench",
       "draft": null,
       "keeper": {
         "eligible_next_season": true,
