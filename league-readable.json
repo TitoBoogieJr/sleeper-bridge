@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-20T11:58:43.894974+00:00",
+  "snapshot_generated_at": "2026-12-20T17:11:58.761738+00:00",
   "current_week": 15,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -50,7 +50,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 25,
           "years_exp": 3,
           "search_rank": 101,
@@ -778,7 +778,7 @@
           "position": "RB",
           "team": "NE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 28,
           "years_exp": 5,
           "search_rank": 58,
@@ -878,7 +878,7 @@
           "position": "RB",
           "team": "PHI",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "age": 29,
           "years_exp": 8,
           "search_rank": 10,
@@ -1112,7 +1112,7 @@
           "position": "WR",
           "team": "PHI",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 28,
           "years_exp": 5,
           "search_rank": 33,
@@ -2353,7 +2353,7 @@
           "age": 27,
           "years_exp": 2,
           "search_rank": 643,
-          "depth_chart_position": null
+          "depth_chart_position": "RB"
         },
         {
           "player_id": "11834",
