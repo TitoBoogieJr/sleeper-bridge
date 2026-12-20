@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-20T17:11:58.761738+00:00",
+  "snapshot_generated_at": "2026-12-20T20:39:23.752872+00:00",
   "current_week": 15,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -2504,15 +2504,15 @@
           "depth_chart_position": "LWR"
         },
         {
-          "player_id": "9480",
-          "name": "Brenton Strange",
+          "player_id": "4993",
+          "name": "Mike Gesicki",
           "position": "TE",
-          "team": "JAX",
+          "team": "CIN",
           "status": "Active",
           "injury_status": null,
-          "age": 25,
-          "years_exp": 3,
-          "search_rank": 104,
+          "age": 31,
+          "years_exp": 8,
+          "search_rank": 396,
           "depth_chart_position": "TE"
         },
         {
@@ -2540,10 +2540,10 @@
           "depth_chart_position": "K"
         },
         {
-          "player_id": "CAR",
-          "name": "Carolina Panthers",
+          "player_id": "WAS",
+          "name": "Washington Commanders",
           "position": "DEF",
-          "team": "CAR",
+          "team": "WAS",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -2554,18 +2554,6 @@
       ],
       "bench": [
         {
-          "player_id": "4993",
-          "name": "Mike Gesicki",
-          "position": "TE",
-          "team": "CIN",
-          "status": "Active",
-          "injury_status": null,
-          "age": 31,
-          "years_exp": 8,
-          "search_rank": 396,
-          "depth_chart_position": "TE"
-        },
-        {
           "player_id": "5022",
           "name": "Dallas Goedert",
           "position": "TE",
@@ -2575,6 +2563,18 @@
           "age": 31,
           "years_exp": 8,
           "search_rank": 94,
+          "depth_chart_position": "TE"
+        },
+        {
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "position": "TE",
+          "team": "JAX",
+          "status": "Active",
+          "injury_status": null,
+          "age": 25,
+          "years_exp": 3,
+          "search_rank": 104,
           "depth_chart_position": "TE"
         },
         {
@@ -2602,10 +2602,10 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "WAS",
-          "name": "Washington Commanders",
+          "player_id": "CAR",
+          "name": "Carolina Panthers",
           "position": "DEF",
-          "team": "WAS",
+          "team": "CAR",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -2788,18 +2788,6 @@
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "11584",
-          "name": "Bucky Irving",
-          "position": "RB",
-          "team": "TB",
-          "status": "Active",
-          "injury_status": "Out",
-          "age": 24,
-          "years_exp": 2,
-          "search_rank": 32,
-          "depth_chart_position": "RB"
-        },
-        {
           "player_id": "12474",
           "name": "Woody Marks",
           "position": "RB",
@@ -2834,9 +2822,34 @@
           "years_exp": 0,
           "search_rank": 151,
           "depth_chart_position": "SWR"
+        },
+        {
+          "player_id": "LAR",
+          "name": "Los Angeles Rams",
+          "position": "DEF",
+          "team": "LAR",
+          "status": null,
+          "injury_status": null,
+          "age": null,
+          "years_exp": null,
+          "search_rank": null,
+          "depth_chart_position": null
         }
       ],
-      "reserve": []
+      "reserve": [
+        {
+          "player_id": "11584",
+          "name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB",
+          "status": "Active",
+          "injury_status": "Out",
+          "age": 24,
+          "years_exp": 2,
+          "search_rank": 32,
+          "depth_chart_position": "RB"
+        }
+      ]
     }
   ]
 }

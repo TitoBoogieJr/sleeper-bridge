@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-20T17:11:58.761738+00:00",
+  "snapshot_generated_at": "2026-12-20T20:39:23.752872+00:00",
   "players": [
     {
       "player_id": "9509",
@@ -1343,7 +1343,7 @@
       "owner_user_id": "1263695631499665408",
       "username": "jeredoliver",
       "team_name": "JSN Bourne",
-      "location": "bench",
+      "location": "reserve",
       "draft": {
         "draft_id": "1313649397531148288",
         "season": "2026",
@@ -4339,7 +4339,7 @@
       "owner_user_id": "1263686571970793472",
       "username": "billyfusco",
       "team_name": "Darkmeat Duck",
-      "location": "starter",
+      "location": "bench",
       "draft": {
         "draft_id": "1313649397531148288",
         "season": "2026",
@@ -9113,7 +9113,7 @@
       "owner_user_id": "1263686571970793472",
       "username": "billyfusco",
       "team_name": "Darkmeat Duck",
-      "location": "bench",
+      "location": "starter",
       "draft": null,
       "keeper": {
         "eligible_next_season": true,
@@ -22445,7 +22445,7 @@
       "owner_user_id": "1263686571970793472",
       "username": "billyfusco",
       "team_name": "Darkmeat Duck",
-      "location": "bench",
+      "location": "starter",
       "draft": null,
       "keeper": {
         "eligible_next_season": true,
@@ -22599,7 +22599,7 @@
       "owner_user_id": "1263686571970793472",
       "username": "billyfusco",
       "team_name": "Darkmeat Duck",
-      "location": "starter",
+      "location": "bench",
       "draft": null,
       "keeper": {
         "eligible_next_season": true,
@@ -22652,12 +22652,12 @@
       "years_exp": null,
       "search_rank": null,
       "depth_chart_position": null,
-      "rostered": false,
-      "roster_id": null,
-      "owner_user_id": null,
-      "username": null,
-      "team_name": null,
-      "location": "free_agent",
+      "rostered": true,
+      "roster_id": 14,
+      "owner_user_id": "1263695631499665408",
+      "username": "jeredoliver",
+      "team_name": "JSN Bourne",
+      "location": "bench",
       "draft": {
         "draft_id": "1313649397531148288",
         "season": "2026",

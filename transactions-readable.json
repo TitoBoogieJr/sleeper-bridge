@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-20T17:11:58.761738+00:00",
+  "snapshot_generated_at": "2026-12-20T20:39:23.752872+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -16916,6 +16916,40 @@
       "drops": [],
       "roster_ids": [
         12
+      ]
+    },
+    {
+      "transaction_id": "1440437050556833792",
+      "week": 15,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797789464181,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "LAR",
+            "name": "Los Angeles Rams",
+            "position": "DEF",
+            "team": "LAR",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "destination": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "drops": [],
+      "roster_ids": [
+        14
       ]
     },
     {
