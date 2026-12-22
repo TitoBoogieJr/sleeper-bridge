@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-22T11:15:02.208670+00:00",
+  "snapshot_generated_at": "2026-12-22T18:10:31.310786+00:00",
   "current_week": 16,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -172,7 +172,7 @@
           "position": "WR",
           "team": "WAS",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Doubtful",
           "age": 26,
           "years_exp": 4,
           "search_rank": 679,
@@ -382,7 +382,7 @@
           "position": "WR",
           "team": "HOU",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 27,
           "years_exp": 3,
           "search_rank": 187,
@@ -398,7 +398,7 @@
           "age": 24,
           "years_exp": 3,
           "search_rank": 99,
-          "depth_chart_position": "RWR"
+          "depth_chart_position": "SWR"
         }
       ],
       "reserve": [
@@ -1700,15 +1700,15 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
           "position": "RB",
-          "team": "ARI",
+          "team": "SEA",
           "status": "Active",
           "injury_status": null,
-          "age": 26,
-          "years_exp": 4,
-          "search_rank": 89,
+          "age": 27,
+          "years_exp": 3,
+          "search_rank": 161,
           "depth_chart_position": "RB"
         },
         {
@@ -1737,18 +1737,6 @@
         }
       ],
       "bench": [
-        {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null,
-          "age": 27,
-          "years_exp": 3,
-          "search_rank": 161,
-          "depth_chart_position": "RB"
-        },
         {
           "player_id": "12524",
           "name": "Shedeur Sanders",
@@ -1784,6 +1772,18 @@
           "years_exp": 0,
           "search_rank": 91,
           "depth_chart_position": "SWR"
+        },
+        {
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "team": "ARI",
+          "status": "Active",
+          "injury_status": null,
+          "age": 26,
+          "years_exp": 4,
+          "search_rank": 89,
+          "depth_chart_position": "RB"
         }
       ],
       "reserve": [
@@ -1922,10 +1922,10 @@
           "depth_chart_position": "K"
         },
         {
-          "player_id": "TB",
-          "name": "Tampa Bay Buccaneers",
+          "player_id": "CIN",
+          "name": "Cincinnati Bengals",
           "position": "DEF",
-          "team": "TB",
+          "team": "CIN",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -1984,10 +1984,10 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "CIN",
-          "name": "Cincinnati Bengals",
+          "player_id": "TB",
+          "name": "Tampa Bay Buccaneers",
           "position": "DEF",
-          "team": "CIN",
+          "team": "TB",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -2112,8 +2112,8 @@
           "name": "Drew Stevens",
           "position": "K",
           "team": "WAS",
-          "status": "Active",
-          "injury_status": null,
+          "status": "Inactive",
+          "injury_status": "IR",
           "age": 23,
           "years_exp": 0,
           "search_rank": 630,
@@ -2353,7 +2353,7 @@
           "age": 27,
           "years_exp": 2,
           "search_rank": 643,
-          "depth_chart_position": "RB"
+          "depth_chart_position": null
         },
         {
           "player_id": "11834",
@@ -2583,7 +2583,7 @@
           "position": "WR",
           "team": "NE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 26,
           "years_exp": 3,
           "search_rank": 484,
