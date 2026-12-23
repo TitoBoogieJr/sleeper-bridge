@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-23T03:36:14.753983+00:00",
+  "snapshot_generated_at": "2026-12-23T11:18:35.680146+00:00",
   "current_week": 16,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -17,7 +17,7 @@
         "wins": 12,
         "losses": 16,
         "ties": 0,
-        "faab_used": 89
+        "faab_used": 100
       },
       "starters": [
         {
@@ -130,6 +130,18 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "11579",
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO",
+          "status": "Active",
+          "injury_status": null,
+          "age": 23,
+          "years_exp": 2,
+          "search_rank": 190,
+          "depth_chart_position": "RB"
+        },
         {
           "player_id": "5872",
           "name": "Deebo Samuel Sr.",
@@ -737,6 +749,18 @@
       ],
       "bench": [
         {
+          "player_id": "12502",
+          "name": "Gunnar Helm",
+          "position": "TE",
+          "team": "TEN",
+          "status": "Active",
+          "injury_status": null,
+          "age": 24,
+          "years_exp": 1,
+          "search_rank": 153,
+          "depth_chart_position": "TE"
+        },
+        {
           "player_id": "13269",
           "name": "Fernando Mendoza",
           "position": "QB",
@@ -747,18 +771,6 @@
           "years_exp": 0,
           "search_rank": 108,
           "depth_chart_position": "QB"
-        },
-        {
-          "player_id": "13394",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "team": "JAX",
-          "status": "Active",
-          "injury_status": null,
-          "age": 23,
-          "years_exp": 0,
-          "search_rank": 656,
-          "depth_chart_position": "SWR"
         },
         {
           "player_id": "13414",
@@ -1624,7 +1636,7 @@
         "wins": 14,
         "losses": 14,
         "ties": 0,
-        "faab_used": 50
+        "faab_used": 51
       },
       "starters": [
         {
@@ -1724,10 +1736,10 @@
           "depth_chart_position": "K"
         },
         {
-          "player_id": "PIT",
-          "name": "Pittsburgh Steelers",
-          "position": "DEF",
-          "team": "PIT",
+          "player_id": "0",
+          "name": "Unknown (0)",
+          "position": null,
+          "team": null,
           "status": null,
           "injury_status": null,
           "age": null,
@@ -1784,6 +1796,18 @@
           "years_exp": 4,
           "search_rank": 89,
           "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "LAC",
+          "name": "Los Angeles Chargers",
+          "position": "DEF",
+          "team": "LAC",
+          "status": null,
+          "injury_status": null,
+          "age": null,
+          "years_exp": null,
+          "search_rank": null,
+          "depth_chart_position": null
         }
       ],
       "reserve": [
@@ -1822,7 +1846,7 @@
         "wins": 20,
         "losses": 8,
         "ties": 0,
-        "faab_used": 99
+        "faab_used": 100
       },
       "starters": [
         {
@@ -1936,18 +1960,6 @@
       ],
       "bench": [
         {
-          "player_id": "13317",
-          "name": "Ted Hurst III",
-          "position": "WR",
-          "team": "TB",
-          "status": "Active",
-          "injury_status": null,
-          "age": 22,
-          "years_exp": 0,
-          "search_rank": 196,
-          "depth_chart_position": "RWR"
-        },
-        {
           "player_id": "13337",
           "name": "Emmett Johnson",
           "position": "RB",
@@ -1970,6 +1982,18 @@
           "years_exp": 7,
           "search_rank": 128,
           "depth_chart_position": "TE"
+        },
+        {
+          "player_id": "8154",
+          "name": "Brian Robinson Jr.",
+          "position": "RB",
+          "team": "ATL",
+          "status": "Active",
+          "injury_status": null,
+          "age": 27,
+          "years_exp": 4,
+          "search_rank": 80,
+          "depth_chart_position": "RB"
         },
         {
           "player_id": "8155",
@@ -2662,7 +2686,7 @@
         "wins": 15,
         "losses": 12,
         "ties": 1,
-        "faab_used": 87
+        "faab_used": 97
       },
       "starters": [
         {
@@ -2776,18 +2800,6 @@
       ],
       "bench": [
         {
-          "player_id": "11566",
-          "name": "Jayden Daniels",
-          "position": "QB",
-          "team": "WAS",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "age": 26,
-          "years_exp": 2,
-          "search_rank": 20,
-          "depth_chart_position": "QB"
-        },
-        {
           "player_id": "12474",
           "name": "Woody Marks",
           "position": "RB",
@@ -2798,6 +2810,18 @@
           "years_exp": 1,
           "search_rank": 105,
           "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "12499",
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "team": "TEN",
+          "status": "Active",
+          "injury_status": null,
+          "age": 23,
+          "years_exp": 1,
+          "search_rank": 185,
+          "depth_chart_position": "LWR"
         },
         {
           "player_id": "12534",
@@ -2824,10 +2848,10 @@
           "depth_chart_position": "SWR"
         },
         {
-          "player_id": "LAR",
-          "name": "Los Angeles Rams",
+          "player_id": "NO",
+          "name": "New Orleans Saints",
           "position": "DEF",
-          "team": "LAR",
+          "team": "NO",
           "status": null,
           "injury_status": null,
           "age": null,

@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-23T03:36:14.753983+00:00",
+  "snapshot_generated_at": "2026-12-23T11:18:35.680146+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -16919,6 +16919,294 @@
       ]
     },
     {
+      "transaction_id": "1441310871019065353",
+      "week": 15,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797997799214,
+      "faab": 1,
+      "adds": [
+        {
+          "player": {
+            "player_id": "LAC",
+            "name": "Los Angeles Chargers",
+            "position": "DEF",
+            "team": "LAC",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "destination": {
+            "roster_id": 9,
+            "owner_user_id": "1263686208978944001",
+            "username": "kevkazoo",
+            "team_name": "Nacua Matata"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "PIT",
+            "name": "Pittsburgh Steelers",
+            "position": "DEF",
+            "team": "PIT",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "source": {
+            "roster_id": 9,
+            "owner_user_id": "1263686208978944001",
+            "username": "kevkazoo",
+            "team_name": "Nacua Matata"
+          }
+        }
+      ],
+      "roster_ids": [
+        9
+      ]
+    },
+    {
+      "transaction_id": "1441305069067702272",
+      "week": 15,
+      "type": "waiver",
+      "status": "failed",
+      "created": 1797996415921,
+      "faab": 2,
+      "adds": [
+        {
+          "player": {
+            "player_id": "LAC",
+            "name": "Los Angeles Chargers",
+            "position": "DEF",
+            "team": "LAC",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "destination": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "drops": [],
+      "roster_ids": [
+        14
+      ]
+    },
+    {
+      "transaction_id": "1441304557173874688",
+      "week": 15,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797996293876,
+      "faab": 5,
+      "adds": [
+        {
+          "player": {
+            "player_id": "12499",
+            "name": "Elic Ayomanor",
+            "position": "WR",
+            "team": "TEN",
+            "status": "Active",
+            "injury_status": null,
+            "age": 23,
+            "years_exp": 1,
+            "search_rank": 185,
+            "depth_chart_position": "LWR"
+          },
+          "destination": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "11566",
+            "name": "Jayden Daniels",
+            "position": "QB",
+            "team": "WAS",
+            "status": "Active",
+            "injury_status": "Questionable",
+            "age": 26,
+            "years_exp": 2,
+            "search_rank": 20,
+            "depth_chart_position": "QB"
+          },
+          "source": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "roster_ids": [
+        14
+      ]
+    },
+    {
+      "transaction_id": "1441304487586201600",
+      "week": 15,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797996277284,
+      "faab": 5,
+      "adds": [
+        {
+          "player": {
+            "player_id": "NO",
+            "name": "New Orleans Saints",
+            "position": "DEF",
+            "team": "NO",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "destination": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "LAR",
+            "name": "Los Angeles Rams",
+            "position": "DEF",
+            "team": "LAR",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "source": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "roster_ids": [
+        14
+      ]
+    },
+    {
+      "transaction_id": "1441274076055228416",
+      "week": 15,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797989026611,
+      "faab": 11,
+      "adds": [
+        {
+          "player": {
+            "player_id": "11579",
+            "name": "Audric Estime",
+            "position": "RB",
+            "team": "NO",
+            "status": "Active",
+            "injury_status": null,
+            "age": 23,
+            "years_exp": 2,
+            "search_rank": 190,
+            "depth_chart_position": "RB"
+          },
+          "destination": {
+            "roster_id": 1,
+            "owner_user_id": "1263601129552355328",
+            "username": "nathan697",
+            "team_name": "Egbuka, I hardly know ya"
+          }
+        }
+      ],
+      "drops": [],
+      "roster_ids": [
+        1
+      ]
+    },
+    {
+      "transaction_id": "1441110553622773760",
+      "week": 15,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797950039825,
+      "faab": 1,
+      "adds": [
+        {
+          "player": {
+            "player_id": "8154",
+            "name": "Brian Robinson Jr.",
+            "position": "RB",
+            "team": "ATL",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 4,
+            "search_rank": 80,
+            "depth_chart_position": "RB"
+          },
+          "destination": {
+            "roster_id": 10,
+            "owner_user_id": "1263230668070977536",
+            "username": "lionelesteban",
+            "team_name": "Kittle El Cero Miedo"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "13317",
+            "name": "Ted Hurst III",
+            "position": "WR",
+            "team": "TB",
+            "status": "Active",
+            "injury_status": null,
+            "age": 22,
+            "years_exp": 0,
+            "search_rank": 196,
+            "depth_chart_position": "RWR"
+          },
+          "source": {
+            "roster_id": 10,
+            "owner_user_id": "1263230668070977536",
+            "username": "lionelesteban",
+            "team_name": "Kittle El Cero Miedo"
+          }
+        }
+      ],
+      "roster_ids": [
+        10
+      ]
+    },
+    {
       "transaction_id": "1440437050556833792",
       "week": 15,
       "type": "free_agent",
@@ -17657,6 +17945,61 @@
       ],
       "roster_ids": [
         14
+      ]
+    },
+    {
+      "transaction_id": "1441391918389956608",
+      "week": 16,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798017122412,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "12502",
+            "name": "Gunnar Helm",
+            "position": "TE",
+            "team": "TEN",
+            "status": "Active",
+            "injury_status": null,
+            "age": 24,
+            "years_exp": 1,
+            "search_rank": 153,
+            "depth_chart_position": "TE"
+          },
+          "destination": {
+            "roster_id": 4,
+            "owner_user_id": "979940216863608832",
+            "username": "Naz514",
+            "team_name": "Maye-B not so lucky"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "13394",
+            "name": "Josh Cameron",
+            "position": "WR",
+            "team": "JAX",
+            "status": "Active",
+            "injury_status": null,
+            "age": 23,
+            "years_exp": 0,
+            "search_rank": 656,
+            "depth_chart_position": "SWR"
+          },
+          "source": {
+            "roster_id": 4,
+            "owner_user_id": "979940216863608832",
+            "username": "Naz514",
+            "team_name": "Maye-B not so lucky"
+          }
+        }
+      ],
+      "roster_ids": [
+        4
       ]
     }
   ]
