@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-23T18:06:30.851686+00:00",
+  "snapshot_generated_at": "2026-12-23T23:25:43.922731+00:00",
   "current_week": 16,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -2702,15 +2702,15 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "8150",
-          "name": "Kyren Williams",
+          "player_id": "12534",
+          "name": "Kyle Monangai",
           "position": "RB",
-          "team": "LAR",
+          "team": "CHI",
           "status": "Active",
           "injury_status": null,
-          "age": 26,
-          "years_exp": 4,
-          "search_rank": 13,
+          "age": 24,
+          "years_exp": 1,
+          "search_rank": 61,
           "depth_chart_position": "RB"
         },
         {
@@ -2726,16 +2726,16 @@
           "depth_chart_position": "LWR"
         },
         {
-          "player_id": "11635",
-          "name": "Ladd McConkey",
+          "player_id": "12519",
+          "name": "Luther Burden III",
           "position": "WR",
-          "team": "LAC",
+          "team": "CHI",
           "status": "Active",
           "injury_status": null,
-          "age": 25,
-          "years_exp": 2,
-          "search_rank": 35,
-          "depth_chart_position": "SWR"
+          "age": 23,
+          "years_exp": 1,
+          "search_rank": 40,
+          "depth_chart_position": "RWR"
         },
         {
           "player_id": "12518",
@@ -2750,16 +2750,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "12519",
-          "name": "Luther Burden III",
+          "player_id": "11635",
+          "name": "Ladd McConkey",
           "position": "WR",
-          "team": "CHI",
+          "team": "LAC",
           "status": "Active",
           "injury_status": null,
-          "age": 23,
-          "years_exp": 1,
-          "search_rank": 40,
-          "depth_chart_position": "RWR"
+          "age": 25,
+          "years_exp": 2,
+          "search_rank": 35,
+          "depth_chart_position": "SWR"
         },
         {
           "player_id": "5119",
@@ -2774,10 +2774,10 @@
           "depth_chart_position": "K"
         },
         {
-          "player_id": "KC",
-          "name": "Kansas City Chiefs",
+          "player_id": "NO",
+          "name": "New Orleans Saints",
           "position": "DEF",
-          "team": "KC",
+          "team": "NO",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -2812,18 +2812,6 @@
           "depth_chart_position": "LWR"
         },
         {
-          "player_id": "12534",
-          "name": "Kyle Monangai",
-          "position": "RB",
-          "team": "CHI",
-          "status": "Active",
-          "injury_status": null,
-          "age": 24,
-          "years_exp": 1,
-          "search_rank": 61,
-          "depth_chart_position": "RB"
-        },
-        {
           "player_id": "13276",
           "name": "Omar Cooper Jr.",
           "position": "WR",
@@ -2836,10 +2824,22 @@
           "depth_chart_position": "SWR"
         },
         {
-          "player_id": "NO",
-          "name": "New Orleans Saints",
+          "player_id": "8150",
+          "name": "Kyren Williams",
+          "position": "RB",
+          "team": "LAR",
+          "status": "Active",
+          "injury_status": null,
+          "age": 26,
+          "years_exp": 4,
+          "search_rank": 13,
+          "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "KC",
+          "name": "Kansas City Chiefs",
           "position": "DEF",
-          "team": "NO",
+          "team": "KC",
           "status": null,
           "injury_status": null,
           "age": null,

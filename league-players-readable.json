@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-23T18:06:30.851686+00:00",
+  "snapshot_generated_at": "2026-12-23T23:25:43.922731+00:00",
   "players": [
     {
       "player_id": "9509",
@@ -663,7 +663,7 @@
       "owner_user_id": "1263695631499665408",
       "username": "jeredoliver",
       "team_name": "JSN Bourne",
-      "location": "starter",
+      "location": "bench",
       "draft": {
         "draft_id": "1313649397531148288",
         "season": "2026",
@@ -2601,7 +2601,7 @@
       "owner_user_id": "1263695631499665408",
       "username": "jeredoliver",
       "team_name": "JSN Bourne",
-      "location": "bench",
+      "location": "starter",
       "draft": {
         "draft_id": "1313649397531148288",
         "season": "2026",
@@ -22715,7 +22715,7 @@
       "owner_user_id": "1263695631499665408",
       "username": "jeredoliver",
       "team_name": "JSN Bourne",
-      "location": "bench",
+      "location": "starter",
       "draft": null,
       "keeper": {
         "eligible_next_season": true,
@@ -23057,7 +23057,7 @@
       "owner_user_id": "1263695631499665408",
       "username": "jeredoliver",
       "team_name": "JSN Bourne",
-      "location": "starter",
+      "location": "bench",
       "draft": null,
       "keeper": {
         "eligible_next_season": true,
