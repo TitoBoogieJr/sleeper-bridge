@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-22T23:28:23.606658+00:00",
+  "snapshot_generated_at": "2026-12-23T03:36:14.753983+00:00",
   "keeper_rules": {
     "minimum_draft_round": 3,
     "undrafted_cost_round": 14,
@@ -2434,7 +2434,7 @@
           "name": "Mike Evans",
           "position": "WR",
           "nfl_team": "SF",
-          "location": "starter",
+          "location": "reserve",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2457,7 +2457,7 @@
           "name": "Rico Dowdle",
           "position": "RB",
           "nfl_team": "PIT",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2503,7 +2503,7 @@
           "name": "Zach Charbonnet",
           "position": "RB",
           "nfl_team": "SEA",
-          "location": "starter",
+          "location": "reserve",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2526,7 +2526,7 @@
           "name": "Tyrone Tracy Jr.",
           "position": "RB",
           "nfl_team": "NYG",
-          "location": "reserve",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2598,7 +2598,7 @@
           "name": "Zonovan Knight",
           "position": "RB",
           "nfl_team": "ARI",
-          "location": "reserve",
+          "location": "bench",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -2611,7 +2611,7 @@
           "name": "Treylon Burks",
           "position": "WR",
           "nfl_team": "WAS",
-          "location": "bench",
+          "location": "reserve",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -2624,7 +2624,7 @@
           "name": "Baltimore Ravens",
           "position": "DEF",
           "nfl_team": "BAL",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2647,7 +2647,7 @@
           "name": "Green Bay Packers",
           "position": "DEF",
           "nfl_team": "GB",
-          "location": "starter",
+          "location": "bench",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,

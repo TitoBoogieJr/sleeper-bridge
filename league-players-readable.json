@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-22T23:28:23.606658+00:00",
+  "snapshot_generated_at": "2026-12-23T03:36:14.753983+00:00",
   "players": [
     {
       "player_id": "9509",
@@ -2533,7 +2533,7 @@
       "owner_user_id": "1263601129552355328",
       "username": "nathan697",
       "team_name": "Egbuka, I hardly know ya",
-      "location": "starter",
+      "location": "reserve",
       "draft": {
         "draft_id": "1313649397531148288",
         "season": "2026",
@@ -2873,7 +2873,7 @@
       "owner_user_id": "1263601129552355328",
       "username": "nathan697",
       "team_name": "Egbuka, I hardly know ya",
-      "location": "bench",
+      "location": "starter",
       "draft": {
         "draft_id": "1313649397531148288",
         "season": "2026",
@@ -4247,7 +4247,7 @@
       "owner_user_id": "1263601129552355328",
       "username": "nathan697",
       "team_name": "Egbuka, I hardly know ya",
-      "location": "starter",
+      "location": "reserve",
       "draft": {
         "draft_id": "1313649397531148288",
         "season": "2026",
@@ -4625,7 +4625,7 @@
       "owner_user_id": "1263601129552355328",
       "username": "nathan697",
       "team_name": "Egbuka, I hardly know ya",
-      "location": "reserve",
+      "location": "starter",
       "draft": {
         "draft_id": "1313649397531148288",
         "season": "2026",
@@ -18305,7 +18305,7 @@
       "owner_user_id": "1263601129552355328",
       "username": "nathan697",
       "team_name": "Egbuka, I hardly know ya",
-      "location": "reserve",
+      "location": "bench",
       "draft": null,
       "keeper": {
         "eligible_next_season": true,
@@ -19169,7 +19169,7 @@
       "owner_user_id": "1263601129552355328",
       "username": "nathan697",
       "team_name": "Egbuka, I hardly know ya",
-      "location": "bench",
+      "location": "reserve",
       "draft": null,
       "keeper": {
         "eligible_next_season": true,
@@ -22189,7 +22189,7 @@
       "owner_user_id": "1263601129552355328",
       "username": "nathan697",
       "team_name": "Egbuka, I hardly know ya",
-      "location": "bench",
+      "location": "starter",
       "draft": {
         "draft_id": "1313649397531148288",
         "season": "2026",
@@ -22691,7 +22691,7 @@
       "owner_user_id": "1263601129552355328",
       "username": "nathan697",
       "team_name": "Egbuka, I hardly know ya",
-      "location": "starter",
+      "location": "bench",
       "draft": null,
       "keeper": {
         "eligible_next_season": true,
