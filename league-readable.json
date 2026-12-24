@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-23T23:25:43.922731+00:00",
+  "snapshot_generated_at": "2026-12-24T03:38:17.892682+00:00",
   "current_week": 16,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -1712,16 +1712,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "team": "SEA",
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "team": "LAR",
           "status": "Active",
           "injury_status": null,
-          "age": 27,
-          "years_exp": 3,
-          "search_rank": 161,
-          "depth_chart_position": "RB"
+          "age": 24,
+          "years_exp": 1,
+          "search_rank": 678,
+          "depth_chart_position": "SWR"
         },
         {
           "player_id": "12185",
@@ -1750,15 +1750,15 @@
       ],
       "bench": [
         {
-          "player_id": "11729",
-          "name": "Sione Vaki",
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
           "position": "RB",
-          "team": "DET",
+          "team": "SEA",
           "status": "Active",
           "injury_status": null,
-          "age": 25,
-          "years_exp": 2,
-          "search_rank": 527,
+          "age": 27,
+          "years_exp": 3,
+          "search_rank": 161,
           "depth_chart_position": "RB"
         },
         {
@@ -1772,18 +1772,6 @@
           "years_exp": 1,
           "search_rank": 227,
           "depth_chart_position": "QB"
-        },
-        {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "team": "LAR",
-          "status": "Active",
-          "injury_status": null,
-          "age": 24,
-          "years_exp": 1,
-          "search_rank": 678,
-          "depth_chart_position": "SWR"
         },
         {
           "player_id": "13294",
@@ -1807,6 +1795,18 @@
           "age": 26,
           "years_exp": 4,
           "search_rank": 89,
+          "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "9225",
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI",
+          "status": "Active",
+          "injury_status": null,
+          "age": 24,
+          "years_exp": 3,
+          "search_rank": 147,
           "depth_chart_position": "RB"
         }
       ],

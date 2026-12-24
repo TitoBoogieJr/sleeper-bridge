@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-23T23:25:43.922731+00:00",
+  "snapshot_generated_at": "2026-12-24T03:38:17.892682+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -17945,6 +17945,61 @@
       ],
       "roster_ids": [
         14
+      ]
+    },
+    {
+      "transaction_id": "1441627477976838144",
+      "week": 16,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798073284194,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "9225",
+            "name": "Tank Bigsby",
+            "position": "RB",
+            "team": "PHI",
+            "status": "Active",
+            "injury_status": null,
+            "age": 24,
+            "years_exp": 3,
+            "search_rank": 147,
+            "depth_chart_position": "RB"
+          },
+          "destination": {
+            "roster_id": 9,
+            "owner_user_id": "1263686208978944001",
+            "username": "kevkazoo",
+            "team_name": "Nacua Matata"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "11729",
+            "name": "Sione Vaki",
+            "position": "RB",
+            "team": "DET",
+            "status": "Active",
+            "injury_status": null,
+            "age": 25,
+            "years_exp": 2,
+            "search_rank": 527,
+            "depth_chart_position": "RB"
+          },
+          "source": {
+            "roster_id": 9,
+            "owner_user_id": "1263686208978944001",
+            "username": "kevkazoo",
+            "team_name": "Nacua Matata"
+          }
+        }
+      ],
+      "roster_ids": [
+        9
       ]
     },
     {
