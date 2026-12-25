@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-25T17:20:14.145113+00:00",
+  "snapshot_generated_at": "2026-12-25T22:06:35.015238+00:00",
   "keeper_rules": {
     "minimum_draft_round": 3,
     "undrafted_cost_round": 14,
@@ -713,7 +713,7 @@
           "name": "RJ Harvey",
           "position": "RB",
           "nfl_team": "DEN",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -900,7 +900,7 @@
           "name": "Samaje Perine",
           "position": "RB",
           "nfl_team": "CIN",
-          "location": "bench",
+          "location": "starter",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -1854,7 +1854,7 @@
           "name": "Drake London",
           "position": "WR",
           "nfl_team": "ATL",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2028,7 +2028,7 @@
           "name": "Caleb Douglas",
           "position": "WR",
           "nfl_team": "MIA",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -3735,7 +3735,7 @@
           "name": "Carnell Tate",
           "position": "WR",
           "nfl_team": "TEN",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -3781,7 +3781,7 @@
           "name": "Jordyn Tyson",
           "position": "WR",
           "nfl_team": "NO",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",

@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-25T17:20:14.145113+00:00",
+  "snapshot_generated_at": "2026-12-25T22:06:35.015238+00:00",
   "current_week": 16,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -315,15 +315,15 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "12489",
-          "name": "RJ Harvey",
+          "player_id": "4147",
+          "name": "Samaje Perine",
           "position": "RB",
-          "team": "DEN",
+          "team": "CIN",
           "status": "Active",
           "injury_status": null,
-          "age": 25,
-          "years_exp": 1,
-          "search_rank": 56,
+          "age": 31,
+          "years_exp": 9,
+          "search_rank": 456,
           "depth_chart_position": "RB"
         },
         {
@@ -353,6 +353,18 @@
       ],
       "bench": [
         {
+          "player_id": "12489",
+          "name": "RJ Harvey",
+          "position": "RB",
+          "team": "DEN",
+          "status": "Active",
+          "injury_status": null,
+          "age": 25,
+          "years_exp": 1,
+          "search_rank": 56,
+          "depth_chart_position": "RB"
+        },
+        {
           "player_id": "4037",
           "name": "Chris Godwin Jr.",
           "position": "WR",
@@ -363,18 +375,6 @@
           "years_exp": 9,
           "search_rank": 88,
           "depth_chart_position": "SWR"
-        },
-        {
-          "player_id": "4147",
-          "name": "Samaje Perine",
-          "position": "RB",
-          "team": "CIN",
-          "status": "Active",
-          "injury_status": null,
-          "age": 31,
-          "years_exp": 9,
-          "search_rank": 456,
-          "depth_chart_position": "RB"
         },
         {
           "player_id": "7002",
@@ -513,15 +513,15 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "13279",
-          "name": "Carnell Tate",
+          "player_id": "13281",
+          "name": "Jordyn Tyson",
           "position": "WR",
-          "team": "TEN",
+          "team": "NO",
           "status": "Active",
-          "injury_status": "Questionable",
-          "age": 21,
+          "injury_status": null,
+          "age": 22,
           "years_exp": 0,
-          "search_rank": 61,
+          "search_rank": 62,
           "depth_chart_position": "RWR"
         },
         {
@@ -587,15 +587,15 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "13281",
-          "name": "Jordyn Tyson",
+          "player_id": "13279",
+          "name": "Carnell Tate",
           "position": "WR",
-          "team": "NO",
+          "team": "TEN",
           "status": "Active",
-          "injury_status": null,
-          "age": 22,
+          "injury_status": "Questionable",
+          "age": 21,
           "years_exp": 0,
-          "search_rank": 62,
+          "search_rank": 61,
           "depth_chart_position": "RWR"
         },
         {
@@ -1329,16 +1329,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "8112",
-          "name": "Drake London",
+          "player_id": "13296",
+          "name": "Caleb Douglas",
           "position": "WR",
-          "team": "ATL",
+          "team": "MIA",
           "status": "Active",
-          "injury_status": "Questionable",
-          "age": 25,
-          "years_exp": 4,
-          "search_rank": 19,
-          "depth_chart_position": "LWR"
+          "injury_status": null,
+          "age": 23,
+          "years_exp": 0,
+          "search_rank": 199,
+          "depth_chart_position": "RWR"
         },
         {
           "player_id": "3678",
@@ -1379,18 +1379,6 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "13296",
-          "name": "Caleb Douglas",
-          "position": "WR",
-          "team": "MIA",
-          "status": "Active",
-          "injury_status": null,
-          "age": 23,
-          "years_exp": 0,
-          "search_rank": 199,
-          "depth_chart_position": "RWR"
-        },
-        {
           "player_id": "2449",
           "name": "Stefon Diggs",
           "position": "WR",
@@ -1425,6 +1413,18 @@
           "years_exp": 7,
           "search_rank": 220,
           "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "8112",
+          "name": "Drake London",
+          "position": "WR",
+          "team": "ATL",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "age": 25,
+          "years_exp": 4,
+          "search_rank": 19,
+          "depth_chart_position": "LWR"
         }
       ],
       "reserve": []
