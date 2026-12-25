@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-24T22:39:37.238121+00:00",
+  "snapshot_generated_at": "2026-12-25T02:56:54.618984+00:00",
   "current_week": 16,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -885,15 +885,15 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "4866",
-          "name": "Saquon Barkley",
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
           "position": "RB",
-          "team": "PHI",
-          "status": "Inactive",
-          "injury_status": "IR",
-          "age": 29,
-          "years_exp": 8,
-          "search_rank": 10,
+          "team": "JAX",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "age": 23,
+          "years_exp": 1,
+          "search_rank": 44,
           "depth_chart_position": "RB"
         },
         {
@@ -933,16 +933,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "team": "JAX",
+          "player_id": "7526",
+          "name": "Jaylen Waddle",
+          "position": "WR",
+          "team": "DEN",
           "status": "Active",
-          "injury_status": "Questionable",
-          "age": 23,
-          "years_exp": 1,
-          "search_rank": 44,
-          "depth_chart_position": "RB"
+          "injury_status": null,
+          "age": 28,
+          "years_exp": 5,
+          "search_rank": 42,
+          "depth_chart_position": "RWR"
         },
         {
           "player_id": "7042",
@@ -1019,16 +1019,16 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "7526",
-          "name": "Jaylen Waddle",
-          "position": "WR",
-          "team": "DEN",
-          "status": "Active",
-          "injury_status": null,
-          "age": 28,
-          "years_exp": 5,
-          "search_rank": 42,
-          "depth_chart_position": "RWR"
+          "player_id": "4866",
+          "name": "Saquon Barkley",
+          "position": "RB",
+          "team": "PHI",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "age": 29,
+          "years_exp": 8,
+          "search_rank": 10,
+          "depth_chart_position": "RB"
         }
       ],
       "reserve": [
@@ -2120,15 +2120,15 @@
           "depth_chart_position": "LWR"
         },
         {
-          "player_id": "13968",
-          "name": "Drew Stevens",
+          "player_id": "2747",
+          "name": "Jason Myers",
           "position": "K",
-          "team": "WAS",
-          "status": "Inactive",
-          "injury_status": "IR",
-          "age": 23,
-          "years_exp": 0,
-          "search_rank": 630,
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": null,
+          "age": 35,
+          "years_exp": 11,
+          "search_rank": 124,
           "depth_chart_position": "K"
         },
         {
@@ -2158,16 +2158,16 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "2747",
-          "name": "Jason Myers",
-          "position": "K",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null,
-          "age": 35,
-          "years_exp": 11,
-          "search_rank": 124,
-          "depth_chart_position": "K"
+          "player_id": "13287",
+          "name": "Jeremiyah Love",
+          "position": "RB",
+          "team": "ARI",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "age": 21,
+          "years_exp": 0,
+          "search_rank": 15,
+          "depth_chart_position": "RB"
         },
         {
           "player_id": "5947",
@@ -2208,16 +2208,16 @@
       ],
       "reserve": [
         {
-          "player_id": "13287",
-          "name": "Jeremiyah Love",
-          "position": "RB",
-          "team": "ARI",
+          "player_id": "13968",
+          "name": "Drew Stevens",
+          "position": "K",
+          "team": "WAS",
           "status": "Inactive",
           "injury_status": "IR",
-          "age": 21,
+          "age": 23,
           "years_exp": 0,
-          "search_rank": 15,
-          "depth_chart_position": "RB"
+          "search_rank": 630,
+          "depth_chart_position": "K"
         },
         {
           "player_id": "7567",
