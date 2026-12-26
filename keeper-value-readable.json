@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-26T16:09:23.091401+00:00",
+  "snapshot_generated_at": "2026-12-26T20:17:38.111971+00:00",
   "keeper_rules": {
     "minimum_draft_round": 3,
     "undrafted_cost_round": 14,
@@ -3428,29 +3428,6 @@
           }
         },
         {
-          "player_id": "4892",
-          "name": "Baker Mayfield",
-          "position": "QB",
-          "nfl_team": "TB",
-          "location": "starter",
-          "draft": {
-            "draft_id": "1313649397531148288",
-            "season": "2026",
-            "round": 13,
-            "pick_no": 171,
-            "original_roster_id": 11,
-            "original_owner_user_id": "1263707560905543680",
-            "original_username": "Ryan3041",
-            "original_team_name": "Ryan3041",
-            "is_keeper": false
-          },
-          "keeper": {
-            "eligible_next_season": true,
-            "cost_round": 13,
-            "reason": "Drafted in Round 13"
-          }
-        },
-        {
           "player_id": "8408",
           "name": "Jordan Mason",
           "position": "RB",
@@ -3478,7 +3455,7 @@
           "name": "Fernando Mendoza",
           "position": "QB",
           "nfl_team": "LV",
-          "location": "bench",
+          "location": "starter",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -3533,24 +3510,11 @@
           }
         },
         {
-          "player_id": "8210",
-          "name": "Chig Okonkwo",
-          "position": "TE",
-          "nfl_team": "WAS",
-          "location": "starter",
-          "draft": null,
-          "keeper": {
-            "eligible_next_season": true,
-            "cost_round": 14,
-            "reason": "Undrafted player; keeper cost is Round 14"
-          }
-        },
-        {
           "player_id": "12502",
           "name": "Gunnar Helm",
           "position": "TE",
           "nfl_team": "TEN",
-          "location": "bench",
+          "location": "starter",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -3582,11 +3546,37 @@
           }
         },
         {
+          "player_id": "12491",
+          "name": "Corey Kiner",
+          "position": "RB",
+          "nfl_team": "NE",
+          "location": "bench",
+          "draft": null,
+          "keeper": {
+            "eligible_next_season": true,
+            "cost_round": 14,
+            "reason": "Undrafted player; keeper cost is Round 14"
+          }
+        },
+        {
           "player_id": "13670",
           "name": "Harrison Wallace III",
           "position": "WR",
           "nfl_team": "ARI",
           "location": "starter",
+          "draft": null,
+          "keeper": {
+            "eligible_next_season": true,
+            "cost_round": 14,
+            "reason": "Undrafted player; keeper cost is Round 14"
+          }
+        },
+        {
+          "player_id": "12634",
+          "name": "Jordan Watkins",
+          "position": "WR",
+          "nfl_team": "SF",
+          "location": "bench",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -3666,7 +3656,7 @@
           "name": "Chase Brown",
           "position": "RB",
           "nfl_team": "CIN",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -3849,11 +3839,11 @@
           }
         },
         {
-          "player_id": "13285",
-          "name": "Malachi Fields",
-          "position": "WR",
-          "nfl_team": "NYG",
-          "location": "bench",
+          "player_id": "13424",
+          "name": "Seth McGowan",
+          "position": "RB",
+          "nfl_team": "IND",
+          "location": "starter",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,

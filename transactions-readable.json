@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-26T16:09:23.091401+00:00",
+  "snapshot_generated_at": "2026-12-26T20:17:38.111971+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -500,7 +500,7 @@
             "position": "TE",
             "team": "LV",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 3,
             "search_rank": 418,
@@ -1417,7 +1417,7 @@
             "position": "TE",
             "team": "LV",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 3,
             "search_rank": 418,
@@ -2120,7 +2120,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -2175,7 +2175,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 23,
             "years_exp": 2,
             "search_rank": 174,
@@ -2209,7 +2209,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -2298,7 +2298,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -2455,7 +2455,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -2799,7 +2799,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 23,
             "years_exp": 2,
             "search_rank": 174,
@@ -2832,7 +2832,7 @@
             "position": "TE",
             "team": "CAR",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Doubtful",
             "age": 34,
             "years_exp": 11,
             "search_rank": 355,
@@ -3646,7 +3646,7 @@
             "position": "WR",
             "team": "LAC",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 24,
             "years_exp": 1,
             "search_rank": 179,
@@ -4885,7 +4885,7 @@
             "position": "TE",
             "team": "CAR",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Doubtful",
             "age": 34,
             "years_exp": 11,
             "search_rank": 355,
@@ -5583,7 +5583,7 @@
             "position": "TE",
             "team": "LV",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 3,
             "search_rank": 418,
@@ -6219,7 +6219,7 @@
             "position": "WR",
             "team": "CLE",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 22,
             "years_exp": 0,
             "search_rank": 111,
@@ -6508,7 +6508,7 @@
             "position": "WR",
             "team": "CLE",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 22,
             "years_exp": 0,
             "search_rank": 111,
@@ -6542,7 +6542,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 23,
             "years_exp": 2,
             "search_rank": 174,
@@ -7343,7 +7343,7 @@
             "position": "WR",
             "team": "LAC",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 24,
             "years_exp": 1,
             "search_rank": 179,
@@ -10276,7 +10276,7 @@
             "position": "K",
             "team": "PIT",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 35,
             "years_exp": 12,
             "search_rank": 151,
@@ -10887,7 +10887,7 @@
             "position": "K",
             "team": "PIT",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 35,
             "years_exp": 12,
             "search_rank": 151,
@@ -11077,7 +11077,7 @@
             "position": "TE",
             "team": "LV",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 3,
             "search_rank": 418,
@@ -12065,7 +12065,7 @@
             "position": "TE",
             "team": "LV",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 3,
             "search_rank": 418,
@@ -12098,7 +12098,7 @@
             "position": "TE",
             "team": "CAR",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Doubtful",
             "age": 34,
             "years_exp": 11,
             "search_rank": 355,
@@ -12624,7 +12624,7 @@
             "position": "TE",
             "team": "CAR",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Doubtful",
             "age": 34,
             "years_exp": 11,
             "search_rank": 355,
@@ -12790,7 +12790,7 @@
             "position": "TE",
             "team": "CAR",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Doubtful",
             "age": 34,
             "years_exp": 11,
             "search_rank": 355,
@@ -14083,7 +14083,7 @@
             "position": "TE",
             "team": "LV",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 3,
             "search_rank": 418,
@@ -16399,7 +16399,7 @@
             "position": "TE",
             "team": "LV",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 3,
             "search_rank": 418,
@@ -16578,7 +16578,7 @@
             "position": "K",
             "team": "PIT",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 35,
             "years_exp": 12,
             "search_rank": 151,
@@ -17945,6 +17945,171 @@
       ],
       "roster_ids": [
         14
+      ]
+    },
+    {
+      "transaction_id": "1442643545784582144",
+      "week": 16,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798315533637,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "13424",
+            "name": "Seth McGowan",
+            "position": "RB",
+            "team": "IND",
+            "status": "Active",
+            "injury_status": null,
+            "age": 25,
+            "years_exp": 0,
+            "search_rank": 375,
+            "depth_chart_position": "RB"
+          },
+          "destination": {
+            "roster_id": 3,
+            "owner_user_id": "735686232146886656",
+            "username": "ONeal24",
+            "team_name": "Ashy Larry strikes again"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "13285",
+            "name": "Malachi Fields",
+            "position": "WR",
+            "team": "NYG",
+            "status": "Active",
+            "injury_status": null,
+            "age": 23,
+            "years_exp": 0,
+            "search_rank": 201,
+            "depth_chart_position": "RWR"
+          },
+          "source": {
+            "roster_id": 3,
+            "owner_user_id": "735686232146886656",
+            "username": "ONeal24",
+            "team_name": "Ashy Larry strikes again"
+          }
+        }
+      ],
+      "roster_ids": [
+        3
+      ]
+    },
+    {
+      "transaction_id": "1442596776321220608",
+      "week": 16,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798304382928,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "12491",
+            "name": "Corey Kiner",
+            "position": "RB",
+            "team": "NE",
+            "status": "Active",
+            "injury_status": null,
+            "age": 24,
+            "years_exp": 1,
+            "search_rank": 487,
+            "depth_chart_position": "RB"
+          },
+          "destination": {
+            "roster_id": 4,
+            "owner_user_id": "979940216863608832",
+            "username": "Naz514",
+            "team_name": "Maye-B not so lucky"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "4892",
+            "name": "Baker Mayfield",
+            "position": "QB",
+            "team": "TB",
+            "status": "Active",
+            "injury_status": null,
+            "age": 31,
+            "years_exp": 8,
+            "search_rank": 77,
+            "depth_chart_position": "QB"
+          },
+          "source": {
+            "roster_id": 4,
+            "owner_user_id": "979940216863608832",
+            "username": "Naz514",
+            "team_name": "Maye-B not so lucky"
+          }
+        }
+      ],
+      "roster_ids": [
+        4
+      ]
+    },
+    {
+      "transaction_id": "1442596672654815232",
+      "week": 16,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798304358213,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "12634",
+            "name": "Jordan Watkins",
+            "position": "WR",
+            "team": "SF",
+            "status": "Active",
+            "injury_status": null,
+            "age": 24,
+            "years_exp": 1,
+            "search_rank": 999,
+            "depth_chart_position": "RWR"
+          },
+          "destination": {
+            "roster_id": 4,
+            "owner_user_id": "979940216863608832",
+            "username": "Naz514",
+            "team_name": "Maye-B not so lucky"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "8210",
+            "name": "Chig Okonkwo",
+            "position": "TE",
+            "team": "WAS",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 4,
+            "search_rank": 137,
+            "depth_chart_position": "TE"
+          },
+          "source": {
+            "roster_id": 4,
+            "owner_user_id": "979940216863608832",
+            "username": "Naz514",
+            "team_name": "Maye-B not so lucky"
+          }
+        }
+      ],
+      "roster_ids": [
+        4
       ]
     },
     {
