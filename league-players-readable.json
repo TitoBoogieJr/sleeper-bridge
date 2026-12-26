@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-25T22:06:35.015238+00:00",
+  "snapshot_generated_at": "2026-12-26T02:33:30.903413+00:00",
   "players": [
     {
       "player_id": "9509",
@@ -17,7 +17,7 @@
       "owner_user_id": "1263230668070977536",
       "username": "lionelesteban",
       "team_name": "Kittle El Cero Miedo",
-      "location": "starter",
+      "location": "bench",
       "draft": {
         "draft_id": "1313649397531148288",
         "season": "2026",
@@ -3383,7 +3383,7 @@
       "owner_user_id": "1263230668070977536",
       "username": "lionelesteban",
       "team_name": "Kittle El Cero Miedo",
-      "location": "bench",
+      "location": "starter",
       "draft": {
         "draft_id": "1313649397531148288",
         "season": "2026",

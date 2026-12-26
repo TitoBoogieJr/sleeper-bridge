@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-25T22:06:35.015238+00:00",
+  "snapshot_generated_at": "2026-12-26T02:33:30.903413+00:00",
   "current_week": 16,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -1850,15 +1850,15 @@
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "9509",
-          "name": "Bijan Robinson",
+          "player_id": "8154",
+          "name": "Brian Robinson Jr.",
           "position": "RB",
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
-          "age": 24,
-          "years_exp": 3,
-          "search_rank": 1,
+          "injury_status": null,
+          "age": 27,
+          "years_exp": 4,
+          "search_rank": 80,
           "depth_chart_position": "RB"
         },
         {
@@ -1972,18 +1972,6 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "8154",
-          "name": "Brian Robinson Jr.",
-          "position": "RB",
-          "team": "ATL",
-          "status": "Active",
-          "injury_status": null,
-          "age": 27,
-          "years_exp": 4,
-          "search_rank": 80,
-          "depth_chart_position": "RB"
-        },
-        {
           "player_id": "8155",
           "name": "Breece Hall",
           "position": "RB",
@@ -1993,6 +1981,18 @@
           "age": 25,
           "years_exp": 4,
           "search_rank": 27,
+          "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "9509",
+          "name": "Bijan Robinson",
+          "position": "RB",
+          "team": "ATL",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "age": 24,
+          "years_exp": 3,
+          "search_rank": 1,
           "depth_chart_position": "RB"
         },
         {
