@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-27T11:59:35.208420+00:00",
+  "snapshot_generated_at": "2026-12-27T17:59:02.848526+00:00",
   "drafts": [
     {
       "created": 1767560932099,
@@ -363,7 +363,7 @@
         "position": "RB",
         "team": "CIN",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "age": 26,
         "years_exp": 3,
         "search_rank": 14,
@@ -1238,7 +1238,7 @@
         "position": "RB",
         "team": "NE",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "age": 28,
         "years_exp": 5,
         "search_rank": 58,
@@ -3338,7 +3338,7 @@
         "position": "WR",
         "team": "CAR",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "age": 25,
         "years_exp": 2,
         "search_rank": 132,
@@ -3614,7 +3614,7 @@
         "team": "SF",
         "status": "Active",
         "injury_status": null,
-        "age": 26,
+        "age": 27,
         "years_exp": 4,
         "search_rank": 56,
         "depth_chart_position": "QB"
@@ -4589,7 +4589,7 @@
         "team": "JAX",
         "status": "Active",
         "injury_status": null,
-        "age": 25,
+        "age": 26,
         "years_exp": 3,
         "search_rank": 104,
         "depth_chart_position": "TE"
@@ -4617,7 +4617,7 @@
         "age": 29,
         "years_exp": 7,
         "search_rank": 132,
-        "depth_chart_position": null
+        "depth_chart_position": "QB"
       },
       "round": 13,
       "pick_no": 182,
@@ -4763,7 +4763,7 @@
         "position": "K",
         "team": "PIT",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "age": 35,
         "years_exp": 12,
         "search_rank": 151,
