@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-27T17:59:02.848526+00:00",
+  "snapshot_generated_at": "2026-12-27T22:06:09.205076+00:00",
   "keeper_rules": {
     "minimum_draft_round": 3,
     "undrafted_cost_round": 14,
@@ -2252,6 +2252,29 @@
           }
         },
         {
+          "player_id": "6806",
+          "name": "J.K. Dobbins",
+          "position": "RB",
+          "nfl_team": "JAX",
+          "location": "bench",
+          "draft": {
+            "draft_id": "1313649397531148288",
+            "season": "2026",
+            "round": 6,
+            "pick_no": 73,
+            "original_roster_id": 3,
+            "original_owner_user_id": "735686232146886656",
+            "original_username": "ONeal24",
+            "original_team_name": "Ashy Larry strikes again",
+            "is_keeper": false
+          },
+          "keeper": {
+            "eligible_next_season": true,
+            "cost_round": 6,
+            "reason": "Drafted in Round 6"
+          }
+        },
+        {
           "player_id": "12474",
           "name": "Woody Marks",
           "position": "RB",
@@ -2332,19 +2355,6 @@
           "position": "DEF",
           "nfl_team": "NO",
           "location": "starter",
-          "draft": null,
-          "keeper": {
-            "eligible_next_season": true,
-            "cost_round": 14,
-            "reason": "Undrafted player; keeper cost is Round 14"
-          }
-        },
-        {
-          "player_id": "KC",
-          "name": "Kansas City Chiefs",
-          "position": "DEF",
-          "nfl_team": "KC",
-          "location": "bench",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,

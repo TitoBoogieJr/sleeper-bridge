@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-27T17:59:02.848526+00:00",
+  "snapshot_generated_at": "2026-12-27T22:06:09.205076+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -17934,6 +17934,61 @@
             "years_exp": 0,
             "search_rank": 156,
             "depth_chart_position": "LWR"
+          },
+          "source": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "roster_ids": [
+        14
+      ]
+    },
+    {
+      "transaction_id": "1442985744112025600",
+      "week": 16,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798397120076,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "6806",
+            "name": "J.K. Dobbins",
+            "position": "RB",
+            "team": "JAX",
+            "status": "Active",
+            "injury_status": null,
+            "age": 28,
+            "years_exp": 6,
+            "search_rank": 68,
+            "depth_chart_position": "RB"
+          },
+          "destination": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "KC",
+            "name": "Kansas City Chiefs",
+            "position": "DEF",
+            "team": "KC",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
           },
           "source": {
             "roster_id": 14,
