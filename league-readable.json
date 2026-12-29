@@ -1,6 +1,6 @@
 {
-  "snapshot_generated_at": "2026-12-29T03:56:05.388967+00:00",
-  "current_week": 16,
+  "snapshot_generated_at": "2026-12-29T12:15:59.487944+00:00",
+  "current_week": 17,
   "league": {
     "name": "North Winnipeg Fantasy Football",
     "season": "2026",
@@ -2380,18 +2380,6 @@
           "depth_chart_position": "SWR"
         },
         {
-          "player_id": "2505",
-          "name": "Darren Waller",
-          "position": "TE",
-          "team": "CAR",
-          "status": "Active",
-          "injury_status": "Out",
-          "age": 34,
-          "years_exp": 11,
-          "search_rank": 355,
-          "depth_chart_position": "TE"
-        },
-        {
           "player_id": "4943",
           "name": "Sam Darnold",
           "position": "QB",
@@ -2428,6 +2416,18 @@
           "years_exp": 3,
           "search_rank": 99,
           "depth_chart_position": null
+        },
+        {
+          "player_id": "2505",
+          "name": "Darren Waller",
+          "position": "TE",
+          "team": "CAR",
+          "status": "Active",
+          "injury_status": "Out",
+          "age": 34,
+          "years_exp": 11,
+          "search_rank": 355,
+          "depth_chart_position": "TE"
         },
         {
           "player_id": "5892",
@@ -2702,16 +2702,16 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "12534",
-          "name": "Kyle Monangai",
-          "position": "RB",
-          "team": "CHI",
-          "status": "Active",
-          "injury_status": "Out",
-          "age": 24,
-          "years_exp": 1,
-          "search_rank": 61,
-          "depth_chart_position": "RB"
+          "player_id": "0",
+          "name": "Unknown (0)",
+          "position": null,
+          "team": null,
+          "status": null,
+          "injury_status": null,
+          "age": null,
+          "years_exp": null,
+          "search_rank": null,
+          "depth_chart_position": null
         },
         {
           "player_id": "9488",
@@ -2859,6 +2859,18 @@
           "age": 24,
           "years_exp": 2,
           "search_rank": 32,
+          "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "12534",
+          "name": "Kyle Monangai",
+          "position": "RB",
+          "team": "CHI",
+          "status": "Active",
+          "injury_status": "Out",
+          "age": 24,
+          "years_exp": 1,
+          "search_rank": 61,
           "depth_chart_position": "RB"
         }
       ]
