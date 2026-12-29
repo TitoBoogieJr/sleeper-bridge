@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-29T12:15:59.487944+00:00",
+  "snapshot_generated_at": "2026-12-29T20:20:52.285043+00:00",
   "drafts": [
     {
       "created": 1767560932099,
@@ -88,7 +88,7 @@
         "position": "RB",
         "team": "DET",
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "age": 24,
         "years_exp": 3,
         "search_rank": 1,
@@ -263,7 +263,7 @@
         "position": "WR",
         "team": "DET",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "age": 27,
         "years_exp": 5,
         "search_rank": 7,
@@ -2589,7 +2589,7 @@
         "team": "HOU",
         "status": "Active",
         "injury_status": "Questionable",
-        "age": 25,
+        "age": 26,
         "years_exp": 1,
         "search_rank": 105,
         "depth_chart_position": "RB"
