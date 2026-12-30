@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-30T01:29:19.220246+00:00",
+  "snapshot_generated_at": "2026-12-30T08:31:46.499069+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -17943,6 +17943,150 @@
           }
         }
       ],
+      "roster_ids": [
+        14
+      ]
+    },
+    {
+      "transaction_id": "1443632475531116544",
+      "week": 16,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1798551312863,
+      "faab": 3,
+      "adds": [
+        {
+          "player": {
+            "player_id": "BUF",
+            "name": "Buffalo Bills",
+            "position": "DEF",
+            "team": "BUF",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "destination": {
+            "roster_id": 9,
+            "owner_user_id": "1263686208978944001",
+            "username": "kevkazoo",
+            "team_name": "Nacua Matata"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "LAC",
+            "name": "Los Angeles Chargers",
+            "position": "DEF",
+            "team": "LAC",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "source": {
+            "roster_id": 9,
+            "owner_user_id": "1263686208978944001",
+            "username": "kevkazoo",
+            "team_name": "Nacua Matata"
+          }
+        }
+      ],
+      "roster_ids": [
+        9
+      ]
+    },
+    {
+      "transaction_id": "1443506809502461952",
+      "week": 16,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1798521351747,
+      "faab": 1,
+      "adds": [
+        {
+          "player": {
+            "player_id": "11199",
+            "name": "Emari Demercado",
+            "position": "RB",
+            "team": "HOU",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 3,
+            "search_rank": 502,
+            "depth_chart_position": "RB"
+          },
+          "destination": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "12499",
+            "name": "Elic Ayomanor",
+            "position": "WR",
+            "team": "TEN",
+            "status": "Active",
+            "injury_status": null,
+            "age": 23,
+            "years_exp": 1,
+            "search_rank": 185,
+            "depth_chart_position": "LWR"
+          },
+          "source": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "roster_ids": [
+        14
+      ]
+    },
+    {
+      "transaction_id": "1443506639603765248",
+      "week": 16,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1798521311240,
+      "faab": 2,
+      "adds": [
+        {
+          "player": {
+            "player_id": "11562",
+            "name": "Spencer Rattler",
+            "position": "QB",
+            "team": "NO",
+            "status": "Active",
+            "injury_status": null,
+            "age": 26,
+            "years_exp": 2,
+            "search_rank": 686,
+            "depth_chart_position": "QB"
+          },
+          "destination": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "drops": [],
       "roster_ids": [
         14
       ]

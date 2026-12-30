@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-30T01:29:19.220246+00:00",
+  "snapshot_generated_at": "2026-12-30T08:31:46.499069+00:00",
   "current_week": 17,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -1636,7 +1636,7 @@
         "wins": 14,
         "losses": 14,
         "ties": 0,
-        "faab_used": 51
+        "faab_used": 54
       },
       "starters": [
         {
@@ -1736,10 +1736,10 @@
           "depth_chart_position": "K"
         },
         {
-          "player_id": "LAC",
-          "name": "Los Angeles Chargers",
-          "position": "DEF",
-          "team": "LAC",
+          "player_id": "0",
+          "name": "Unknown (0)",
+          "position": null,
+          "team": null,
           "status": null,
           "injury_status": null,
           "age": null,
@@ -1808,6 +1808,18 @@
           "years_exp": 3,
           "search_rank": 147,
           "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "BUF",
+          "name": "Buffalo Bills",
+          "position": "DEF",
+          "team": "BUF",
+          "status": null,
+          "injury_status": null,
+          "age": null,
+          "years_exp": null,
+          "search_rank": null,
+          "depth_chart_position": null
         }
       ],
       "reserve": [
@@ -2674,7 +2686,7 @@
         "wins": 15,
         "losses": 12,
         "ties": 1,
-        "faab_used": 97
+        "faab_used": 100
       },
       "starters": [
         {
@@ -2788,6 +2800,30 @@
       ],
       "bench": [
         {
+          "player_id": "11199",
+          "name": "Emari Demercado",
+          "position": "RB",
+          "team": "HOU",
+          "status": "Active",
+          "injury_status": null,
+          "age": 27,
+          "years_exp": 3,
+          "search_rank": 502,
+          "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "11562",
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "team": "NO",
+          "status": "Active",
+          "injury_status": null,
+          "age": 26,
+          "years_exp": 2,
+          "search_rank": 686,
+          "depth_chart_position": "QB"
+        },
+        {
           "player_id": "12474",
           "name": "Woody Marks",
           "position": "RB",
@@ -2798,18 +2834,6 @@
           "years_exp": 1,
           "search_rank": 105,
           "depth_chart_position": "RB"
-        },
-        {
-          "player_id": "12499",
-          "name": "Elic Ayomanor",
-          "position": "WR",
-          "team": "TEN",
-          "status": "Active",
-          "injury_status": null,
-          "age": 23,
-          "years_exp": 1,
-          "search_rank": 185,
-          "depth_chart_position": "LWR"
         },
         {
           "player_id": "13276",
