@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-30T08:31:46.499069+00:00",
+  "snapshot_generated_at": "2026-12-30T19:02:22.545542+00:00",
   "current_week": 17,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -1257,15 +1257,15 @@
       },
       "starters": [
         {
-          "player_id": "9228",
-          "name": "Bryce Young",
+          "player_id": "4046",
+          "name": "Patrick Mahomes",
           "position": "QB",
-          "team": "CAR",
+          "team": "KC",
           "status": "Active",
           "injury_status": null,
-          "age": 25,
-          "years_exp": 3,
-          "search_rank": 130,
+          "age": 31,
+          "years_exp": 9,
+          "search_rank": 39,
           "depth_chart_position": "QB"
         },
         {
@@ -1379,28 +1379,16 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "2449",
-          "name": "Stefon Diggs",
+          "player_id": "13301",
+          "name": "Antonio Williams",
           "position": "WR",
           "team": "WAS",
           "status": "Active",
           "injury_status": null,
-          "age": 33,
-          "years_exp": 11,
-          "search_rank": 105,
-          "depth_chart_position": "SWR"
-        },
-        {
-          "player_id": "4046",
-          "name": "Patrick Mahomes",
-          "position": "QB",
-          "team": "KC",
-          "status": "Active",
-          "injury_status": null,
-          "age": 31,
-          "years_exp": 9,
-          "search_rank": 39,
-          "depth_chart_position": "QB"
+          "age": 22,
+          "years_exp": 0,
+          "search_rank": 156,
+          "depth_chart_position": "LWR"
         },
         {
           "player_id": "5995",
@@ -1425,6 +1413,18 @@
           "years_exp": 4,
           "search_rank": 19,
           "depth_chart_position": "LWR"
+        },
+        {
+          "player_id": "9228",
+          "name": "Bryce Young",
+          "position": "QB",
+          "team": "CAR",
+          "status": "Active",
+          "injury_status": null,
+          "age": 25,
+          "years_exp": 3,
+          "search_rank": 130,
+          "depth_chart_position": "QB"
         }
       ],
       "reserve": []
@@ -1736,10 +1736,10 @@
           "depth_chart_position": "K"
         },
         {
-          "player_id": "0",
-          "name": "Unknown (0)",
-          "position": null,
-          "team": null,
+          "player_id": "BUF",
+          "name": "Buffalo Bills",
+          "position": "DEF",
+          "team": "BUF",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -1808,18 +1808,6 @@
           "years_exp": 3,
           "search_rank": 147,
           "depth_chart_position": "RB"
-        },
-        {
-          "player_id": "BUF",
-          "name": "Buffalo Bills",
-          "position": "DEF",
-          "team": "BUF",
-          "status": null,
-          "injury_status": null,
-          "age": null,
-          "years_exp": null,
-          "search_rank": null,
-          "depth_chart_position": null
         }
       ],
       "reserve": [
@@ -1862,15 +1850,15 @@
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "8154",
-          "name": "Brian Robinson Jr.",
+          "player_id": "9509",
+          "name": "Bijan Robinson",
           "position": "RB",
           "team": "ATL",
           "status": "Active",
-          "injury_status": null,
-          "age": 27,
-          "years_exp": 4,
-          "search_rank": 80,
+          "injury_status": "Out",
+          "age": 24,
+          "years_exp": 3,
+          "search_rank": 1,
           "depth_chart_position": "RB"
         },
         {
@@ -1984,6 +1972,18 @@
           "depth_chart_position": "TE"
         },
         {
+          "player_id": "8154",
+          "name": "Brian Robinson Jr.",
+          "position": "RB",
+          "team": "ATL",
+          "status": "Active",
+          "injury_status": null,
+          "age": 27,
+          "years_exp": 4,
+          "search_rank": 80,
+          "depth_chart_position": "RB"
+        },
+        {
           "player_id": "8155",
           "name": "Breece Hall",
           "position": "RB",
@@ -1993,18 +1993,6 @@
           "age": 25,
           "years_exp": 4,
           "search_rank": 27,
-          "depth_chart_position": "RB"
-        },
-        {
-          "player_id": "9509",
-          "name": "Bijan Robinson",
-          "position": "RB",
-          "team": "ATL",
-          "status": "Active",
-          "injury_status": "Out",
-          "age": 24,
-          "years_exp": 3,
-          "search_rank": 1,
           "depth_chart_position": "RB"
         },
         {
@@ -2690,15 +2678,15 @@
       },
       "starters": [
         {
-          "player_id": "9229",
-          "name": "Anthony Richardson Sr.",
+          "player_id": "11562",
+          "name": "Spencer Rattler",
           "position": "QB",
-          "team": "IND",
+          "team": "NO",
           "status": "Active",
-          "injury_status": "Questionable",
-          "age": 24,
-          "years_exp": 3,
-          "search_rank": 473,
+          "injury_status": null,
+          "age": 26,
+          "years_exp": 2,
+          "search_rank": 686,
           "depth_chart_position": "QB"
         },
         {
@@ -2714,16 +2702,16 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "0",
-          "name": "Unknown (0)",
-          "position": null,
-          "team": null,
-          "status": null,
-          "injury_status": null,
-          "age": null,
-          "years_exp": null,
-          "search_rank": null,
-          "depth_chart_position": null
+          "player_id": "12474",
+          "name": "Woody Marks",
+          "position": "RB",
+          "team": "HOU",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "age": 26,
+          "years_exp": 1,
+          "search_rank": 105,
+          "depth_chart_position": "RB"
         },
         {
           "player_id": "9488",
@@ -2738,16 +2726,16 @@
           "depth_chart_position": "LWR"
         },
         {
-          "player_id": "12519",
-          "name": "Luther Burden III",
+          "player_id": "11635",
+          "name": "Ladd McConkey",
           "position": "WR",
-          "team": "CHI",
+          "team": "LAC",
           "status": "Active",
           "injury_status": null,
-          "age": 23,
-          "years_exp": 1,
-          "search_rank": 40,
-          "depth_chart_position": "RWR"
+          "age": 25,
+          "years_exp": 2,
+          "search_rank": 35,
+          "depth_chart_position": "SWR"
         },
         {
           "player_id": "12518",
@@ -2762,16 +2750,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "11635",
-          "name": "Ladd McConkey",
+          "player_id": "12519",
+          "name": "Luther Burden III",
           "position": "WR",
-          "team": "LAC",
+          "team": "CHI",
           "status": "Active",
           "injury_status": null,
-          "age": 25,
-          "years_exp": 2,
-          "search_rank": 35,
-          "depth_chart_position": "SWR"
+          "age": 23,
+          "years_exp": 1,
+          "search_rank": 40,
+          "depth_chart_position": "RWR"
         },
         {
           "player_id": "5119",
@@ -2812,30 +2800,6 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "11562",
-          "name": "Spencer Rattler",
-          "position": "QB",
-          "team": "NO",
-          "status": "Active",
-          "injury_status": null,
-          "age": 26,
-          "years_exp": 2,
-          "search_rank": 686,
-          "depth_chart_position": "QB"
-        },
-        {
-          "player_id": "12474",
-          "name": "Woody Marks",
-          "position": "RB",
-          "team": "HOU",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "age": 26,
-          "years_exp": 1,
-          "search_rank": 105,
-          "depth_chart_position": "RB"
-        },
-        {
           "player_id": "13276",
           "name": "Omar Cooper Jr.",
           "position": "WR",
@@ -2870,6 +2834,18 @@
           "years_exp": 4,
           "search_rank": 13,
           "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "9229",
+          "name": "Anthony Richardson Sr.",
+          "position": "QB",
+          "team": "IND",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "age": 24,
+          "years_exp": 3,
+          "search_rank": 473,
+          "depth_chart_position": "QB"
         }
       ],
       "reserve": [

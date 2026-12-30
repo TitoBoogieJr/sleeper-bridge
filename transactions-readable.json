@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-30T08:31:46.499069+00:00",
+  "snapshot_generated_at": "2026-12-30T19:02:22.545542+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -18419,6 +18419,61 @@
       ],
       "roster_ids": [
         4
+      ]
+    },
+    {
+      "transaction_id": "1444004259891777536",
+      "week": 17,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798639953162,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "13301",
+            "name": "Antonio Williams",
+            "position": "WR",
+            "team": "WAS",
+            "status": "Active",
+            "injury_status": null,
+            "age": 22,
+            "years_exp": 0,
+            "search_rank": 156,
+            "depth_chart_position": "LWR"
+          },
+          "destination": {
+            "roster_id": 7,
+            "owner_user_id": "713449654771056640",
+            "username": "Tonay",
+            "team_name": "Bech Don\u2019t Kill My Vibe"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "2449",
+            "name": "Stefon Diggs",
+            "position": "WR",
+            "team": "WAS",
+            "status": "Active",
+            "injury_status": null,
+            "age": 33,
+            "years_exp": 11,
+            "search_rank": 105,
+            "depth_chart_position": "SWR"
+          },
+          "source": {
+            "roster_id": 7,
+            "owner_user_id": "713449654771056640",
+            "username": "Tonay",
+            "team_name": "Bech Don\u2019t Kill My Vibe"
+          }
+        }
+      ],
+      "roster_ids": [
+        7
       ]
     }
   ]
