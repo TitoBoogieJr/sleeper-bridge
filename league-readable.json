@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-31T12:03:10.752985+00:00",
+  "snapshot_generated_at": "2026-12-31T20:06:20.945458+00:00",
   "current_week": 17,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -33,27 +33,27 @@
           "depth_chart_position": "QB"
         },
         {
-          "player_id": "3198",
-          "name": "Derrick Henry",
+          "player_id": "9753",
+          "name": "Zach Charbonnet",
           "position": "RB",
-          "team": "BAL",
+          "team": "SEA",
           "status": "Active",
-          "injury_status": null,
-          "age": 32,
-          "years_exp": 10,
-          "search_rank": 7,
+          "injury_status": "Questionable",
+          "age": 25,
+          "years_exp": 3,
+          "search_rank": 101,
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
+          "player_id": "11579",
+          "name": "Audric Estime",
           "position": "RB",
-          "team": "PIT",
+          "team": "NO",
           "status": "Active",
-          "injury_status": null,
-          "age": 28,
-          "years_exp": 6,
-          "search_rank": 65,
+          "injury_status": "Questionable",
+          "age": 23,
+          "years_exp": 2,
+          "search_rank": 190,
           "depth_chart_position": "RB"
         },
         {
@@ -117,10 +117,10 @@
           "depth_chart_position": "K"
         },
         {
-          "player_id": "BAL",
-          "name": "Baltimore Ravens",
+          "player_id": "GB",
+          "name": "Green Bay Packers",
           "position": "DEF",
-          "team": "BAL",
+          "team": "GB",
           "status": null,
           "injury_status": null,
           "age": null,
@@ -131,15 +131,27 @@
       ],
       "bench": [
         {
-          "player_id": "11579",
-          "name": "Audric Estime",
+          "player_id": "2449",
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "team": "WAS",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "age": 33,
+          "years_exp": 11,
+          "search_rank": 105,
+          "depth_chart_position": "SWR"
+        },
+        {
+          "player_id": "3198",
+          "name": "Derrick Henry",
           "position": "RB",
-          "team": "NO",
+          "team": "BAL",
           "status": "Active",
           "injury_status": null,
-          "age": 23,
-          "years_exp": 2,
-          "search_rank": 190,
+          "age": 32,
+          "years_exp": 10,
+          "search_rank": 7,
           "depth_chart_position": "RB"
         },
         {
@@ -155,6 +167,18 @@
           "depth_chart_position": "SWR"
         },
         {
+          "player_id": "7021",
+          "name": "Rico Dowdle",
+          "position": "RB",
+          "team": "PIT",
+          "status": "Active",
+          "injury_status": null,
+          "age": 28,
+          "years_exp": 6,
+          "search_rank": 65,
+          "depth_chart_position": "RB"
+        },
+        {
           "player_id": "7600",
           "name": "Pat Freiermuth",
           "position": "TE",
@@ -165,70 +189,9 @@
           "years_exp": 5,
           "search_rank": 230,
           "depth_chart_position": "TE"
-        },
-        {
-          "player_id": "8122",
-          "name": "Zonovan Knight",
-          "position": "RB",
-          "team": "ARI",
-          "status": "Active",
-          "injury_status": null,
-          "age": 25,
-          "years_exp": 4,
-          "search_rank": 669,
-          "depth_chart_position": "RB"
-        },
-        {
-          "player_id": "GB",
-          "name": "Green Bay Packers",
-          "position": "DEF",
-          "team": "GB",
-          "status": null,
-          "injury_status": null,
-          "age": null,
-          "years_exp": null,
-          "search_rank": null,
-          "depth_chart_position": null
         }
       ],
-      "reserve": [
-        {
-          "player_id": "2216",
-          "name": "Mike Evans",
-          "position": "WR",
-          "team": "SF",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "age": 33,
-          "years_exp": 12,
-          "search_rank": 60,
-          "depth_chart_position": "LWR"
-        },
-        {
-          "player_id": "8135",
-          "name": "Treylon Burks",
-          "position": "WR",
-          "team": "WAS",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "age": 26,
-          "years_exp": 4,
-          "search_rank": 679,
-          "depth_chart_position": "RWR"
-        },
-        {
-          "player_id": "9753",
-          "name": "Zach Charbonnet",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "age": 25,
-          "years_exp": 3,
-          "search_rank": 101,
-          "depth_chart_position": "RB"
-        }
-      ]
+      "reserve": []
     },
     {
       "roster_id": 2,
@@ -308,7 +271,7 @@
           "position": "TE",
           "team": "ATL",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 26,
           "years_exp": 5,
           "search_rank": 67,
@@ -320,7 +283,7 @@
           "position": "RB",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 31,
           "years_exp": 9,
           "search_rank": 456,
@@ -790,7 +753,7 @@
           "position": "RB",
           "team": "NE",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 28,
           "years_exp": 5,
           "search_rank": 58,
@@ -926,7 +889,7 @@
           "position": "TE",
           "team": "ARI",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 27,
           "years_exp": 4,
           "search_rank": 22,
@@ -1148,7 +1111,7 @@
           "position": "WR",
           "team": "PHI",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 28,
           "years_exp": 5,
           "search_rank": 33,
@@ -1471,7 +1434,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 27,
           "years_exp": 4,
           "search_rank": 151,
@@ -1557,7 +1520,7 @@
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 22,
           "years_exp": 1,
           "search_rank": 385,
@@ -1724,15 +1687,15 @@
           "depth_chart_position": "SWR"
         },
         {
-          "player_id": "12185",
-          "name": "Spencer Shrader",
+          "player_id": "5189",
+          "name": "Eddy Pineiro",
           "position": "K",
-          "team": "IND",
+          "team": "SF",
           "status": "Active",
           "injury_status": null,
-          "age": 27,
-          "years_exp": 2,
-          "search_rank": 355,
+          "age": 31,
+          "years_exp": 8,
+          "search_rank": 174,
           "depth_chart_position": "K"
         },
         {
@@ -1755,7 +1718,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 27,
           "years_exp": 3,
           "search_rank": 161,
@@ -1855,7 +1818,7 @@
           "position": "RB",
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 24,
           "years_exp": 3,
           "search_rank": 1,
@@ -2060,15 +2023,15 @@
           "depth_chart_position": "RB"
         },
         {
-          "player_id": "12469",
-          "name": "Dylan Sampson",
+          "player_id": "13287",
+          "name": "Jeremiyah Love",
           "position": "RB",
-          "team": "CLE",
+          "team": "ARI",
           "status": "Active",
           "injury_status": null,
-          "age": 22,
-          "years_exp": 1,
-          "search_rank": 129,
+          "age": 21,
+          "years_exp": 0,
+          "search_rank": 15,
           "depth_chart_position": "RB"
         },
         {
@@ -2096,6 +2059,80 @@
           "depth_chart_position": "LWR"
         },
         {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR",
+          "status": "Active",
+          "injury_status": null,
+          "age": 26,
+          "years_exp": 5,
+          "search_rank": 597,
+          "depth_chart_position": "TE"
+        },
+        {
+          "player_id": "5947",
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "team": "JAX",
+          "status": "Active",
+          "injury_status": null,
+          "age": 30,
+          "years_exp": 7,
+          "search_rank": 77,
+          "depth_chart_position": "RWR"
+        },
+        {
+          "player_id": "2747",
+          "name": "Jason Myers",
+          "position": "K",
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": null,
+          "age": 35,
+          "years_exp": 11,
+          "search_rank": 124,
+          "depth_chart_position": "K"
+        },
+        {
+          "player_id": "PIT",
+          "name": "Pittsburgh Steelers",
+          "position": "DEF",
+          "team": "PIT",
+          "status": null,
+          "injury_status": null,
+          "age": null,
+          "years_exp": null,
+          "search_rank": null,
+          "depth_chart_position": null
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "12469",
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": null,
+          "age": 22,
+          "years_exp": 1,
+          "search_rank": 129,
+          "depth_chart_position": "RB"
+        },
+        {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": null,
+          "age": 24,
+          "years_exp": 1,
+          "search_rank": 690,
+          "depth_chart_position": "RB"
+        },
+        {
           "player_id": "5001",
           "name": "Dalton Schultz",
           "position": "TE",
@@ -2118,80 +2155,6 @@
           "years_exp": 3,
           "search_rank": 111,
           "depth_chart_position": "LWR"
-        },
-        {
-          "player_id": "2747",
-          "name": "Jason Myers",
-          "position": "K",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null,
-          "age": 35,
-          "years_exp": 11,
-          "search_rank": 124,
-          "depth_chart_position": "K"
-        },
-        {
-          "player_id": "NYJ",
-          "name": "New York Jets",
-          "position": "DEF",
-          "team": "NYJ",
-          "status": null,
-          "injury_status": null,
-          "age": null,
-          "years_exp": null,
-          "search_rank": null,
-          "depth_chart_position": null
-        }
-      ],
-      "bench": [
-        {
-          "player_id": "12472",
-          "name": "Raheim Sanders",
-          "position": "RB",
-          "team": "CLE",
-          "status": "Active",
-          "injury_status": null,
-          "age": 24,
-          "years_exp": 1,
-          "search_rank": 690,
-          "depth_chart_position": "RB"
-        },
-        {
-          "player_id": "13287",
-          "name": "Jeremiyah Love",
-          "position": "RB",
-          "team": "ARI",
-          "status": "Active",
-          "injury_status": null,
-          "age": 21,
-          "years_exp": 0,
-          "search_rank": 15,
-          "depth_chart_position": "RB"
-        },
-        {
-          "player_id": "5947",
-          "name": "Jakobi Meyers",
-          "position": "WR",
-          "team": "JAX",
-          "status": "Active",
-          "injury_status": null,
-          "age": 30,
-          "years_exp": 7,
-          "search_rank": 77,
-          "depth_chart_position": "RWR"
-        },
-        {
-          "player_id": "7694",
-          "name": "Tommy Tremble",
-          "position": "TE",
-          "team": "CAR",
-          "status": "Active",
-          "injury_status": null,
-          "age": 26,
-          "years_exp": 5,
-          "search_rank": 597,
-          "depth_chart_position": "TE"
         },
         {
           "player_id": "DET",
@@ -2356,18 +2319,6 @@
       ],
       "bench": [
         {
-          "player_id": "11588",
-          "name": "Jawhar Jordan",
-          "position": "RB",
-          "team": "HOU",
-          "status": "Active",
-          "injury_status": null,
-          "age": 27,
-          "years_exp": 2,
-          "search_rank": 643,
-          "depth_chart_position": null
-        },
-        {
           "player_id": "11834",
           "name": "Devaughn Vele",
           "position": "WR",
@@ -2378,6 +2329,30 @@
           "years_exp": 2,
           "search_rank": 209,
           "depth_chart_position": "SWR"
+        },
+        {
+          "player_id": "13297",
+          "name": "Reggie Virgil",
+          "position": "WR",
+          "team": "ARI",
+          "status": "Active",
+          "injury_status": null,
+          "age": 22,
+          "years_exp": 0,
+          "search_rank": 699,
+          "depth_chart_position": "RWR"
+        },
+        {
+          "player_id": "2505",
+          "name": "Darren Waller",
+          "position": "TE",
+          "team": "CAR",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "age": 34,
+          "years_exp": 11,
+          "search_rank": 355,
+          "depth_chart_position": "TE"
         },
         {
           "player_id": "4943",
@@ -2416,18 +2391,6 @@
           "years_exp": 3,
           "search_rank": 99,
           "depth_chart_position": null
-        },
-        {
-          "player_id": "2505",
-          "name": "Darren Waller",
-          "position": "TE",
-          "team": "CAR",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "age": 34,
-          "years_exp": 11,
-          "search_rank": 355,
-          "depth_chart_position": "TE"
         },
         {
           "player_id": "5892",
@@ -2485,7 +2448,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 24,
           "years_exp": 3,
           "search_rank": 1,

@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-31T12:03:10.752985+00:00",
+  "snapshot_generated_at": "2026-12-31T20:06:20.945458+00:00",
   "keeper_rules": {
     "minimum_draft_round": 3,
     "undrafted_cost_round": 14,
@@ -1280,7 +1280,7 @@
           "name": "Jeremiyah Love",
           "position": "RB",
           "nfl_team": "ARI",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -1349,7 +1349,7 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "nfl_team": "JAX",
-          "location": "bench",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -1395,7 +1395,7 @@
           "name": "Dalton Schultz",
           "position": "TE",
           "nfl_team": "HOU",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -1418,7 +1418,7 @@
           "name": "Josh Downs",
           "position": "WR",
           "nfl_team": "KC",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -1441,7 +1441,7 @@
           "name": "Dylan Sampson",
           "position": "RB",
           "nfl_team": "CLE",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -1464,7 +1464,7 @@
           "name": "Tommy Tremble",
           "position": "TE",
           "nfl_team": "CAR",
-          "location": "bench",
+          "location": "starter",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -1486,16 +1486,26 @@
           }
         },
         {
-          "player_id": "NYJ",
-          "name": "New York Jets",
+          "player_id": "PIT",
+          "name": "Pittsburgh Steelers",
           "position": "DEF",
-          "nfl_team": "NYJ",
+          "nfl_team": "PIT",
           "location": "starter",
-          "draft": null,
+          "draft": {
+            "draft_id": "1313649397531148288",
+            "season": "2026",
+            "round": 13,
+            "pick_no": 180,
+            "original_roster_id": 3,
+            "original_owner_user_id": "735686232146886656",
+            "original_username": "ONeal24",
+            "original_team_name": "Ashy Larry strikes again",
+            "is_keeper": false
+          },
           "keeper": {
             "eligible_next_season": true,
-            "cost_round": 14,
-            "reason": "Undrafted player; keeper cost is Round 14"
+            "cost_round": 13,
+            "reason": "Drafted in Round 13"
           }
         },
         {
@@ -2368,7 +2378,7 @@
           "name": "Derrick Henry",
           "position": "RB",
           "nfl_team": "BAL",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2433,34 +2443,11 @@
           }
         },
         {
-          "player_id": "2216",
-          "name": "Mike Evans",
-          "position": "WR",
-          "nfl_team": "SF",
-          "location": "reserve",
-          "draft": {
-            "draft_id": "1313649397531148288",
-            "season": "2026",
-            "round": 6,
-            "pick_no": 71,
-            "original_roster_id": 1,
-            "original_owner_user_id": "1263601129552355328",
-            "original_username": "nathan697",
-            "original_team_name": "Egbuka, I hardly know ya",
-            "is_keeper": false
-          },
-          "keeper": {
-            "eligible_next_season": true,
-            "cost_round": 6,
-            "reason": "Drafted in Round 6"
-          }
-        },
-        {
           "player_id": "7021",
           "name": "Rico Dowdle",
           "position": "RB",
           "nfl_team": "PIT",
-          "location": "starter",
+          "location": "bench",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2506,7 +2493,7 @@
           "name": "Zach Charbonnet",
           "position": "RB",
           "nfl_team": "SEA",
-          "location": "reserve",
+          "location": "starter",
           "draft": {
             "draft_id": "1313649397531148288",
             "season": "2026",
@@ -2522,6 +2509,29 @@
             "eligible_next_season": true,
             "cost_round": 10,
             "reason": "Drafted in Round 10"
+          }
+        },
+        {
+          "player_id": "2449",
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "nfl_team": "WAS",
+          "location": "bench",
+          "draft": {
+            "draft_id": "1313649397531148288",
+            "season": "2026",
+            "round": 8,
+            "pick_no": 104,
+            "original_roster_id": 7,
+            "original_owner_user_id": "713449654771056640",
+            "original_username": "Tonay",
+            "original_team_name": "Bech Don\u2019t Kill My Vibe",
+            "is_keeper": false
+          },
+          "keeper": {
+            "eligible_next_season": true,
+            "cost_round": 8,
+            "reason": "Drafted in Round 8"
           }
         },
         {
@@ -2588,7 +2598,7 @@
           "name": "Audric Estime",
           "position": "RB",
           "nfl_team": "NO",
-          "location": "bench",
+          "location": "starter",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -2610,60 +2620,11 @@
           }
         },
         {
-          "player_id": "8122",
-          "name": "Zonovan Knight",
-          "position": "RB",
-          "nfl_team": "ARI",
-          "location": "bench",
-          "draft": null,
-          "keeper": {
-            "eligible_next_season": true,
-            "cost_round": 14,
-            "reason": "Undrafted player; keeper cost is Round 14"
-          }
-        },
-        {
-          "player_id": "8135",
-          "name": "Treylon Burks",
-          "position": "WR",
-          "nfl_team": "WAS",
-          "location": "reserve",
-          "draft": null,
-          "keeper": {
-            "eligible_next_season": true,
-            "cost_round": 14,
-            "reason": "Undrafted player; keeper cost is Round 14"
-          }
-        },
-        {
-          "player_id": "BAL",
-          "name": "Baltimore Ravens",
-          "position": "DEF",
-          "nfl_team": "BAL",
-          "location": "starter",
-          "draft": {
-            "draft_id": "1313649397531148288",
-            "season": "2026",
-            "round": 11,
-            "pick_no": 151,
-            "original_roster_id": 14,
-            "original_owner_user_id": "1263695631499665408",
-            "original_username": "jeredoliver",
-            "original_team_name": "JSN Bourne",
-            "is_keeper": false
-          },
-          "keeper": {
-            "eligible_next_season": true,
-            "cost_round": 11,
-            "reason": "Drafted in Round 11"
-          }
-        },
-        {
           "player_id": "GB",
           "name": "Green Bay Packers",
           "position": "DEF",
           "nfl_team": "GB",
-          "location": "bench",
+          "location": "starter",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -2940,7 +2901,7 @@
           "name": "Darren Waller",
           "position": "TE",
           "nfl_team": "CAR",
-          "location": "reserve",
+          "location": "bench",
           "draft": null,
           "keeper": {
             "eligible_next_season": true,
@@ -2949,10 +2910,10 @@
           }
         },
         {
-          "player_id": "11588",
-          "name": "Jawhar Jordan",
-          "position": "RB",
-          "nfl_team": "HOU",
+          "player_id": "13297",
+          "name": "Reggie Virgil",
+          "position": "WR",
+          "nfl_team": "ARI",
           "location": "bench",
           "draft": null,
           "keeper": {

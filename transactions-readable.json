@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-31T12:03:10.752985+00:00",
+  "snapshot_generated_at": "2026-12-31T20:06:20.945458+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -151,8 +151,8 @@
             "name": "Tyler Shough",
             "position": "QB",
             "team": "NO",
-            "status": "Active",
-            "injury_status": "Out",
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 27,
             "years_exp": 1,
             "search_rank": 88,
@@ -219,8 +219,8 @@
             "name": "Tyler Shough",
             "position": "QB",
             "team": "NO",
-            "status": "Active",
-            "injury_status": "Out",
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 27,
             "years_exp": 1,
             "search_rank": 88,
@@ -678,7 +678,7 @@
             "position": "RB",
             "team": "CIN",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 31,
             "years_exp": 9,
             "search_rank": 456,
@@ -809,8 +809,8 @@
             "name": "Tyler Shough",
             "position": "QB",
             "team": "NO",
-            "status": "Active",
-            "injury_status": "Out",
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 27,
             "years_exp": 1,
             "search_rank": 88,
@@ -1021,7 +1021,7 @@
             "position": "RB",
             "team": "SEA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 27,
             "years_exp": 3,
             "search_rank": 161,
@@ -1361,7 +1361,7 @@
             "position": "RB",
             "team": "SEA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 27,
             "years_exp": 3,
             "search_rank": 161,
@@ -1505,7 +1505,7 @@
             "position": "RB",
             "team": "SEA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 27,
             "years_exp": 3,
             "search_rank": 161,
@@ -2120,7 +2120,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -2209,7 +2209,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -2298,7 +2298,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -2455,7 +2455,7 @@
             "position": "RB",
             "team": "MIA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 22,
             "years_exp": 1,
             "search_rank": 385,
@@ -4584,7 +4584,7 @@
             "position": "RB",
             "team": "CIN",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 31,
             "years_exp": 9,
             "search_rank": 456,
@@ -5520,7 +5520,7 @@
             "age": 29,
             "years_exp": 7,
             "search_rank": 132,
-            "depth_chart_position": null
+            "depth_chart_position": "QB"
           },
           "source": {
             "roster_id": 1,
@@ -5960,7 +5960,7 @@
             "position": "RB",
             "team": "CIN",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 31,
             "years_exp": 9,
             "search_rank": 456,
@@ -6665,7 +6665,7 @@
             "position": "RB",
             "team": "JAX",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 27,
             "years_exp": 3,
             "search_rank": 125,
@@ -8123,7 +8123,7 @@
             "position": "RB",
             "team": "CIN",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 31,
             "years_exp": 9,
             "search_rank": 456,
@@ -8903,7 +8903,7 @@
             "position": "RB",
             "team": "SEA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 27,
             "years_exp": 3,
             "search_rank": 161,
@@ -9101,7 +9101,7 @@
             "position": "RB",
             "team": "CIN",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 31,
             "years_exp": 9,
             "search_rank": 456,
@@ -9949,7 +9949,7 @@
             "position": "RB",
             "team": "JAX",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 27,
             "years_exp": 3,
             "search_rank": 125,
@@ -10276,7 +10276,7 @@
             "position": "K",
             "team": "PIT",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 35,
             "years_exp": 12,
             "search_rank": 151,
@@ -10386,7 +10386,7 @@
             "position": "RB",
             "team": "NO",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 23,
             "years_exp": 2,
             "search_rank": 190,
@@ -10887,7 +10887,7 @@
             "position": "K",
             "team": "PIT",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 35,
             "years_exp": 12,
             "search_rank": 151,
@@ -11810,7 +11810,7 @@
             "position": "RB",
             "team": "JAX",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 27,
             "years_exp": 3,
             "search_rank": 125,
@@ -13434,7 +13434,7 @@
             "position": "RB",
             "team": "NO",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 23,
             "years_exp": 2,
             "search_rank": 190,
@@ -14726,7 +14726,7 @@
             "position": "RB",
             "team": "DET",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 25,
             "years_exp": 2,
             "search_rank": 527,
@@ -15124,7 +15124,7 @@
             "position": "RB",
             "team": "SEA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 27,
             "years_exp": 3,
             "search_rank": 161,
@@ -15425,7 +15425,7 @@
             "position": "TE",
             "team": "CHI",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 23,
             "years_exp": 0,
             "search_rank": 630,
@@ -15734,8 +15734,8 @@
             "name": "Tyler Shough",
             "position": "QB",
             "team": "NO",
-            "status": "Active",
-            "injury_status": "Out",
+            "status": "Inactive",
+            "injury_status": "IR",
             "age": 27,
             "years_exp": 1,
             "search_rank": 88,
@@ -16200,7 +16200,7 @@
             "position": "RB",
             "team": "SEA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 27,
             "years_exp": 3,
             "search_rank": 161,
@@ -16222,7 +16222,7 @@
             "position": "RB",
             "team": "JAX",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 27,
             "years_exp": 3,
             "search_rank": 125,
@@ -16578,7 +16578,7 @@
             "position": "K",
             "team": "PIT",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 35,
             "years_exp": 12,
             "search_rank": 151,
@@ -16667,7 +16667,7 @@
             "position": "RB",
             "team": "SEA",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 27,
             "years_exp": 3,
             "search_rank": 161,
@@ -16700,7 +16700,7 @@
             "position": "RB",
             "team": "DET",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 27,
             "years_exp": 4,
             "search_rank": 151,
@@ -16722,7 +16722,7 @@
             "position": "TE",
             "team": "CHI",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 23,
             "years_exp": 0,
             "search_rank": 630,
@@ -16899,7 +16899,7 @@
             "position": "RB",
             "team": "NO",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 23,
             "years_exp": 2,
             "search_rank": 190,
@@ -17132,7 +17132,7 @@
             "position": "RB",
             "team": "NO",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 23,
             "years_exp": 2,
             "search_rank": 190,
@@ -17607,7 +17607,7 @@
             "position": "RB",
             "team": "NO",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 23,
             "years_exp": 2,
             "search_rank": 190,
@@ -18348,7 +18348,7 @@
             "position": "RB",
             "team": "DET",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 25,
             "years_exp": 2,
             "search_rank": 527,
@@ -18422,6 +18422,354 @@
       ]
     },
     {
+      "transaction_id": "1444423497232179200",
+      "week": 17,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798739907132,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "2449",
+            "name": "Stefon Diggs",
+            "position": "WR",
+            "team": "WAS",
+            "status": "Active",
+            "injury_status": "Questionable",
+            "age": 33,
+            "years_exp": 11,
+            "search_rank": 105,
+            "depth_chart_position": "SWR"
+          },
+          "destination": {
+            "roster_id": 1,
+            "owner_user_id": "1263601129552355328",
+            "username": "nathan697",
+            "team_name": "Egbuka, I hardly know ya"
+          }
+        }
+      ],
+      "drops": [],
+      "roster_ids": [
+        1
+      ]
+    },
+    {
+      "transaction_id": "1444423442643292160",
+      "week": 17,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798739894117,
+      "faab": null,
+      "adds": [],
+      "drops": [
+        {
+          "player": {
+            "player_id": "2216",
+            "name": "Mike Evans",
+            "position": "WR",
+            "team": "SF",
+            "status": "Active",
+            "injury_status": "Questionable",
+            "age": 33,
+            "years_exp": 12,
+            "search_rank": 60,
+            "depth_chart_position": "LWR"
+          },
+          "source": {
+            "roster_id": 1,
+            "owner_user_id": "1263601129552355328",
+            "username": "nathan697",
+            "team_name": "Egbuka, I hardly know ya"
+          }
+        }
+      ],
+      "roster_ids": [
+        1
+      ]
+    },
+    {
+      "transaction_id": "1444422610719903744",
+      "week": 17,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798739695771,
+      "faab": null,
+      "adds": [],
+      "drops": [
+        {
+          "player": {
+            "player_id": "8135",
+            "name": "Treylon Burks",
+            "position": "WR",
+            "team": "WAS",
+            "status": "Active",
+            "injury_status": "Questionable",
+            "age": 26,
+            "years_exp": 4,
+            "search_rank": 679,
+            "depth_chart_position": "RWR"
+          },
+          "source": {
+            "roster_id": 1,
+            "owner_user_id": "1263601129552355328",
+            "username": "nathan697",
+            "team_name": "Egbuka, I hardly know ya"
+          }
+        }
+      ],
+      "roster_ids": [
+        1
+      ]
+    },
+    {
+      "transaction_id": "1444421187181490183",
+      "week": 17,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798739356373,
+      "faab": null,
+      "adds": [],
+      "drops": [
+        {
+          "player": {
+            "player_id": "8122",
+            "name": "Zonovan Knight",
+            "position": "RB",
+            "team": "ARI",
+            "status": "Active",
+            "injury_status": null,
+            "age": 25,
+            "years_exp": 4,
+            "search_rank": 669,
+            "depth_chart_position": "RB"
+          },
+          "source": {
+            "roster_id": 1,
+            "owner_user_id": "1263601129552355328",
+            "username": "nathan697",
+            "team_name": "Egbuka, I hardly know ya"
+          }
+        }
+      ],
+      "roster_ids": [
+        1
+      ]
+    },
+    {
+      "transaction_id": "1444420891063623680",
+      "week": 17,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798739285774,
+      "faab": null,
+      "adds": [],
+      "drops": [
+        {
+          "player": {
+            "player_id": "BAL",
+            "name": "Baltimore Ravens",
+            "position": "DEF",
+            "team": "BAL",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "source": {
+            "roster_id": 1,
+            "owner_user_id": "1263601129552355328",
+            "username": "nathan697",
+            "team_name": "Egbuka, I hardly know ya"
+          }
+        }
+      ],
+      "roster_ids": [
+        1
+      ]
+    },
+    {
+      "transaction_id": "1444378307385626624",
+      "week": 17,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798729133033,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "13297",
+            "name": "Reggie Virgil",
+            "position": "WR",
+            "team": "ARI",
+            "status": "Active",
+            "injury_status": null,
+            "age": 22,
+            "years_exp": 0,
+            "search_rank": 699,
+            "depth_chart_position": "RWR"
+          },
+          "destination": {
+            "roster_id": 12,
+            "owner_user_id": "1263696795716825088",
+            "username": "halfpint83",
+            "team_name": "Little Miss Touchdown"
+          }
+        }
+      ],
+      "drops": [],
+      "roster_ids": [
+        12
+      ]
+    },
+    {
+      "transaction_id": "1444377727841898496",
+      "week": 17,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798728994859,
+      "faab": null,
+      "adds": [],
+      "drops": [
+        {
+          "player": {
+            "player_id": "11588",
+            "name": "Jawhar Jordan",
+            "position": "RB",
+            "team": "HOU",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 2,
+            "search_rank": 643,
+            "depth_chart_position": null
+          },
+          "source": {
+            "roster_id": 12,
+            "owner_user_id": "1263696795716825088",
+            "username": "halfpint83",
+            "team_name": "Little Miss Touchdown"
+          }
+        }
+      ],
+      "roster_ids": [
+        12
+      ]
+    },
+    {
+      "transaction_id": "1444362416895819776",
+      "week": 17,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798725344446,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "PIT",
+            "name": "Pittsburgh Steelers",
+            "position": "DEF",
+            "team": "PIT",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "destination": {
+            "roster_id": 11,
+            "owner_user_id": "1263707560905543680",
+            "username": "Ryan3041",
+            "team_name": "Ryan3041"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "NYJ",
+            "name": "New York Jets",
+            "position": "DEF",
+            "team": "NYJ",
+            "status": null,
+            "injury_status": null,
+            "age": null,
+            "years_exp": null,
+            "search_rank": null,
+            "depth_chart_position": null
+          },
+          "source": {
+            "roster_id": 11,
+            "owner_user_id": "1263707560905543680",
+            "username": "Ryan3041",
+            "team_name": "Ryan3041"
+          }
+        }
+      ],
+      "roster_ids": [
+        11
+      ]
+    },
+    {
+      "transaction_id": "1444352000501219328",
+      "week": 17,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798722860984,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "5189",
+            "name": "Eddy Pineiro",
+            "position": "K",
+            "team": "SF",
+            "status": "Active",
+            "injury_status": null,
+            "age": 31,
+            "years_exp": 8,
+            "search_rank": 174,
+            "depth_chart_position": "K"
+          },
+          "destination": {
+            "roster_id": 9,
+            "owner_user_id": "1263686208978944001",
+            "username": "kevkazoo",
+            "team_name": "Nacua Matata"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "12185",
+            "name": "Spencer Shrader",
+            "position": "K",
+            "team": "IND",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 2,
+            "search_rank": 355,
+            "depth_chart_position": "K"
+          },
+          "source": {
+            "roster_id": 9,
+            "owner_user_id": "1263686208978944001",
+            "username": "kevkazoo",
+            "team_name": "Nacua Matata"
+          }
+        }
+      ],
+      "roster_ids": [
+        9
+      ]
+    },
+    {
       "transaction_id": "1444221184597041152",
       "week": 17,
       "type": "free_agent",
@@ -18458,7 +18806,7 @@
             "position": "RB",
             "team": "DET",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 25,
             "years_exp": 2,
             "search_rank": 527,
@@ -18491,7 +18839,7 @@
             "position": "RB",
             "team": "DET",
             "status": "Active",
-            "injury_status": null,
+            "injury_status": "Questionable",
             "age": 25,
             "years_exp": 2,
             "search_rank": 527,
