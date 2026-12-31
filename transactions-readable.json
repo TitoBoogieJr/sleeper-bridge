@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2026-12-31T03:31:38.158541+00:00",
+  "snapshot_generated_at": "2026-12-31T12:03:10.752985+00:00",
   "transactions": [
     {
       "transaction_id": "1405791454936289280",
@@ -18419,6 +18419,116 @@
       ],
       "roster_ids": [
         4
+      ]
+    },
+    {
+      "transaction_id": "1444221184597041152",
+      "week": 17,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798691672041,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "13293",
+            "name": "Ja'Kobi Lane",
+            "position": "WR",
+            "team": "BAL",
+            "status": "Active",
+            "injury_status": null,
+            "age": 22,
+            "years_exp": 0,
+            "search_rank": 147,
+            "depth_chart_position": "RWR"
+          },
+          "destination": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "11729",
+            "name": "Sione Vaki",
+            "position": "RB",
+            "team": "DET",
+            "status": "Active",
+            "injury_status": null,
+            "age": 25,
+            "years_exp": 2,
+            "search_rank": 527,
+            "depth_chart_position": "RB"
+          },
+          "source": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "roster_ids": [
+        14
+      ]
+    },
+    {
+      "transaction_id": "1444211499349315584",
+      "week": 17,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798689362898,
+      "faab": null,
+      "adds": [
+        {
+          "player": {
+            "player_id": "11729",
+            "name": "Sione Vaki",
+            "position": "RB",
+            "team": "DET",
+            "status": "Active",
+            "injury_status": null,
+            "age": 25,
+            "years_exp": 2,
+            "search_rank": 527,
+            "depth_chart_position": "RB"
+          },
+          "destination": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "6806",
+            "name": "J.K. Dobbins",
+            "position": "RB",
+            "team": "JAX",
+            "status": "Active",
+            "injury_status": null,
+            "age": 28,
+            "years_exp": 6,
+            "search_rank": 68,
+            "depth_chart_position": "RB"
+          },
+          "source": {
+            "roster_id": 14,
+            "owner_user_id": "1263695631499665408",
+            "username": "jeredoliver",
+            "team_name": "JSN Bourne"
+          }
+        }
+      ],
+      "roster_ids": [
+        14
       ]
     },
     {
