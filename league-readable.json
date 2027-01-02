@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2027-01-01T23:59:14.298333+00:00",
+  "snapshot_generated_at": "2027-01-02T05:53:41.205574+00:00",
   "current_week": 17,
   "league": {
     "name": "North Winnipeg Fantasy Football",
@@ -1106,16 +1106,16 @@
           "depth_chart_position": "TE"
         },
         {
-          "player_id": "7525",
-          "name": "DeVonta Smith",
-          "position": "WR",
-          "team": "PHI",
+          "player_id": "10859",
+          "name": "Sam LaPorta",
+          "position": "TE",
+          "team": "DET",
           "status": "Active",
-          "injury_status": "Questionable",
-          "age": 28,
-          "years_exp": 5,
-          "search_rank": 33,
-          "depth_chart_position": "LWR"
+          "injury_status": null,
+          "age": 25,
+          "years_exp": 3,
+          "search_rank": 58,
+          "depth_chart_position": "TE"
         },
         {
           "player_id": "11533",
@@ -1143,18 +1143,6 @@
         }
       ],
       "bench": [
-        {
-          "player_id": "10859",
-          "name": "Sam LaPorta",
-          "position": "TE",
-          "team": "DET",
-          "status": "Active",
-          "injury_status": null,
-          "age": 25,
-          "years_exp": 3,
-          "search_rank": 58,
-          "depth_chart_position": "TE"
-        },
         {
           "player_id": "11563",
           "name": "Bo Nix",
@@ -1190,22 +1178,21 @@
           "years_exp": 7,
           "search_rank": 239,
           "depth_chart_position": "K"
+        },
+        {
+          "player_id": "7525",
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "team": "PHI",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "age": 28,
+          "years_exp": 5,
+          "search_rank": 33,
+          "depth_chart_position": "LWR"
         }
       ],
-      "reserve": [
-        {
-          "player_id": "11647",
-          "name": "Kimani Vidal",
-          "position": "RB",
-          "team": "LAC",
-          "status": "Active",
-          "injury_status": null,
-          "age": 25,
-          "years_exp": 2,
-          "search_rank": 141,
-          "depth_chart_position": "RB"
-        }
-      ]
+      "reserve": []
     },
     {
       "roster_id": 7,

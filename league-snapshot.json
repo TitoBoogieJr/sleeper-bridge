@@ -1,5 +1,5 @@
 {
-  "snapshot_generated_at": "2027-01-01T23:59:14.298333+00:00",
+  "snapshot_generated_at": "2027-01-02T05:53:41.205574+00:00",
   "nfl_state": {
     "week": 17,
     "leg": 17,
@@ -77,7 +77,9 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1313649397514391552",
-    "last_message_id": "1444820000241123328",
+    "shard": 666,
+    "season": "2026",
+    "season_type": "regular",
     "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
@@ -213,22 +215,18 @@
       "pts_allow_7_13": 3.0,
       "st_ff": 1.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 666,
+    "last_message_id": "1444962290255298560",
+    "draft_id": "1313649397531148288",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798834440817,
+    "last_message_time": 1798868365400,
     "last_pinned_message_id": null,
-    "draft_id": "1313649397531148288",
     "last_read_id": null,
     "previous_league_id": "1263445199263117312",
-    "bracket_id": 1438826397735854080,
-    "bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -245,6 +243,8 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438826397735854080,
+    "bracket_overrides_id": null,
     "group_id": null,
     "loser_bracket_id": 1438826397740048386,
     "loser_bracket_overrides_id": null,
@@ -763,7 +763,6 @@
         "10859",
         "11533",
         "11563",
-        "11647",
         "3214",
         "4663",
         "5846",
@@ -775,9 +774,7 @@
         "8134",
         "SEA"
       ],
-      "reserve": [
-        "11647"
-      ],
+      "reserve": null,
       "roster_id": 6,
       "settings": {
         "fpts": 1335,
@@ -800,7 +797,7 @@
         "5846",
         "8134",
         "3214",
-        "7525",
+        "10859",
         "11533",
         "SEA"
       ],
@@ -1599,7 +1596,6 @@
         "10859",
         "11533",
         "11563",
-        "11647",
         "3214",
         "4663",
         "5846",
@@ -1621,7 +1617,7 @@
         "5846",
         "8134",
         "3214",
-        "7525",
+        "10859",
         "11533",
         "SEA"
       ],
@@ -1640,7 +1636,6 @@
         "10859": 0.0,
         "11533": 0.0,
         "11563": 0.0,
-        "11647": 0.0,
         "3214": 0.0,
         "4663": 0.0,
         "5846": 0.0,
@@ -13366,6 +13361,30 @@
       "status_updated": 1798017122412,
       "waiver_budget": [],
       "week": 16
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1798868365373,
+      "settings": null,
+      "leg": 17,
+      "draft_picks": [],
+      "creator": "1263688729139097600",
+      "transaction_id": "1444962290146230272",
+      "adds": null,
+      "drops": {
+        "11647": 6
+      },
+      "consenter_ids": [
+        6
+      ],
+      "roster_ids": [
+        6
+      ],
+      "status_updated": 1798868365373,
+      "waiver_budget": [],
+      "week": 17
     },
     {
       "status": "complete",
